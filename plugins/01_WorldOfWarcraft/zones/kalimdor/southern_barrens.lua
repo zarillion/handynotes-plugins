@@ -24,8 +24,7 @@ local map = ns.Map({id = 199, settings = true})
 map.nodes[42004260] = Rare({
     id = 5863,
     rewards = {
-        Transmog({item = 1539, type = L['staff']}), -- Gnarled Hermit's Staff
-        Transmog({item = 6564, type = L['cloak']}) -- Shimmering Cloak
+        Transmog({item = 1539, type = L['staff']}) -- Gnarled Hermit's Staff
     },
     pois = {POI({42003780, 44204200})}
 }) -- Geopriest Gukk'rok
@@ -37,6 +36,15 @@ map.nodes[47808860] = Rare({
         Transmog({item = 4785, type = L['cloth']}) -- Brimstone Belt
     }
 }) -- Digger Flameforge <Excavation Specialist>
+
+map.nodes[46408740] = Rare({
+    id = 5847,
+    faction = 'Horde',
+    rewards = {
+        Transmog({item = 2035, type = L['1h_sword']}) -- Sword of the Night Sky
+    },
+    pois = {POI({46408760, 47008860, 47208840})}
+}) -- Heggin Stonewhisker
 
 -------------------------------------------------------------------------------
 ------------------------------------ SAFARI -----------------------------------

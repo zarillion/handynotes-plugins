@@ -61,25 +61,6 @@ map.nodes[30677544] = Rare({
     }
 }) -- Magosh
 
-map.nodes[43604840] = Rare({
-    id = 45401,
-    rewards = {
-        Transmog({item = 9747, type = L['cloth']}), -- Simple Britches
-        Transmog({item = 9763, type = L['mail']}), -- Cadet Leggings
-        Transmog({item = 9756, type = L['leather']}) -- Nomad Trousers
-    },
-    pois = {Path({45403740, 43004360, 43604840, 44805260, 49605700})}
-}) -- Whitefin
-
-map.nodes[35801577] = Rare({
-    id = 45398,
-    rewards = {
-        Transmog({item = 9756, type = L['leather']}), -- Nomad Trousers
-        Transmog({item = 9747, type = L['cloth']}), -- Simple Britches
-        Transmog({item = 9763, type = L['mail']}) -- Cadet Leggings
-    }
-}) -- Grizlak
-
 -------------------------------------------------------------------------------
 ------------------------------------ SAFARI -----------------------------------
 -------------------------------------------------------------------------------

@@ -5,7 +5,6 @@ local ADDON_NAME, ns = ...
 local L = ns.locale
 local Map = ns.Map
 
-local Rare = ns.node.Rare
 local Safari = ns.node.Safari
 
 local Section = ns.reward.Section
@@ -24,32 +23,6 @@ local map = Map({id = 69, settings = true})
 ------------------------------------ RARES ------------------------------------
 -------------------------------------------------------------------------------
 
-map.nodes[53606460] = Rare({
-    id = 90816,
-    rewards = {
-        Transmog({item = 7489, type = L['mail']}), -- Captain's Gauntlets
-        Transmog({item = 7475, type = L['cloth']}) -- Regal Cuffs
-    }
-}) -- Skystormer <The Unruly>
-
-map.nodes[49603060] = Rare({
-    id = 43488,
-    rewards = {
-        Transmog({item = 7407, type = L['leather']}) -- Infiltrator Armor
-    }
-}) -- Mordei the Earthrender
-
-map.nodes[49002080] = Rare({
-    id = 5345,
-    rewards = {
-        Transmog({item = 7461, type = L['mail']}) -- Knight's Bracers
-    }
-}) -- Diamond Head
-
--------------------------------------------------------------------------------
------------------------------------- RARES ------------------------------------
--------------------------------------------------------------------------------
-
 map.nodes[51601080] = ns.node.AnniversaryBoss({
     id = 121912,
     quest = 47463,
@@ -61,13 +34,12 @@ map.nodes[51601080] = ns.node.AnniversaryBoss({
         Transmog({item = 150387, slot = L['plate']}), -- Acid Inscribed Pauldrons
         Transmog({item = 150409, slot = L['offhand']}), -- Trance Stone
         Spacer(), Section(L['shared_drops']),
+        Transmog({item = 150411, slot = L['cloak']}), -- Green Dragonskin Cloak
         Transmog({item = 150429, slot = L['dagger']}), -- Emerald Dragonfang
         Transmog({item = 150412, slot = L['1h_mace']}), -- Hammer of Bestial Fury
         Transmog({item = 150393, slot = L['1h_sword']}), -- Nightmare Blade
         Transmog({item = 150403, slot = L['crossbow']}), -- Polished Ironwood Crossbow
-        Transmog({item = 150408, slot = L['staff']}), -- Staff of Rampant Growth
-        Transmog({item = 150411, slot = L['cloak']}), -- Green Dragonskin Cloak
-        Transmog({item = 150383, slot = L['staff']}) -- Amberseal Keeper
+        Transmog({item = 150408, slot = L['staff']}) -- Staff of Rampant Growth
     }
 }) -- Ysondre
 

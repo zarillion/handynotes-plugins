@@ -1,3 +1,14 @@
+# v174
+
+* Show Ol' Eary only during Pirates' Day.
+* Show Darkshore and Arathi Highlands rares only in Zidormi's old-world phase.
+* Combined duplicate spawn points for the same rare into a single node with POI markers.
+* Moved shared rare drops with 20 or fewer drop sources into "Shared Drops" sections.
+* Removed rare nodes whose loot is only widely shared world drops (more than 20 drop sources), except the Blasted Lands exchange rares.
+* Removed Amberseal Keeper from the Nightmare Dragons' shared drops; it only drops from Lord Kazzak.
+* Added Heggin Stonewhisker to Southern Barrens and Old Icebeard to Dun Morogh.
+* Use the localized Deadmines map name for Marisa du'Paige and the Brainwashed Noble.
+
 # v173
 
 * Fixed a calendar secret-value error during the anniversary event check.

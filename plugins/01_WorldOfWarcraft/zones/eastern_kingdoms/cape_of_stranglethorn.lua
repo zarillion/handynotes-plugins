@@ -34,7 +34,11 @@ map.nodes[67802560] = Rare({
 map.nodes[36406720] = RareElite({
     id = 108715,
     location = L['in_water'],
-    rewards = {Toy({item = 138415})} -- Slightly-Chewed Insult Book
+    rewards = {Toy({item = 138415})}, -- Slightly-Chewed Insult Book
+    IsEnabled = function(self)
+        if not ns.IsCalendarEventActive(398) then return false end -- Pirates' Day
+        return RareElite.IsEnabled(self)
+    end
 }) -- Ol' Eary
 
 map.nodes[43604920] = Rare({

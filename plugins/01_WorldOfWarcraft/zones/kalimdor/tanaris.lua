@@ -38,20 +38,6 @@ map.nodes[38605300] = Rare({
     }
 }) -- Omgorn the Lost
 
-map.nodes[64601980] = Rare({
-    id = 44722,
-    rewards = {
-        Transmog({item = 9915, type = L['cloth']}) -- Royal Headband
-    }
-}) -- Twisted Reflection of Narain
-
-map.nodes[40802920] = Rare({
-    id = 8199,
-    rewards = {
-        Transmog({item = 9951, type = L['cloak']}) -- Chieftain's Cloak
-    }
-}) -- Warleader Krazzilak
-
 -------------------------------------------------------------------------------
 
 map.nodes[62105840] = ns.node.AnniversaryBoss({

@@ -29,13 +29,11 @@ local Whitherlimb = Class('whitherlimb', Rare, {
         Transmog({item = 31270, type = L['wand']}), -- Banshee Rod
         Transmog({item = 31269, type = L['1h_mace']}), -- Ghoul Hammer
         Transmog({item = 31268, type = L['1h_axe']}) -- Abomination Cleaver
-    }
+    },
+    pois = {POI({40344988, 29268891, 35788914})}
 }) -- Dr. Whitherlimb
 
 map.nodes[34314754] = Whitherlimb()
-map.nodes[40344988] = Whitherlimb()
-map.nodes[29268891] = Whitherlimb()
-map.nodes[35788914] = Whitherlimb()
 
 -------------------------------------------------------------------------------
 ------------------------------------ SAFARI -----------------------------------

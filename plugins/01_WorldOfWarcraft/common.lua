@@ -169,13 +169,12 @@ ns.hook.Vignette({
 ns.hook.Vignette({vignetteID = 6520, rewards = AnniversaryDoomwalkerDrops}) -- Doomwalker
 
 local NightmareSharedDrops = {
+    Transmog({item = 150411, slot = L['cloak']}), -- Green Dragonskin Cloak
     Transmog({item = 150429, slot = L['dagger']}), -- Emerald Dragonfang
     Transmog({item = 150412, slot = L['1h_mace']}), -- Hammer of Bestial Fury
     Transmog({item = 150393, slot = L['1h_sword']}), -- Nightmare Blade
     Transmog({item = 150403, slot = L['crossbow']}), -- Polished Ironwood Crossbow
-    Transmog({item = 150408, slot = L['staff']}), -- Staff of Rampant Growth
-    Transmog({item = 150411, slot = L['cloak']}), -- Green Dragonskin Cloak
-    Transmog({item = 150383, slot = L['staff']}) -- Amberseal Keeper
+    Transmog({item = 150408, slot = L['staff']}) -- Staff of Rampant Growth
 }
 
 local function NightmareDrops(drops)

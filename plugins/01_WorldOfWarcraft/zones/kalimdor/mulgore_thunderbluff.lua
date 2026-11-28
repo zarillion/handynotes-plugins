@@ -9,6 +9,8 @@ local Map = ns.Map
 local Rare = ns.node.Rare
 local Safari = ns.node.Safari
 
+local Section = ns.reward.Section
+local Spacer = ns.reward.Spacer
 local Transmog = ns.reward.Transmog
 
 local Path = ns.poi.Path
@@ -41,11 +43,10 @@ map.nodes[45604720] = Rare({
 map.nodes[55582442] = Rare({
     id = 5807,
     rewards = {
-        Transmog({item = 68746, type = L['cloak']}), -- Imbued Primal Cape
-        Transmog({item = 68745, type = L['leather']}), -- Imbued Primal Belt
         Transmog({item = 17922, type = L['leather']}), -- Lionfur Armor
-        Transmog({item = 68743, type = L['cloak']}), -- Imbued Infantry Cloak
-        Transmog({item = 68744, type = L['cloak']}) -- Imbued Pioneer Cloak
+        Spacer(), Section(L['shared_drops']),
+        Transmog({item = 68745, type = L['leather']}), -- Imbued Primal Belt
+        Transmog({item = 68746, type = L['cloak']}) -- Imbued Primal Cape
     },
     pois = {
         Path({
@@ -62,12 +63,13 @@ local Hatelash = Class('Hatelash', Rare, {
     fgroup = 'hatelash',
     rewards = {
         Transmog({item = 4772, type = L['cloak']}), -- Warm Cloak
+        Spacer(), Section(L['shared_drops']),
         Transmog({item = 68756, type = L['cloak']}) -- Imbued Simple Cape
-    }
+    },
+    pois = {POI({53001180})}
 }) -- Sister Hatelash
 
 map.nodes[32602400] = Hatelash()
-map.nodes[53001180] = Hatelash()
 
 -------------------------------------------------------------------------------
 ------------------------------------ SAFARI -----------------------------------

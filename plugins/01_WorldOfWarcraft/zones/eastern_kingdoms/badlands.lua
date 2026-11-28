@@ -31,14 +31,11 @@ local Shovelphlange = Class('shovelphlange', RareElite, {
         Transmog({item = 9375, type = L['leather']}), -- Expert Goldminer's Helmet
         Transmog({item = 9382, type = L['leather']}) -- Tromping Miner's Boots
     },
-    parent = map.id,
-    pois = {POI({41681161})}
+    parent = {id = map.id, pois = {POI({41681161})}},
+    pois = {POI({41681161, 53206980, 32606180, 34408240})}
 }) -- Digmaster Shovelphlange
 
 uldaman.nodes[63605380] = Shovelphlange()
-uldaman.nodes[53206980] = Shovelphlange()
-uldaman.nodes[32606180] = Shovelphlange()
-uldaman.nodes[34408240] = Shovelphlange()
 
 -------------------------------------------------------------------------------
 ------------------------------------ SAFARI -----------------------------------

@@ -30,12 +30,11 @@ local Lupos = Class('lupos', Rare, {
     rewards = {
         Transmog({item = 3018, type = L['cloak']}), -- Hide of Lupos
         Transmog({item = 3227, type = L['staff']}) -- Nightbane Staff
-    }
+    },
+    pois = {POI({59592049, 71602300})}
 }) -- Lupos
 
 map.nodes[66202080] = Lupos()
-map.nodes[59592049] = Lupos()
-map.nodes[71602300] = Lupos()
 
 map.nodes[07923371] = Rare({
     id = 45811,
@@ -86,11 +85,10 @@ local Lord_Malathrom = Class('lord_malathrom', Rare, {
     location = L['in_crypt'],
     fgroup = 'malathrom',
     rewards = {Transmog({item = 4462, type = L['cloak']})}, -- Cloak of Rot
-    pois = {POI({23573520})}
+    pois = {POI({23573520, 20402700})}
 }) -- Lord Malathrom
 
 map.nodes[24203440] = Lord_Malathrom()
-map.nodes[20402700] = Lord_Malathrom()
 
 map.nodes[74207800] = Rare({
     id = 534,
@@ -111,13 +109,12 @@ map.nodes[46304000] = ns.node.AnniversaryBoss({
         Transmog({item = 150406, type = L['mail']}), -- Boots of the Endless Moor
         Transmog({item = 150410, type = L['plate']}), -- Acid Inscribed Greaves
         Spacer(), Section(L['shared_drops']),
+        Transmog({item = 150411, type = L['cloak']}), -- Green Dragonskin Cloak
         Transmog({item = 150429, type = L['dagger']}), -- Emerald Dragonfang
         Transmog({item = 150412, type = L['1h_mace']}), -- Hammer of Bestial Fury
         Transmog({item = 150393, type = L['1h_sword']}), -- Nightmare Blade
         Transmog({item = 150403, type = L['crossbow']}), -- Polished Ironwood Crossbow
-        Transmog({item = 150408, type = L['staff']}), -- Staff of Rampant Growth
-        Transmog({item = 150411, type = L['cloak']}), -- Green Dragonskin Cloak
-        Transmog({item = 150383, type = L['staff']}) -- Amberseal Keeper
+        Transmog({item = 150408, type = L['staff']}) -- Staff of Rampant Growth
     }
 }) -- Emeriss
 

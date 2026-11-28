@@ -34,8 +34,7 @@ map.nodes[69802920] = Rare({
     location = L['in_cave'],
     rewards = {
         Transmog({item = 6198, type = L['leather']}), -- Jurassic Wristguards
-        Transmog({item = 4463, type = L['cloth']}), -- Beaded Raptor Collar
-        ns.reward.Pet({item = 48124, id = 238}) -- Razormaw Hatchling
+        Transmog({item = 4463, type = L['cloth']}) -- Beaded Raptor Collar
     },
     pois = {POI({69503560})}
 }) -- Razormaw Matriarch

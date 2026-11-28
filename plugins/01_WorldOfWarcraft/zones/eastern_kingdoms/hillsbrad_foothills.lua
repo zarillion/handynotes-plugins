@@ -30,24 +30,11 @@ map.nodes[43603880] = Rare({
     }
 }) -- Skhowl
 
-map.nodes[56295470] = Rare({
-    id = 51022,
-    location = L['in_water'],
-    rewards = {Transmog({item = 6578, type = L['mail']})} -- Defender Leggings
-}) -- Chordix
-
-map.nodes[51808680] = Rare({
-    id = 50967,
-    rewards = {Transmog({item = 9805, type = L['cloak']})} -- Superior Cloak
-}) -- Craw the Ravager
-
 map.nodes[63168567] = Rare({
     id = 14275,
     faction = 'Horde',
     note = L['lower_floor'],
-    rewards = {
-        Transmog({item = 3053, type = L['mail']}) -- Humbert's Chestpiece
-    }
+    rewards = {Transmog({item = 3053, type = L['mail']})} -- Humbert's Chestpiece
 }) -- Tamra Stormpike
 
 map.nodes[49401840] = Rare({
@@ -59,11 +46,6 @@ map.nodes[49401840] = Rare({
         Transmog({item = 1678, type = L['mail']}) -- Black Ogre Kickers
     }
 }) -- Lo'Grosh
-
-map.nodes[46807600] = Rare({
-    id = 50955,
-    rewards = {Transmog({item = 6578, type = L['mail']})} -- Defender Leggings
-}) -- Carcinak
 
 -------------------------------------------------------------------------------
 ------------------------------------ SAFARI -----------------------------------

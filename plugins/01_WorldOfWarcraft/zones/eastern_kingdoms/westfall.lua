@@ -36,33 +36,29 @@ local Vultros = Class('vultros', Rare, {
     fgroup = 'vultros',
     rewards = {
         Transmog({item = 115348, type = L['cloak']}), -- Feathered Cape
-        Transmog({item = 115349, type = L['dagger']}), -- Talon of Vultros
-        Transmog({item = 68743, type = L['cloak']}) -- Imbued Infantry Cloak
-    }
+        Transmog({item = 115349, type = L['dagger']}) -- Talon of Vultros
+    },
+    pois = {POI({54602460, 49602780, 49003520, 56403520})}
 }) -- Vultros
 
 map.nodes[57601940] = Vultros()
-map.nodes[54602460] = Vultros()
-map.nodes[49602780] = Vultros()
-map.nodes[49003520] = Vultros()
-map.nodes[56403520] = Vultros()
 
 local Marisa = Class('marisa', Rare, {
     id = 599,
     fgroup = 'marisa',
+    location = '{map:55}',
     rewards = {
         Transmog({item = 4660, type = L['cloth']}), -- Walking Boots
         Transmog({item = 3019, type = L['cloth']}) -- Noble's Robe
-    }
+    },
+    pois = {POI({37605640, 56047070})}
 }) -- Marisa du'Paige
 
-deadmines.nodes[52805460] = Marisa({parent = map.id})
-deadmines.nodes[37605640] = Marisa()
-deadmines.nodes[56047070] = Marisa() -- confirmed
+deadmines.nodes[52805460] = Marisa({parent = {id = map.id, pois = {}}})
 
 map.nodes[42607660] = Rare({
     id = 596,
-    note = 'in deadmines',
+    location = '{map:55}',
     rewards = {
         Transmog({item = 3902, type = L['staff']}), -- Staff of Nobles
         Transmog({item = 1933, type = L['staff']}) -- Staff of Conjuring
@@ -108,26 +104,18 @@ local Reaper = Class('Reaper', Rare, {
     id = 573,
     fgroup = 'reaper',
     rewards = {
-        Transmog({item = 4434, type = L['cloth']}), -- Scarecrow Trousers
-        Transmog({item = 6267, type = L['cloth']}), -- Disciple's Pants
-        Transmog({item = 6269, type = L['leather']}), -- Pioneer Trousers
-        Transmog({item = 6337, type = L['mail']}) -- Infantry Leggings
-    }
+        Transmog({item = 4434, type = L['cloth']}) -- Scarecrow Trousers
+    },
+    pois = {POI({44403520, 55003180, 63206040})}
 }) -- Foe Reaper 4000
 
 map.nodes[38805160] = Reaper()
-map.nodes[44403520] = Reaper()
-map.nodes[55003180] = Reaper()
-map.nodes[63206040] = Reaper()
 
 map.nodes[28877465] = Rare({
     id = 520,
     rewards = {
         Transmog({item = 6179, type = L['cloak']}), -- Privateer's Cape
-        Transmog({item = 2235, type = L['dagger']}), -- Brackclaw
-        Transmog({item = 9786, type = L['cloak']}), -- Raider's Cloak
-        Transmog({item = 9763, type = L['mail']}), -- Cadet Leggings
-        Transmog({item = 9756, type = L['leather']}) -- Nomad Trousers
+        Transmog({item = 2235, type = L['dagger']}) -- Brackclaw
     },
     pois = {
         ns.poi.Path({

@@ -7,6 +7,7 @@ local L = ns.locale
 local Rare = ns.node.Rare
 local Safari = ns.node.Safari
 
+local Section = ns.reward.Section
 local Transmog = ns.reward.Transmog
 
 local POI = ns.poi.POI
@@ -33,6 +34,7 @@ map.nodes[47204560] = Rare({
     id = 2162,
     location = L['in_small_cave'],
     rewards = {
+        Section(L['shared_drops']),
         Transmog({item = 68745, type = L['leather']}), -- Imbued Primal Belt
         Transmog({item = 68746, type = L['cloak']}) -- Imbued Primal Cape
     }
