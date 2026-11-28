@@ -464,7 +464,7 @@ L['water_resistant_note'] = 'En el centro de un lago escondido en lo alto del ac
 L['peculiar_gem_note'] = 'Ves por la entrada del agujero oculto dentro de la cueva hasta {location:Pilar-Nido Vosh}.\n\n{note:El agujero está escondido contra la pared y requiere un salto inteligente.}\n\nAcércate a {npc:233550} y ella escapará dejando caer la {item:228938}.\n\n{note:Siguiente lugar:}\nSi {bug:no tienes} la {item:228941} ves al {location:Cráter de Un\'Goro} en {location:Kalimdor}.\n\nSi |cFF00FF00tienes|r la {item:228941} ves al {location:Paso de la Muerte} en los {location:Reinos del Este}.'
 
 -- KARAZHAN CATACOMBS
-L['karazhan_catacombs_label'] = 'Catacumbas de Karazhan'
+L['karazhan_catacombs_label'] = '{area:10638}'
 L['karazhan_catacombs_entrance_note'] = 'Coge la {item:228941} comenzando en el {location:Cráter de Un\'Goro} en {location:Kalimdor}\n\nCoge la {item:228938} comenzando en {location:Dornogal} en {location:Khaz Algar}\n\nCombina la gema y la llave para crear la {item:44124}.\n\nCon la {item:44124} en tu mochila y la {item:208092} activa, acércate a la puerta para revelar una entrada de instancia roja.'
 
 -- ORB 1
@@ -476,14 +476,14 @@ L['olgra_location'] = '{note:Hay cambios de ubicación según la finalización d
 
 -- ORB 2
 L['orb_2_label'] = 'Orbe 2'
-L['orb_2_note'] = 'Espera junto a {npc:153297} usando uno de los siguientes regalos de {npc:147393}:\n\n{item:168123}\n{item:175140}\n{item:168004}\n\nInvoca al {item:49912} y usa uno de los siguientes disfraces:\n\n{item:229413}\n{item:116812}\n\nEscribe {emote:/rezar} y espera a recibir la {item:53156}.\n\n{note:Otros jugadores alrededor que completen los pasos anteriores también pueden conseguir la {item:53156}.}\n\nVuelve a las {location:Catacumbas de Karazhan} y usa la llave para abrir ambas puertas en la sala con la fuente.'
+L['orb_2_note'] = 'Espera junto a {npc:153297} usando uno de los siguientes regalos de {npc:147393}:\n\n{item:168123}\n{item:175140}\n{item:168004}\n\nInvoca al {item:49912} y usa uno de los siguientes disfraces:\n\n{item:229413}\n{item:116812}\n\nEscribe {emote:/rezar} y espera a recibir la {item:53156}.\n\n{note:Otros jugadores alrededor que completen los pasos anteriores también pueden conseguir la {item:53156}.}\n\nVuelve a las {area:10638} y usa la llave para abrir ambas puertas en la sala con la fuente.'
 
 -- ORB 3
 L['orb_3_label'] = 'Orbe 3'
 
 L['astral_soup_label'] = 'Sopa astral'
 L['astral_chest_label'] = 'Cofre astral'
-L['astral_rewards_note'] = 'Ves a pescar en la {object:Sopa astral} para recibir la {item:228965}.\n\nUsa la {item:228965} para abrir el {object:Cofre astral} y conseguir las {item:228966}.\n\nAhora puedes recoger {item:228967} de las máquinas a lo largo de las {location:Catacumbas de Karazhan}.'
+L['astral_rewards_note'] = 'Ves a pescar en la {object:Sopa astral} para recibir la {item:228965}.\n\nUsa la {item:228965} para abrir el {object:Cofre astral} y conseguir las {item:228966}.\n\nAhora puedes recoger {item:228967} de las máquinas a lo largo de las {area:10638}.'
 
 L['decryption_machine_label'] = 'Máquina de descifrado'
 L['decryption_console_label'] = 'Consola de descifrado'
@@ -573,6 +573,22 @@ L['code_label'] = '%d en la %s'
 L['orb_9_label'] = 'Orbe 9'
 
 L['ak_decryption_console_note'] = 'Regresa a la entrada del agujero oculto dentro de la cueva hasta el {location:Pilar-Nido Vosh} de {location:Azj-Kahet}.\n\nEquípate tus {item:228966} para revelar una plataforma oculta.\n\nSeñala el {npc:230383} y usa las {item:228996} para alcanzar la plataforma. Teclea el código y abre el {object:Cofre cifrado} para recibir las {item:229348}.\n\n{object:Código}: 84847078'
+
+L['orb_10_label'] = nil
+L['orb_10_note'] = nil
+L['oddsight_hek_note'] = nil
+L['oddsight_papa_note'] = nil
+L['oddsight_tono_note'] = nil
+L['orb_11_label'] = nil
+L['orb_11_note'] = nil
+L['radiant_singer_note'] = nil
+L['orb_12_label'] = nil
+L['orb_12_note'] = nil
+L['felcyclist_ghost_label'] = nil
+L['felcyclist_ghost_note'] = nil
+L['felcyclist_golk_note'] = nil
+L['felcyclist_footlocker_note'] = nil
+L['felcyclist_footlocker_label'] = nil
 
 -------------------------------------------------------------------------------
 ---------------------------------- UNDERMINE ----------------------------------

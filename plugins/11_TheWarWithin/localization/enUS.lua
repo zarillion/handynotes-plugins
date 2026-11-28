@@ -463,7 +463,7 @@ L['water_resistant_note'] = 'In the center of a hidden lake high up in the cliff
 L['peculiar_gem_note'] = 'Take the hidden hole entrance within the cave down to {location:Pillar-nest Vosh}.\n\n{note:The hole is hidden against the wall and requires some clever jumping.}\n\nApproach {npc:233550} and she will run away dropping the {item:228938}.\n\n{note:Next Location:}\nIf you {bug:do not} have {item:228941} go to {location:Un\'Goro Crater} in {location:Kalimdor}.\n\nIf you |cFF00FF00do|r have the {item:228941} go to {location:Deadwind Pass} in {location:Eastern Kingdoms}.'
 
 -- KARAZHAN CATACOMBS
-L['karazhan_catacombs_label'] = 'Karazhan Catacombs'
+L['karazhan_catacombs_label'] = '{area:10638}'
 L['karazhan_catacombs_entrance_note'] = 'Collect the {item:228941} starting in {location:Un\'Goro Crater} in {location:Kalimdor}\n\nCollect the {item:228938} starting in {location:Dornogal} in {location:Khaz Algar}\n\nCombine the gem and the key to form the {item:44124}.\n\nWith the {item:44124} in your bag and the {item:208092} active approach the gate to reveal a red instance entrance.'
 
 -- ORB 1
@@ -475,14 +475,14 @@ L['olgra_location'] = '{note:Location changes based on the completion of {quest:
 
 -- ORB 2
 L['orb_2_label'] = 'Orb 2'
-L['orb_2_note'] = 'Stand next to the {npc:153297} using one of the following gifts of {npc:147393}:\n\n{item:168123}\n{item:175140}\n{item:168004}\n\nSummon {item:49912} and using one of the following costumes:\n\n{item:229413}\n{item:116812}\n\nType {emote:/pray} and wait to receive the {item:53156}.\n\n{note:Other players around completing the above steps you can also obtain {item:53156}.}\n\nReturn to the {location:Karazhan Catacombs} and use the key to open both doors in the room with the fountain.'
+L['orb_2_note'] = 'Stand next to the {npc:153297} using one of the following gifts of {npc:147393}:\n\n{item:168123}\n{item:175140}\n{item:168004}\n\nSummon {item:49912} and using one of the following costumes:\n\n{item:229413}\n{item:116812}\n\nType {emote:/pray} and wait to receive the {item:53156}.\n\n{note:Other players around completing the above steps you can also obtain {item:53156}.}\n\nReturn to the {area:10638} and use the key to open both doors in the room with the fountain.'
 
 -- ORB 3
 L['orb_3_label'] = 'Orb 3'
 
 L['astral_soup_label'] = 'Astral Soup'
 L['astral_chest_label'] = 'Astral Chest'
-L['astral_rewards_note'] = 'Go fishing in the {object:Astral Soup} to receive the {item:228965}.\n\nUse the {item:228965} to open the {object:Astral Chest} and recieve the {item:228966}.\n\nYou may now collect {item:228967} from machines around {location:Karazhan Catacombs}.'
+L['astral_rewards_note'] = 'Go fishing in the {object:Astral Soup} to receive the {item:228965}.\n\nUse the {item:228965} to open the {object:Astral Chest} and recieve the {item:228966}.\n\nYou may now collect {item:228967} from machines around {area:10638}.'
 
 L['decryption_machine_label'] = 'Decryption Machine'
 L['decryption_console_label'] = 'Decryption Console'
@@ -572,6 +572,27 @@ L['code_label'] = '%d on %s'
 L['orb_9_label'] = 'Orb 9'
 
 L['ak_decryption_console_note'] = 'Back to the hidden hole, entrance within the cave down to {location:Pillar-nest Vosh} in {location:Azj-Kahet}.\n\nEquip your {item:228966} to reveal a hidden platform.\n\nTarget the {npc:230383} and use the {item:228996} to reach platform. Enter the code and open the {object:Encrypted Chest} to recieve the {item:229348}.\n\n{object:Code}: 84847078'
+
+-- Orb 10
+L['orb_10_label'] = 'Orb 10'
+L['orb_10_note'] = '1. Loot a {item:200638} from the Secret Fish at the Bubble Bath Dive Bar in {location:The Waking Shores}. You must be dead to loot it, or wear the {item:202042}.\n\n2. Feed the {item:200638} to {npc:182086} at the cave to receive a {item:260522}.\n\n3. Place the {item:260522} in the nest at {location:Valdrakken}. If {npc:197973} and the shiny gift are missing, click the nearby {object:Papa\'s Feather} to call him home. He trades the {item:260522} for a {item:260532}.\n\n4. Ring the {item:260532} to lure {npc:184166} on the {location:Forbidden Reach} and pick the second dialogue option to receive the {item:260533}.'
+L['oddsight_hek_note'] = 'Loot a {item:200638} from the Secret Fish at the Bubble Bath Dive Bar ({location:The Waking Shores}). You must be dead to loot it, or wear the {item:202042}.\n\nFeed the {item:200638} to {npc:182086} to receive a {item:260522}.'
+L['oddsight_papa_note'] = 'Place the {item:260522} in the nest at {location:Valdrakken}. If {npc:197973} and the shiny gift are missing, click the nearby {object:Papa\'s Feather} to call him home.\n\nPapa trades the {item:260522} for a {item:260532}.'
+L['oddsight_tono_note'] = 'Ring the {item:260532} to lure {npc:184166}, a stealthed wanderer on the {location:Forbidden Reach}.\n\nPick the second dialogue option to receive the {item:260533}.'
+
+-- Orb 11
+L['orb_11_label'] = 'Orb 11'
+L['orb_11_note'] = '1. Obtain the {item:260533}.\n\n2. Join a 40-player raid at the {npc:255888} in {location:Hallowfall} and perform synchronized emotes in Measures. The leader starts and ends each Measure with {emote:/bow}; a correct Measure grants Harmony, while mistakes add Discord.\n\n3. Complete all 25 Measures to earn {achievement:61516}.\n\n{note:Optional for the {item:246973}.}'
+L['radiant_singer_note'] = 'Requires the {item:260533}.\n\nJoin a 40-player raid at the {npc:255888} in {location:Hallowfall} and perform synchronized emotes in Measures.\n\nAwards {achievement:61516}. Optional for the {item:246973}.'
+
+-- Orb 12
+L['orb_12_label'] = 'Orb 12'
+L['orb_12_note'] = '1. Use the {item:208092} near the southeast coast of {location:Suramar} to find the wandering {npc:252106} and spawn a {object:Web of Shadows}. Clicking it frees {npc:252106} and applies {spell:1268667}, and you begin carrying the Orb of Shadows.\n\n2. Carry the Orb of Shadows to {npc:88097} in {location:Azsuna}. You cannot mount, jump, swim, or take damage while carrying it; water walking helps, and {npc:256267} will try to steal the Orb of Shadows.\n\n3. Deliver the Orb of Shadows to receive a {item:262559} and a {item:262432} containing the {item:246973}.\n\n4. Return to the {area:10638} clock room and open the {object:Hidden Footlocker} with the buffs from the {item:260533} and {item:228966} to receive {item:262561}.'
+L['felcyclist_ghost_label'] = '{npc:252106}'
+L['felcyclist_ghost_note'] = 'Use the {item:208092} near the southeast coast of {location:Suramar} to reveal the wandering {npc:252106}. An extra action button spawns a {object:Web of Shadows}; clicking it frees {npc:252106}, applies {spell:1268667}, and you begin carrying the Orb of Shadows.\n\nCarry the Orb of Shadows to {npc:88097} in {location:Azsuna}. You cannot mount, jump, swim, or take damage while carrying it; water walking helps. {npc:256267} will try to steal the Orb of Shadows.'
+L['felcyclist_golk_note'] = 'Deliver the Orb of Shadows to {npc:88097}.\n\nRewards a {item:262559} and a {item:262432} containing the {item:246973}.'
+L['felcyclist_footlocker_note'] = 'In the center of the {area:10638} clock room, visible only with the {item:260533} and {item:228966} buffs while holding the {item:262559}.\n\nContains {item:262561}.'
+L['felcyclist_footlocker_label'] = 'Hidden Footlocker'
 
 -------------------------------------------------------------------------------
 ---------------------------------- UNDERMINE ----------------------------------

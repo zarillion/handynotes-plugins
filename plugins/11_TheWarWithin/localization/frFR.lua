@@ -462,7 +462,7 @@ L['water_resistant_note'] = 'Au centre d\'un lac caché en haut de la falaise en
 L['peculiar_gem_note'] = 'Descendez par le trou dissimulé dans la grotte jusqu\'au {location:Nid du pilier Vosh}.\n\n{note:Le trou est caché contre la paroi et nécessite quelques sauts précis.}\n\nApprochez-vous de {npc:233550} et elle s\'enfuira en laissant tomber la {item:228938}.\n\n{note:Lieu suivant :}\nSi vous {bug:n\'avez pas} la {item:228941}, allez au {location:Cratère d\'Un\'Goro} en {location:Kalimdor}.\n\nSi vous |cFF00FF00avez|r la {item:228941}, allez au {location:Défilé de Deuillevent} dans les {location:Royaumes de l’Est}.'
 
 -- KARAZHAN CATACOMBS
-L['karazhan_catacombs_label'] = 'Catacombes de Karazhan'
+L['karazhan_catacombs_label'] = '{area:10638}'
 L['karazhan_catacombs_entrance_note'] = 'Récupérez la {item:228941} en partant du {location:Cratère d\'Un\'Goro} en {location:Kalimdor}\n\nRécupérez la {item:228938} en partant de {location:Dornogal} en {location:Khaz Algar}\n\nCombinez la gemme et la clé pour obtenir la {item:44124}.\n\nUne fois la {item:44124} dans vos sacs et la {item:208092} active, approchez de la porte pour révéler une entrée d\'instance rouge.'
 
 -- ORB 1
@@ -474,14 +474,14 @@ L['olgra_location'] = '{note:L\'emplacement change en fonction de la réalisatio
 
 -- ORB 2
 L['orb_2_label'] = 'Orbe 2'
-L['orb_2_note'] = 'Placez-vous à côté du {npc:153297} en utilisant l\'un des dons de {npc:147393} suivants :\n\n{item:168123}\n{item:175140}\n{item:168004}\n\nInvoquez {item:49912} et utilisez l\'un des costumes suivants :\n\n{item:229413}\n{item:116812}\n\nTapez {emote:/prier} et attendez de recevoir la {item:53156}.\n\nRetournez aux {location:Catacombes de Karazhan} et utilisez la clé pour ouvrir les deux portes dans la pièce avec la fontaine.'
+L['orb_2_note'] = 'Placez-vous à côté du {npc:153297} en utilisant l\'un des dons de {npc:147393} suivants :\n\n{item:168123}\n{item:175140}\n{item:168004}\n\nInvoquez {item:49912} et utilisez l\'un des costumes suivants :\n\n{item:229413}\n{item:116812}\n\nTapez {emote:/prier} et attendez de recevoir la {item:53156}.\n\nRetournez aux {area:10638} et utilisez la clé pour ouvrir les deux portes dans la pièce avec la fontaine.'
 
 -- ORB 3
 L['orb_3_label'] = 'Orbe 3'
 
 L['astral_soup_label'] = 'Soupe astrale'
 L['astral_chest_label'] = 'Coffre astral'
-L['astral_rewards_note'] = 'Pêchez dans la {object:Soupe astrale} pour recevoir la {item:228965}.\n\nUtilisez la {item:228965} pour ouvrir le {object:Coffre astral} et recevoir les {item:228966}.\n\nVous pouvez maintenant récupérer des {item:228967} sur les machines situées dans les {location:Catacombes de Karazhan}.'
+L['astral_rewards_note'] = 'Pêchez dans la {object:Soupe astrale} pour recevoir la {item:228965}.\n\nUtilisez la {item:228965} pour ouvrir le {object:Coffre astral} et recevoir les {item:228966}.\n\nVous pouvez maintenant récupérer des {item:228967} sur les machines situées dans les {area:10638}.'
 
 L['decryption_machine_label'] = 'Machine de décryptage'
 L['decryption_console_label'] = 'Console de décryptage'
@@ -571,6 +571,22 @@ L['code_label'] = '%d sur %s'
 L['orb_9_label'] = 'Orbe 9'
 
 L['ak_decryption_console_note'] = 'Retournez à l\'entrée du trou caché dans la grotte du {location:Nid du pilier Vosh} à {location:Azj-Kahet}.\n\nÉquipez vos {item:228966} pour faire apparaître une plateforme cachée.\n\nCiblez le {npc:230383} et utilisez la {item:228996} pour accéder à la plateforme. Entrez le code et ouvrez le {object:Coffre codé} pour recevoir les {item:229348}.\n\n{object:Code}: 84847078'
+
+L['orb_10_label'] = nil
+L['orb_10_note'] = nil
+L['oddsight_hek_note'] = nil
+L['oddsight_papa_note'] = nil
+L['oddsight_tono_note'] = nil
+L['orb_11_label'] = nil
+L['orb_11_note'] = nil
+L['radiant_singer_note'] = nil
+L['orb_12_label'] = nil
+L['orb_12_note'] = nil
+L['felcyclist_ghost_label'] = nil
+L['felcyclist_ghost_note'] = nil
+L['felcyclist_golk_note'] = nil
+L['felcyclist_footlocker_note'] = nil
+L['felcyclist_footlocker_label'] = nil
 
 -------------------------------------------------------------------------------
 ---------------------------------- UNDERMINE ----------------------------------

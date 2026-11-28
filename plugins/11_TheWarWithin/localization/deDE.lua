@@ -464,7 +464,7 @@ L['water_resistant_note'] = 'In einer kleinen Höhle im Teich zwischen {location
 L['peculiar_gem_note'] = 'Springe in ein Loch in der Höhle des {location:Stütznest Vosh} runter.\n\n{note:Das Loch ist an der Wand versteckt und erfordert einige geschickte Sprünge.}\n\nNähere dich {npc:233550} und sie wird flüchten und den {item:228938} hinterlassen.\n\n{note:Nächster Ort:}\nWenn du den {item:228941} {bug:NICHT BESITZT} gehe zum {location:Krater von Un\'Goro} ({location:Kalimdor}).\n\nWenn du den {item:228941} |cFF00FF00BESITZT|r gehe zum {location:Gebirgspass der Totenwinde} ({location:Die Östlichen Königreiche}).'
 
 -- KARAZHAN CATACOMBS
-L['karazhan_catacombs_label'] = 'Die Katakomben von Karazhan'
+L['karazhan_catacombs_label'] = '{area:10638}'
 L['karazhan_catacombs_entrance_note'] = 'Sammle den {item:228941} im {location:Krater von Un\'Goro} ({location:Kalimdor})\n\nSammle den {item:228938} beginnend in {location:Dornogal} ({location:Khaz Algar}, {location:Insel von Dorn})\n\nKombiniere den Schlüssel und Edelstein, um den {item:44124} zu erhalten.\n\nMit dem {item:44124} in deinen Taschen und der {item:208092} aktiv nähere dich dem Gitter, um einen roten Instanzeingang zu offenbaren.'
 
 -- ORB 1
@@ -476,14 +476,14 @@ L['olgra_location'] = '{note:Die Position ändert sich je nach Abschluss der Que
 
 -- ORB 2
 L['orb_2_label'] = 'Kugel 2'
-L['orb_2_note'] = 'Stelle dich neben den {npc:153297} und benutze eines der Geschenke von {npc:147393}:\n\n{item:168123}\n{item:175140}\n{item:168004}\n\nBeschwöre dein Haustier {item:49912} und ziehe ihm eines der folgenden Kostüme an:\n\n{item:229413}\n{item:116812}\n\nBete ({emote:/beten}) und warte, den {item:53156} zu erhalten.\n\n{note:Du kannst den {item:53156} auch erhalten, wenn andere Spieler die oben genannten Schritte ausführen und du neben dem Obelisk stehst.}\n\nKehre in die {location:Katakomben von Karazhan} zurück und öffne die zwei Türen in dem Raum mit dem Brunnen.'
+L['orb_2_note'] = 'Stelle dich neben den {npc:153297} und benutze eines der Geschenke von {npc:147393}:\n\n{item:168123}\n{item:175140}\n{item:168004}\n\nBeschwöre dein Haustier {item:49912} und ziehe ihm eines der folgenden Kostüme an:\n\n{item:229413}\n{item:116812}\n\nBete ({emote:/beten}) und warte, den {item:53156} zu erhalten.\n\n{note:Du kannst den {item:53156} auch erhalten, wenn andere Spieler die oben genannten Schritte ausführen und du neben dem Obelisk stehst.}\n\nKehre in die {area:10638} zurück und öffne die zwei Türen in dem Raum mit dem Brunnen.'
 
 -- ORB 3
 L['orb_3_label'] = 'Kugel 3'
 
 L['astral_soup_label'] = 'Astralsuppe'
 L['astral_chest_label'] = 'Astraltruhe'
-L['astral_rewards_note'] = 'Angle in der {object:Astralsuppe}, um den {item:228965} zu erhalten.\n\nBenutze den {item:228965}, um die {object:Astraltruhe} zu öffnen und eine {item:228966} zu erhalten.\n\nSammle 9x {item:228967} in den {location:Katakomben von Karazhan}.'
+L['astral_rewards_note'] = 'Angle in der {object:Astralsuppe}, um den {item:228965} zu erhalten.\n\nBenutze den {item:228965}, um die {object:Astraltruhe} zu öffnen und eine {item:228966} zu erhalten.\n\nSammle 9x {item:228967} in den {area:10638}.'
 
 L['decryption_machine_label'] = 'Entschlüsselungskonsole' -- ???
 L['decryption_console_label'] = 'Entschlüsselungskonsole'
@@ -573,6 +573,22 @@ L['code_label'] = '%d zu %s'
 L['orb_9_label'] = 'Kugel 9'
 
 L['ak_decryption_console_note'] = 'Zurück in der versteckten Höhle im {location:Stütznest Vosh} in {location:Azj-Kahet}.\n\nSetze deine {item:228966} auf, um eine versteckte Plattform zu offenbaren.\n\nVisiere den {npc:230383} an und verwende das {item:228996}, um die Plattform zu erreichen. Gib den Code ein und öffne die {object:Verschlüsselte Truhe}, um das Reittier {item:229348} zu erhalten.\n\n{object:Code}: 84847078'
+
+L['orb_10_label'] = nil
+L['orb_10_note'] = nil
+L['oddsight_hek_note'] = nil
+L['oddsight_papa_note'] = nil
+L['oddsight_tono_note'] = nil
+L['orb_11_label'] = nil
+L['orb_11_note'] = nil
+L['radiant_singer_note'] = nil
+L['orb_12_label'] = nil
+L['orb_12_note'] = nil
+L['felcyclist_ghost_label'] = nil
+L['felcyclist_ghost_note'] = nil
+L['felcyclist_golk_note'] = nil
+L['felcyclist_footlocker_note'] = nil
+L['felcyclist_footlocker_label'] = nil
 
 -------------------------------------------------------------------------------
 ---------------------------------- UNDERMINE ----------------------------------

@@ -1,3 +1,7 @@
+# v174
+
+* Added the 10-12 o'clock felcycle steps: the Oddsight Focus chain, Radiant Singer, and the Fanatic Felcyclist ensemble.
+
 # v170
 
 * Moved the neighborhood (player housing) module to HandyNotes: Midnight.

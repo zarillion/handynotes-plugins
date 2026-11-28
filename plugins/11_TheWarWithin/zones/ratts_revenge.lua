@@ -73,6 +73,38 @@ local theWardensCourt = ns.maps[710] or
 local vaultOfTheWardens = ns.maps[711] or
                               Map({id = 711, settings = false, secret = true})
 
+-- 10 O'CLOCK ORB
+local wakingShores = ns.maps[2022] or Map({id = 2022, settings = false})
+local valdrakken = ns.maps[2112] or Map({id = 2112, settings = false})
+local forbiddenReach = ns.maps[2151] or Map({id = 2151, settings = false})
+
+-- 12 O'CLOCK ORB
+local suramar = ns.maps[680] or Map({id = 680, settings = false})
+
+local suramarRoute = {
+    82506740, 72406380, 71756560, 67705815, 66005825, 64705760, 62605455,
+    56405060, 52204980, 46405060, 41405200, 36904610, 35904785, 33904935,
+    32604680, 26605080, 24205560, 23205760, 22606500
+}
+local azsunaRoute = {
+    67101730, 66601840, 66601980, 66002100, 66202180, 65402320, 65002400,
+    63402980, 63203280, 59003680, 58003800, 58203860, 58604160, 58404180,
+    57804280
+}
+
+-- Toggle both ends of the route together, so switching maps does not require
+-- clicking the other node again.
+local SetFocus = Map.SetFocus
+function Map:SetFocus(node, coord, state, hover)
+    SetFocus(self, node, coord, state, hover)
+    if hover then return end
+    if self == suramar and coord == 82506740 then
+        SetFocus(azsuna, azsuna.nodes[57804280], 57804280, state, false)
+    elseif self == azsuna and coord == 57804280 then
+        SetFocus(suramar, suramar.nodes[82506740], 82506740, state, false)
+    end
+end
+
 -------------------------------------------------------------------------------
 
 local TORCH = ns.requirement.Toy(208092) -- Torch of Pyrreth
@@ -709,13 +741,86 @@ azjKahet.nodes[56151797] = RattsRevenge({
 -------------------------------- 10 O'CLOCK ORB -------------------------------
 -------------------------------------------------------------------------------
 
+wakingShores.nodes[66207020] = RattsRevenge({
+    label = '{npc:182086}',
+    note = L['oddsight_hek_note'],
+    pois = {POI({19403630})}, -- Bubble Bath Dive Bar
+    quest = 93688, -- hidden
+    requires = ns.requirement.Item(200638), -- Bubblefilled Flounder
+    rewards = {Item({item = 260522})} -- Duck Egg
+}) -- Hek the Hungry Hornswog
+
+valdrakken.nodes[40007820] = RattsRevenge({
+    label = '{npc:197973}',
+    note = L['oddsight_papa_note'],
+    quest = 93688, -- hidden
+    requires = ns.requirement.Item(260522), -- Duck Egg
+    rewards = {Item({item = 260532})} -- Tuskarr Dinner Bell
+}) -- Papa
+
+forbiddenReach.nodes[29804750] = RattsRevenge({
+    label = '{npc:184166}',
+    note = L['multiple_spawns'] .. '\n\n' .. L['oddsight_tono_note'],
+    pois = {
+        POI({
+            35304070, 37402320, 41303800, 54404640, 54605540, 62706140,
+            63905070, 73903760
+        })
+    },
+    quest = 93688, -- hidden
+    requires = ns.requirement.Item(260532), -- Tuskarr Dinner Bell
+    rewards = {Item({item = 260533})} -- Oddsight Focus
+}) -- To'no
+
 -------------------------------------------------------------------------------
 -------------------------------- 11 O'CLOCK ORB -------------------------------
 -------------------------------------------------------------------------------
 
+hallowfall.nodes[33205460] = RattsRevenge({
+    label = '{npc:255888}',
+    note = L['radiant_singer_note'],
+    quest = 93764, -- hidden
+    requires = ns.requirement.Item(260533), -- Oddsight Focus
+    rewards = {Achievement({id = 61516, oneline = true})} -- Radiant Singer
+}) -- Divine Flame of Beledar
+
 -------------------------------------------------------------------------------
 -------------------------------- 12 O'CLOCK ORB -------------------------------
 -------------------------------------------------------------------------------
+
+suramar.nodes[82506740] = RattsRevenge({
+    label = L['felcyclist_ghost_label'],
+    note = L['felcyclist_ghost_note'],
+    quest = 93765, -- hidden
+    requires = TORCH, -- Torch of Pyrreth
+    pois = {Path(suramarRoute)}
+}) -- Blurry Spirit
+
+azsuna.nodes[57804280] = RattsRevenge({
+    label = '{npc:88097}',
+    note = L['felcyclist_golk_note'],
+    quest = 93765, -- hidden
+    pois = {Path(azsunaRoute)},
+    rewards = {
+        Item({item = 262559}), -- Spare Key
+        Item({item = 262432}) -- Weathered Lockbox
+    }
+}) -- Golk the Rumble
+
+karazhanCatacombs.nodes[68502090] = RattsRevenge({
+    label = L['felcyclist_footlocker_label'],
+    note = L['felcyclist_footlocker_note'],
+    requires = {
+        ns.requirement.Item(260533), -- Oddsight Focus
+        ns.requirement.Spell(463749), -- Starry-Eyed Goggles
+        ns.requirement.Item(262559) -- Spare Key
+    },
+    rewards = {Item({item = 262561})}, -- Ratts' Journal, Page 317
+    IsCompleted = function(self)
+        if ns.PlayerHasItem(262561) then return true end
+        return Node.IsCompleted(self)
+    end
+}) -- Hidden Footlocker
 
 -------------------------------------------------------------------------------
 ---------------------------- KARAZHAN CATACOMB ORBS ---------------------------
@@ -806,6 +911,27 @@ local ORBS = {
         rewards = {
             Achievement({id = 40967, oneline = true}), -- Ratts' Revenge
             Mount({item = 229348, id = 1943}) -- Incognitro
+        }
+    },
+    [9] = {
+        label = L['orb_10_label'],
+        note = L['orb_10_note'],
+        quest = 93688, -- hidden
+        rewards = {Item({item = 260533})} -- Oddsight Focus
+    },
+    [8] = {
+        label = L['orb_11_label'],
+        note = L['orb_11_note'],
+        quest = 93764, -- hidden
+        rewards = {Achievement({id = 61516, oneline = true})} -- Radiant Singer
+    },
+    [7] = {
+        label = L['orb_12_label'],
+        note = L['orb_12_note'],
+        quest = 93765, -- hidden
+        rewards = {
+            Item({item = 262559}), -- Spare Key
+            Item({item = 262432}) -- Weathered Lockbox
         }
     }
 }
