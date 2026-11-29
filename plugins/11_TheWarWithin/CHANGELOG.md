@@ -1,3 +1,7 @@
+# v175
+
+* Localization updates
+
 # v174
 
 * Added the 10-12 o'clock felcycle steps: the Oddsight Focus chain, Radiant Singer, and the Fanatic Felcyclist ensemble.
