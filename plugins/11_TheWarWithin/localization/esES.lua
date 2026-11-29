@@ -574,21 +574,26 @@ L['orb_9_label'] = 'Orbe 9'
 
 L['ak_decryption_console_note'] = 'Regresa a la entrada del agujero oculto dentro de la cueva hasta el {location:Pilar-Nido Vosh} de {location:Azj-Kahet}.\n\nEquípate tus {item:228966} para revelar una plataforma oculta.\n\nSeñala el {npc:230383} y usa las {item:228996} para alcanzar la plataforma. Teclea el código y abre el {object:Cofre cifrado} para recibir las {item:229348}.\n\n{object:Código}: 84847078'
 
-L['orb_10_label'] = nil
-L['orb_10_note'] = nil
-L['oddsight_hek_note'] = nil
-L['oddsight_papa_note'] = nil
-L['oddsight_tono_note'] = nil
-L['orb_11_label'] = nil
-L['orb_11_note'] = nil
-L['radiant_singer_note'] = nil
-L['orb_12_label'] = nil
-L['orb_12_note'] = nil
-L['felcyclist_ghost_label'] = nil
-L['felcyclist_ghost_note'] = nil
-L['felcyclist_golk_note'] = nil
-L['felcyclist_footlocker_note'] = nil
-L['felcyclist_footlocker_label'] = nil
+-- Orb 10
+L['orb_10_label'] = 'Orbe 10'
+L['orb_10_note'] = '1. Despoja una {item:200638} del Pez secreto en el Bar de buceo con baño de burbujas de {location:Orillas del Despertar}. Debes estar muerto para despojarlo, o llevar las {item:202042}.\n\n2. Alimenta a {npc:182086} con la {item:200638} en la cueva para conseguir un {item:260522}.\n\n3. Coloca el {item:260522} en el nido de {location:Valdrakken}. Si {npc:197973} y el regalo brillante faltan, haz click en la {object:Pluma de papá} cercana para llamarlo de vuelta. Papá intercambia el {item:260522} por una {item:260532}.\n\n4. Haz sonar la {item:260532} para atraer al {npc:184166} del {location:Confín Olvidado} y selecciona la segunda opción de diálogo para conseguir el {item:260533}.'
+L['oddsight_hek_note'] = 'Despoja una {item:200638} del Pez secreto en el Bar de buceo con baño de burbujas de {location:Orillas del Despertar}. Debes estar muerto para despojarlo, o llevar las {item:202042}.\n\nAlimenta a {npc:182086} con la {item:200638} para conseguir un {item:260522}.'
+L['oddsight_papa_note'] = 'Coloca el {item:260522} en el nido de {location:Valdrakken}. Si {npc:197973} y el regalo brillante faltan, haz click en la {object:Pluma de papá} cercana para llamarlo de vuelta.\n\nPapá intercambia el {item:260522} por una {item:260532}.'
+L['oddsight_tono_note'] = 'Haz sonar la {item:260532} para atraer al {npc:184166}, un vagabundo sigiloso del {location:Confín Olvidado}.\n\nSelecciona la segunda opción de diálogo para conseguir el {item:260533}.'
+
+-- Orb 11
+L['orb_11_label'] = 'Orbe 11'
+L['orb_11_note'] = '1. Consigue el {item:260533}.\n\n2. Únete a una raid de 40 jugadores en la {npc:255888} de {location:Santificación} y realizar gestos sincronizados al compás. El líder comienza y finaliza cada compás con {emote:/bow}. Un compás correcto garantiza Armonía mientras que uno incorrecto otorga Discordia.\n\n3. Completa los 25 compases para ganar el logro {achievement:61516}.\n\n{note:Opcional para la {item:246973}.}'
+L['radiant_singer_note'] = 'Requiere el {item:260533}.\n\nÚnete a una raid de 40 jugadores en la {npc:255888} de {location:Santificación} y realizar gestos sincronizados al compás.\n\nOtorga el logro {achievement:61516}. Opcional para la {item:246973}.'
+
+-- Orb 12
+L['orb_12_label'] = 'Orbe 12'
+L['orb_12_note'] = '1. Usa la {item:208092} cerca de la costa sureste de {location:Suramar} para encontrar el {npc:252106} errante y hacer aparecer una {object:Telaraña de las Sombras}. Haz click en ella parar liberar al {npc:252106} y que te aplique {spell:1268667} con lo que comenzarás a portar el Orbe de Sombras.\n\n2. Lleva el Orbe de Sombras a {npc:88097} en {location:Azsuna}. No puedes montar, saltar, nadar ni sufrir daño mientras lo llevas encima. Caminar sobre el agua ayuda, y {npc:256267} intentará robar el Orbe de las Sombras.\n\n3. Entrega el Orbe de Sombras para conseguir una {item:262559} y un {item:262432} que contiene la {item:246973}.\n\n4. Vuelve a la sala del reloj de las {area:10638} y abre el {object:Baúl oculto} con los buffs del {item:260533} y las {item:228966} para conseguir {item:262561}.'
+L['felcyclist_ghost_label'] = '{npc:252106}'
+L['felcyclist_ghost_note'] = 'Usa la {item:208092} cerca de la costa sureste de {location:Suramar} para encontrar el {npc:252106} errante. Un botón extra de acción hace aparecer una {object:Telaraña de las Sombras}. Haciendo click en ella libera al {npc:252106}, te aplica {spell:1268667}, y comienzas a portar el Orbe de Sombras.\n\nLleva el Orbe de Sombras a {npc:88097} en {location:Azsuna}. No puedes montar, saltar, nadar ni sufrir daño mientras lo llevas encima. Caminar sobre el agua ayuda. {npc:256267} intentará robar el Orbe de las Sombras.'
+L['felcyclist_golk_note'] = 'Entrega el Orbe de Sombras a {npc:88097}.\n\nOtorga una {item:262559} y un {item:262432} que contiene la {item:246973}.'
+L['felcyclist_footlocker_note'] = 'En el centro la sala del reloj de las {area:10638}, sólo visible con los buffs del {item:260533} y las {item:228966}, hay un {object:Baúl oculto}.\n\nContiene {item:262561}.'
+L['felcyclist_footlocker_label'] = 'Baúl oculto'
 
 -------------------------------------------------------------------------------
 ---------------------------------- UNDERMINE ----------------------------------
