@@ -376,8 +376,9 @@ tws.nodes[54572038] = SecretsOfAzeroth({
         L['soa_05_torch_of_pyrreth_note_b'],
     quest = {
         77282, -- Artifact Secured
-        78201 -- Account-wide?
+        78201 -- Account-wide completion
     },
+    questAny = true,
     questDeps = 77521, -- Clue 04 complete
     playerHasItem = {208135}, -- Torch of Pyrreth
     rewards = {

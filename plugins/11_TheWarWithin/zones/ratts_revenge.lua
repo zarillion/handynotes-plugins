@@ -150,17 +150,17 @@ dornogal.nodes[55022896] = RattsRevenge({
     label = '{npc:230042}', -- Dalaran Survivor
     note = L['carefully_penned_note'],
     quest = 84684, -- ![Ratt's Race]
-    rewards = {Item({item = 228934, bag = true})}, -- Carefully Penned Note
-    rlabel = Gray('1/5')
+    rlabel = Gray('1/5'),
+    rewards = {Item({item = 228934, bag = true})} -- Carefully Penned Note
 }) -- Carefully Penned Note
 
 azjKahet.nodes[69339332] = RattsRevenge({
     label = '{item:228935}',
     note = L['unfinished_note'],
-    pois = {Entrance({68789326})},
     quest = 84684, -- ![Ratt's Race]
+    rlabel = Gray('2/5'),
     rewards = {Item({item = 228935, bag = true})}, -- Unfinished Note
-    rlabel = Gray('2/5')
+    pois = {Entrance({68789326})}
 }) -- Unfinished Note
 
 cityOfThreads.nodes[31502076] = RattsRevenge({
@@ -168,26 +168,26 @@ cityOfThreads.nodes[31502076] = RattsRevenge({
     note = L['hastily_scrawled_note'],
     parent = azjKahet,
     quest = 84684, -- ![Ratt's Race]
-    rewards = {Item({item = 228936, bag = true})}, -- Hastily Scrawled Note
-    rlabel = Gray('3/5')
+    rlabel = Gray('3/5'),
+    rewards = {Item({item = 228936, bag = true})} -- Hastily Scrawled Note
 }) -- Hastily Scrawled Note
 
 hallowfall.nodes[50728663] = RattsRevenge({
     label = '{item:228937}',
     note = L['water_resistant_note'],
-    pois = {Entrance({49048542})},
     quest = 84684, -- ![Ratt's Race]
+    rlabel = Gray('4/5'),
     rewards = {Item({item = 228937, bag = true})}, -- Water-Resistant Note
-    rlabel = Gray('4/5')
+    pois = {Entrance({49048542})}
 }) -- Water-Resistant Note
 
 azjKahet.nodes[56381746] = RattsRevenge({
     label = '{item:228938}',
     note = L['peculiar_gem_note'],
-    pois = {Entrance({55121888})},
     quest = 84684, -- ![Ratt's Race]
+    rlabel = Gray('5/5'),
     rewards = {Item({item = 228938, bag = true})}, -- Peculiar Gem
-    rlabel = Gray('5/5')
+    pois = {Entrance({55121888})}
 }) -- Peculiar Gem
 
 -------------------------------------------------------------------------------
@@ -322,8 +322,8 @@ karazhanCatacombs.nodes[51187830] = RattsRevenge({
     label = L['astral_soup_label'],
     note = L['astral_rewards_note'],
     quest = HATE_QUESTS, -- hidden
-    rewards = {Item({item = 228965, bag = true})}, -- Astral Key
-    rlabel = Gray('1/2')
+    rlabel = Gray('1/2'),
+    rewards = {Item({item = 228965, bag = true})} -- Astral Key
 }) -- Astral Soup
 
 karazhanCatacombs.nodes[48187996] = RattsRevenge({
@@ -331,9 +331,9 @@ karazhanCatacombs.nodes[48187996] = RattsRevenge({
     label = L['astral_chest_label'],
     note = L['astral_rewards_note'],
     quest = HATE_QUESTS, -- hidden
-    rewards = {Toy({item = 228966})}, -- Starry-Eyed Goggles
     requires = ns.requirement.Item(228965), -- Astral Key
-    rlabel = Gray('2/2')
+    rlabel = Gray('2/2'),
+    rewards = {Toy({item = 228966})} -- Starry-Eyed Goggles
 }) -- Astral Chest
 
 local PieceOfHate = Class('PieceOfHate', Item, {item = 228967})
@@ -350,8 +350,8 @@ for num, machine in ipairs(CODE_MACHINES) do
         note = machine.note,
         quest = machine.quest,
         requires = ns.requirement.Spell(463749), -- Starry-Eyed Goggles
-        rewards = {PieceOfHate()},
-        rlabel = Gray(num .. '/9')
+        rlabel = Gray(num .. '/9'),
+        rewards = {PieceOfHate()}
     })
 end
 
@@ -360,8 +360,8 @@ local SlotMachine = Class('SlotMachine', RattsRevenge, {
     label = L['slot_machine_label'],
     quest = 84786, -- hidden
     requires = ns.requirement.Spell(463749), -- Starry-Eyed Goggles
-    rewards = {PieceOfHate()}, -- Piece of Hate
-    rlabel = Gray('9/9')
+    rlabel = Gray('9/9'),
+    rewards = {PieceOfHate()} -- Piece of Hate
 }) -- Slot Machine
 
 function SlotMachine.getters:note()
@@ -418,6 +418,8 @@ ohn.nodes[84402500] = RattsRevenge({
 azsuna.nodes[65604880] = RattsRevenge({
     label = '{npc:91079}',
     note = format(L['vashti_note'], C_CurrencyInfo.GetCoinTextureString(5000000)),
+    quest = 84780, -- hidden
+    rewards = {Item({item = 228987, bag = true})}, -- Scroll of Fel Binding
     pois = {
         POI({66002220}), -- Ending
         Path({
@@ -425,9 +427,7 @@ azsuna.nodes[65604880] = RattsRevenge({
             63202980, 63403120, 63403320, 64203500, 65203640, 65603680,
             66203940, 66404040, 66604300, 66604500, 66404660, 65804820, 65604880
         })
-    },
-    quest = 84780, -- hidden
-    rewards = {Item({item = 228987, bag = true})} -- Scroll of Fel Binding
+    }
 }) -- Vashti the Wandering Merchant
 
 westernPlaguelands.nodes[52048304] = RattsRevenge({
@@ -444,9 +444,9 @@ local JeremyFeasel = Class('JeremyFeasel', RattsRevenge, {
     label = '{npc:232048}',
     location = L['zarhym_note'],
     parent = 554, -- Timeless Isle
-    pois = {Entrance({43074129})},
     quest = 84781, -- ![Master of Secrets]
-    rewards = {Item({item = 228995, quest = 84781})} -- Golden Muffin
+    rewards = {Item({item = 228995, quest = 84781})}, -- Golden Muffin
+    pois = {Entrance({43074129})}
 }) -- Jeremy Feasel
 
 function JeremyFeasel.getters:note()
@@ -585,9 +585,9 @@ azsuna.nodes[45978406] = OwlOfTheWatchers()
 theWardensCourt.nodes[18907747] = RattsRevenge({
     label = '{item:229046}',
     note = L['sentry_statue_note'],
-    pois = {Entrance({21807747})},
     quest = 84823, -- hidden
-    rewards = {Item({item = 229046, bag = true})} -- Sentry Statue
+    rewards = {Item({item = 229046, bag = true})}, -- Sentry Statue
+    pois = {Entrance({21807747})}
 }) -- Chamber of Night
 
 vaultOfTheWardens.nodes[60694836] = RattsRevenge({
@@ -739,7 +739,6 @@ end
 azjKahet.nodes[56151797] = RattsRevenge({
     label = L['decryption_console_label'],
     note = L['ak_decryption_console_note'],
-    pois = {Entrance({55121888})},
     quest = 84854, -- hidden
     questDeps = 84837, -- hidden
     requires = {
@@ -749,7 +748,8 @@ azjKahet.nodes[56151797] = RattsRevenge({
     rewards = {
         Achievement({id = 40967, oneline = true}), -- Ratts' Revenge
         Mount({item = 229348, id = 1943}) -- Incognitro
-    }
+    },
+    pois = {Entrance({55121888})}
 }) -- Decryption Console
 
 -------------------------------------------------------------------------------
@@ -759,10 +759,17 @@ azjKahet.nodes[56151797] = RattsRevenge({
 wakingShores.nodes[66207020] = RattsRevenge({
     label = '{npc:182086}',
     note = L['oddsight_hek_note'],
-    pois = {POI({19403630})}, -- Bubble Bath Dive Bar
     quest = 93688, -- hidden
     requires = ns.requirement.Item(200638), -- Bubblefilled Flounder
-    rewards = {Item({item = 260522})} -- Duck Egg
+    rewards = {Item({item = 260522})}, -- Duck Egg
+    pois = {
+        POI({
+            19403630, -- Bubble Bath Dive Bar
+            label = '{npc:197531}',
+            icon = 970822, -- Bubblefilled Flounder
+            scale = 2.5
+        })
+    }
 }) -- Hek the Hungry Hornswog
 
 valdrakken.nodes[40007820] = RattsRevenge({
@@ -776,15 +783,15 @@ valdrakken.nodes[40007820] = RattsRevenge({
 forbiddenReach.nodes[29804750] = RattsRevenge({
     label = '{npc:184166}',
     note = L['multiple_spawns'] .. '\n\n' .. L['oddsight_tono_note'],
+    quest = 93688, -- hidden
+    requires = ns.requirement.Item(260532), -- Tuskarr Dinner Bell
+    rewards = {Item({item = 260533})}, -- Oddsight Focus
     pois = {
         POI({
             35304070, 37402320, 41303800, 54404640, 54605540, 62706140,
             63905070, 73903760
         })
-    },
-    quest = 93688, -- hidden
-    requires = ns.requirement.Item(260532), -- Tuskarr Dinner Bell
-    rewards = {Item({item = 260533})} -- Oddsight Focus
+    }
 }) -- To'no
 
 -------------------------------------------------------------------------------
@@ -805,8 +812,8 @@ hallowfall.nodes[33205460] = RattsRevenge({
 -------------------------------------------------------------------------------
 
 suramar.nodes[82506740] = RattsRevenge({
-    label = L['felcyclist_ghost_label'],
-    note = L['felcyclist_ghost_note'],
+    label = L['felcyclist_lily_label'],
+    note = L['felcyclist_lily_note'],
     quest = 93765, -- hidden
     requires = TORCH, -- Torch of Pyrreth
     pois = {Path(suramarRoute)}
@@ -816,11 +823,11 @@ azsuna.nodes[57804280] = RattsRevenge({
     label = '{npc:88097}',
     note = L['felcyclist_golk_note'],
     quest = 93765, -- hidden
-    pois = {Path(azsunaRoute)},
     rewards = {
         Item({item = 262559}), -- Spare Key
         Item({item = 262432}) -- Weathered Lockbox
-    }
+    },
+    pois = {Path(azsunaRoute)}
 }) -- Golk the Rumble
 
 karazhanCatacombs.nodes[68502090] = RattsRevenge({
@@ -966,10 +973,10 @@ for i = 1, 12 do
             label = orb.label,
             minimap = false,
             note = orb.note,
-            pois = {POI({poi}), Path({coordinates, poi})},
             quest = orb.quest,
             achievement = orb.achievement,
-            rewards = orb.rewards or nil
+            rewards = orb.rewards or nil,
+            pois = {POI({poi}), Path({coordinates, poi})}
         })
     end
 end

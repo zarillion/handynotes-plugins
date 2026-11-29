@@ -1,3 +1,9 @@
+# v176
+
+* The Secret Fish POI at the Bubble Bath Dive Bar now uses the Secret Fish NPC, a fish icon, and a larger size.
+* Orb 10 notes now link to the Secret Fish NPC instead of naming it in plain text.
+* Localization updates
+
 # v175
 
 * Ratt's Revenge nodes now show their completion state in the top-right corner.

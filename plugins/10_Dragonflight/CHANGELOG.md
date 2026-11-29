@@ -1,3 +1,7 @@
+# v176
+
+* The Torch of Pyrreth node now hides after obtaining the torch.
+
 # v172
 
 * The 14-hour rare tooltip now shows the next rare in the rotation and its zone.
