@@ -115,6 +115,21 @@ local RattsRevenge = Class('RattsRevenge', Node, {
     group = ns.groups.RATTS_REVENGE
 })
 
+function RattsRevenge:IsCompleted()
+    if self.achievement then
+        local completed = select(4, GetAchievementInfo(self.achievement))
+        return completed and true or false
+    end
+    return Node.IsCompleted(self)
+end
+
+function RattsRevenge.getters:rlabel()
+    if not self.quest and not self.achievement and
+        not rawget(self, 'IsCompleted') then return nil end
+    if not self:IsCompleted() then return Red(L['incomplete']) end
+    return Green(L['completed'])
+end
+
 -------------------------------------------------------------------------------
 ------------------------------ INERT PECULIAR KEY -----------------------------
 -------------------------------------------------------------------------------
@@ -780,6 +795,7 @@ hallowfall.nodes[33205460] = RattsRevenge({
     label = '{npc:255888}',
     note = L['radiant_singer_note'],
     quest = 93764, -- hidden
+    achievement = 61516, -- Radiant Singer
     requires = ns.requirement.Item(260533), -- Oddsight Focus
     rewards = {Achievement({id = 61516, oneline = true})} -- Radiant Singer
 }) -- Divine Flame of Beledar
@@ -811,7 +827,7 @@ karazhanCatacombs.nodes[68502090] = RattsRevenge({
     label = L['felcyclist_footlocker_label'],
     note = L['felcyclist_footlocker_note'],
     requires = {
-        ns.requirement.Item(260533), -- Oddsight Focus
+        ns.requirement.Spell(1266536), -- Gift of Oddsight
         ns.requirement.Spell(463749), -- Starry-Eyed Goggles
         ns.requirement.Item(262559) -- Spare Key
     },
@@ -836,23 +852,27 @@ end
 
 local OrbNode = Class('OrbNode', RattsRevenge)
 
-function OrbNode.getters:rlabel()
-    if not self.quest then return Red(L['incomplete']) end
+function OrbNode:IsOrbCompleted()
+    if self.achievement then
+        local completed = select(4, GetAchievementInfo(self.achievement))
+        return completed and true or false
+    end
+    if not self.quest then return false end
     for i, quest in ipairs(self.quest) do
         if not C_QuestLog.IsQuestFlaggedCompleted(quest) then
-            return Red(L['incomplete'])
+            return false
         end
     end
+    return true
+end
+
+function OrbNode.getters:rlabel()
+    if not self:IsOrbCompleted() then return Red(L['incomplete']) end
     return Green(L['completed'])
 end
 
 function OrbNode.getters:icon()
-    if not self.quest then return 'peg_rd' end
-    for i, quest in ipairs(self.quest) do
-        if not C_QuestLog.IsQuestFlaggedCompleted(quest) then
-            return 'peg_rd'
-        end
-    end
+    if not self:IsOrbCompleted() then return 'peg_rd' end
     return 'peg_gn'
 end
 
@@ -923,6 +943,7 @@ local ORBS = {
         label = L['orb_11_label'],
         note = L['orb_11_note'],
         quest = 93764, -- hidden
+        achievement = 61516, -- Radiant Singer
         rewards = {Achievement({id = 61516, oneline = true})} -- Radiant Singer
     },
     [7] = {
@@ -947,6 +968,7 @@ for i = 1, 12 do
             note = orb.note,
             pois = {POI({poi}), Path({coordinates, poi})},
             quest = orb.quest,
+            achievement = orb.achievement,
             rewards = orb.rewards or nil
         })
     end

@@ -1,5 +1,9 @@
 # v175
 
+* Ratt's Revenge nodes now show their completion state in the top-right corner.
+* The Radiant Singer step now uses the Radiant Singer achievement instead of its hidden quest to determine completion.
+* The Hidden Footlocker now requires the Gift of Oddsight buff instead of the Oddsight Focus item.
+* Updated the Orb of Shadows notes with the extra action spell and an orange Writhing Corruption warning.
 * Localization updates
 
 # v174
