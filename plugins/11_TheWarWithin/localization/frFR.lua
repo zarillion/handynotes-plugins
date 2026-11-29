@@ -572,21 +572,27 @@ L['orb_9_label'] = 'Orbe 9'
 
 L['ak_decryption_console_note'] = 'Retournez à l\'entrée du trou caché dans la grotte du {location:Nid du pilier Vosh} à {location:Azj-Kahet}.\n\nÉquipez vos {item:228966} pour faire apparaître une plateforme cachée.\n\nCiblez le {npc:230383} et utilisez la {item:228996} pour accéder à la plateforme. Entrez le code et ouvrez le {object:Coffre codé} pour recevoir les {item:229348}.\n\n{object:Code}: 84847078'
 
-L['orb_10_label'] = nil
-L['orb_10_note'] = nil
-L['oddsight_hek_note'] = nil
-L['oddsight_papa_note'] = nil
-L['oddsight_tono_note'] = nil
-L['orb_11_label'] = nil
-L['orb_11_note'] = nil
-L['radiant_singer_note'] = nil
-L['orb_12_label'] = nil
-L['orb_12_note'] = nil
+-- Orb 10
+L['orb_10_label'] = 'Orbe 10'
+L['orb_10_note'] = '1. Récupérez une {item:200638} sur un {npc:197531} au Bar Bain à bulles, aux {location:Rivages de l\'Éveil}. Vous devez être mort pour le récupérer, ou porter les {item:202042}.\n\n2. Nourrissez {npc:182086} avec la {item:200638} dans la grotte pour recevoir un {item:260522}.\n\n3. Placez l’{item:260522} dans le nid situé à {location:Valdrakken}. Si {npc:197973} et le cadeau brillant ne sont pas présents, cliquez sur la {object:Plume de papa} à proximité pour l’appeler. Il vous échangera l\'{item:260522} contre une {item:260532}.\n\n4. Faites tinter la {item:260532} pour attirer {npc:184166} aux {location:Confins interdits}, puis choisissez la deuxième option de dialogue pour recevoir le {item:260533}.'
+L['oddsight_hek_note'] = 'Récupérez une {item:200638} sur un {npc:197531} au Bar Bain à bulles ({location:Rivages de l\'Éveil}). Vous devez être mort pour le récupérer, ou porter les {item:202042}.\n\n2. Nourrissez {npc:182086} avec la {item:200638} pour recevoir un {item:260522}.'
+L['oddsight_papa_note'] = 'Placez l’{item:260522} dans le nid situé à {location:Valdrakken}. Si {npc:197973} et le cadeau brillant ne sont pas présents, cliquez sur la {object:Plume de papa} à proximité pour l’appeler.\n\nIl vous échangera l\'{item:260522} contre une {item:260532}.'
+L['oddsight_tono_note'] = 'Faites tinter la {item:260532} pour attirer {npc:184166}, un vagabond furtif qui se trouve aux {location:Confins interdits}.\n\nChoisissez la deuxième option de dialogue pour recevoir le {item:260533}.'
+
+-- Orb 11
+L['orb_11_label'] = 'Orbe 11'
+L['orb_11_note'] = '1. Obtenez le {item:260533}.\n\n2. Rejoignez un raid de 40 joueurs près de la {npc:255888} à {location:Sainte-Chute} et effectuez des emotes synchronisées au rythme des Mesures. Le chef d\'orchestre commence et termine chaque Mesure avec l\'emote {emote:/bow}. une Mesure réussie confère de l’Harmonie, tandis que les erreurs ajoutent de la Discorde.\n\n3. Terminez les 25 Mesures pour obtenir le haut-fait {achievement:61516}.\n\n{note:Facultatif pour l’{item:246973}.}'
+L['radiant_singer_note'] = 'Requiert le {item:260533}.\n\nRejoignez un raid de 40 joueurs près de la {npc:255888} à {location:Sainte-Chute} et effectuez des emotes synchronisées représentant des Mesures.\n\nPermet d\'obtenir le haut-fait {achievement:61516}. Optionnel pour l\'{item:246973}.'
+
+-- Orb 12
+L['orb_12_label'] = 'Orbe 12'
+L['orb_12_note'] =
+    '1. Formez un groupe et utilisez la {item:208092} près de la côte au sud-est de {location:Suramar} pour rechercher les ombres cachées. La torche réagit lorsque vous vous approchez, mais les ombres se déplacent rapidement. Le bouton d’action supplémentaire {spell:1267094} n’apparaîtra donc peut-être qu’une fraction de seconde lorsque vous serez juste au-dessus. Interagissez avec la {object:Toile des ombres} pour libérer le {object:Lys crépusculaire} et appliquer {spell:1268667}.\n\n2. Escortez le joueur portant le {object:Lys crépusculaire} jusqu’à {npc:88097} sur {location:Azsuna}. {note:Le porteur ne doit pas sauter, attaquer des créatures, se faire toucher ni tomber à l\'eau. Utilisez {spell:3714} et {spell:1706} pour aider le porteur à éviter l\'eau. Le groupe doit vaincre les {npc:256267} qui apparaissent sans cesse et attaquent le porteur. Utilisez les {item:228966} pour contrer l’effet visuel de {spell:1279380}.}\n\n3. Remettez le {object:Lys crépusculaire} à {npc:88097} pour recevoir une {item:262559} et un {item:262432} contenant l\'{item:246973}.\n\n4. Retournez dans salle des orbes dans les {area:10638} et ouvrez le {object:Cantine cachée} à l\'aide des buffs donnés par les {item:260533} et le {item:228966} pour obtenir l\'objet {item:262561}.'
 L['felcyclist_lily_label'] = 'Lys crépusculaire'
-L['felcyclist_lily_note'] = nil
-L['felcyclist_golk_note'] = nil
-L['felcyclist_footlocker_note'] = nil
-L['felcyclist_footlocker_label'] = nil
+L['felcyclist_lily_note'] = 'Formez un groupe et utilisez la {item:208092} près de la côte au sud-est de {location:Suramar} pour rechercher les ombres cachées. La torche réagit lorsque vous vous approchez, mais les ombres se déplacent rapidement. Le bouton d’action supplémentaire {spell:1267094} n’apparaîtra donc peut-être qu’une fraction de seconde lorsque vous serez juste au-dessus. Interagissez avec la {object:Toile des ombres} pour libérer le {object:Lys crépusculaire} et appliquer {spell:1268667}.\n\nEscortez le joueur portant le {object:Lys crépusculaire} jusqu’à {npc:88097} sur {location:Azsuna}. {note:Le porteur ne doit pas sauter, attaquer des créatures, se faire toucher ni tomber à l\'eau. Utilisez {spell:3714} et {spell:1706} pour aider le porteur à éviter l\'eau. Le groupe doit vaincre les {npc:256267} qui apparaissent sans cesse et attaquent le porteur. Utilisez les {item:228966} pour contrer l’effet visuel de {spell:1279380}.}'
+L['felcyclist_golk_note'] = 'Remettez le {object:Lys crépusculaire} à {npc:88097} pour recevoir une {item:262559} et un {item:262432} contenant l\'{item:246973}.'
+L['felcyclist_footlocker_note'] = 'Au centre de la salle des orbes dans les {area:10638}, visible uniquement avec les buffs {item:260533} et {item:228966} tout en tenant l\'objet {item:262559}.\n\nContient {item:262561}.'
+L['felcyclist_footlocker_label'] = 'Cantine cachée'
 
 -------------------------------------------------------------------------------
 ---------------------------------- UNDERMINE ----------------------------------
