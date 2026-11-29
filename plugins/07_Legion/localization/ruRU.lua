@@ -236,15 +236,15 @@ L['durian_strongfruit_note'] = nil
 --------------------------------- ACROSS ZONES --------------------------------
 -------------------------------------------------------------------------------
 
-L['in_house'] = nil
-L['in_small_cottage'] = nil
+L['in_house'] = 'Внутри дома.'
+L['in_small_cottage'] = 'В небольшом домике.'
 
-L['glimmering_treasure_chest'] = nil
-L['small_treasure_chest'] = nil
-L['treasure_chest'] = nil
-L['treasures_discovered'] = nil
+L['glimmering_treasure_chest'] = 'Сверкающий сундук с сокровищами'
+L['small_treasure_chest'] = 'Маленький сундук с сокровищами'
+L['treasure_chest'] = 'Сундук с сокровищами'
+L['treasures_discovered'] = 'сокровищ найдено'
 
-L['general_pet_tamer_note'] = nil
+L['general_pet_tamer_note'] = '{note:Появляется только тогда, когда активно соответствующее локальное задание.}'
 
-L['options_icons_safari'] = nil
-L['options_icons_safari_desc'] = nil
+L['options_icons_safari'] = '{achievement:11233}'
+L['options_icons_safari_desc'] = 'Показывать расположение боевых питомцев для достижения {achievement:11233}.'
