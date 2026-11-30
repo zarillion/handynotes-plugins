@@ -31,13 +31,13 @@ L['options_icons_legion_war_supplies_desc'] = nil
 ------------------------------------ ARGUS ------------------------------------
 -------------------------------------------------------------------------------
 
-L['drops_fel_spotted_egg'] = nil
-L['fel_spotted_egg_contains'] = nil
+L['drops_fel_spotted_egg'] = 'Добыча: {item:153190}'
+L['fel_spotted_egg_contains'] = '{item:153190} может содержать'
 
-L['goblin_glider_treasure_note'] = nil
-L['lightforged_warframe_treasure_note'] = nil
-L['lights_judgement_treasure_note'] = nil
-L['shroud_of_arcane_echoes_treasures_note'] = nil
+L['goblin_glider_treasure_note'] = 'Используйте {item:109076}, чтобы спланировать к сокровищу.'
+L['lightforged_warframe_treasure_note'] = 'Активируйте {item:152098} у {npc:121365} на борту {npc:126426}.\n\nИспользуйте {item:152098} и {spell:250434}, чтобы расплавить камни и найти сокровище.'
+L['lights_judgement_treasure_note'] = 'Активируйте {item:151830} у {npc:121365} на борту {npc:126426}.\n\nИспользуйте {item:151830}, чтобы взорвать камни и найти сокровище.'
+L['shroud_of_arcane_echoes_treasures_note'] = 'Активируйте {item:151912} у {npc:121365} на борту {npc:126426}.\n\nИспользуйте {item:151912}, чтобы открыть сокровище.\n\n{note:"Открываются только тем, кто обладает силой Авгари".}'
 
 -------------------------------------------------------------------------------
 ------------------------------------ AZSUNA -----------------------------------
