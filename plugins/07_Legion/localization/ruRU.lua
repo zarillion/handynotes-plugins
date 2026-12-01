@@ -89,15 +89,27 @@ L['options_icons_higher_dimensional_learning_desc'] = nil
 --------------------------------- BROKEN SHORE --------------------------------
 -------------------------------------------------------------------------------
 
-L['bringing_home_the_beacon_note'] = nil
+L['bringing_home_the_beacon_note'] = 'Находясь под {npc:127264}, вы получаете положительный эффект {spell:240640}.\n\nУбивайте демонов, чтобы добыть различные |cFFFFFD00Маяки Церберакса|r.'
 
-L['options_icons_bringing_home_the_beacon'] = nil
-L['options_icons_bringing_home_the_beacon_desc'] = nil
+L['options_icons_bringing_home_the_beacon'] = '{achievement:11802}'
+L['options_icons_bringing_home_the_beacon_desc'] = 'Показывать расположение {npc:127264} для достижения {achievement:11802}.'
 
-L['hidden_wyrmtongue_cache_label'] = nil
-L['in_horde_ship'] = nil
-L['broken_shore_worldboss_note'] = nil
-L['sentinax_rare_note'] = nil
+L['hidden_wyrmtongue_cache_label'] = 'Скрытый тайник змееуста'
+L['in_horde_ship'] = 'Внутри потерпевшего крушение дирижабля Орды.'
+L['broken_shore_worldboss_note'] = 'Появляется только тогда, когда построено здание {location:Разрушитель Пустоты}. За один цикл появляется только один мировой босс.'
+L['sentinax_rare_note'] = [[
+Чтобы призвать боссов, вам нужно убивать противников и использовать маяки для открытия порталов под {npc:127264}, пока на вас действует эффект {spell:240640}.
+
+Для призыва {npc:%d} требуется:
+{item:%d}
+->
+{item:%d}
+->
+{item:%d}
+
+Когда построено здание {location:Разрушитель Пустоты}, {npc:120898} продает предмет {item:147775}, который можно использовать на {npc:120751s} до 50 раз в день.
+После этого из порталов будут появляться элитные противники с повышенным шансом добычи предмета {item:%d}.
+]]
 
 -------------------------------------------------------------------------------
 ----------------------------------- DALARAN -----------------------------------
