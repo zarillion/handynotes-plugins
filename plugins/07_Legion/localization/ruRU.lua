@@ -3,7 +3,6 @@ local ADDON_NAME, ns = ...
 local L = ns.NewLocale('ruRU')
 if not L then return end
 
--- local Gold = ns.color.Gold
 
 -------------------------------------------------------------------------------
 -------------------------------- ANTORAN WASTES -------------------------------
@@ -116,33 +115,33 @@ L['sentinax_rare_note'] = [[
 -------------------------------------------------------------------------------
 
 -- Midnight tz per region: US=>PST, KR=>KST, EU=>CET, TW=>CST, CN=>CST
--- local tz = ({'PST', 'KST', 'CET', 'CST', 'CST'})[GetCurrentRegion()] or UNKNOWN
+local tz = ({'PST', 'KST', 'CET', 'CST', 'CST'})[GetCurrentRegion()] or UNKNOWN
 
-L['sheddles_chest'] = nil
-L['shoe_shine_kit_note'] = nil
-L['wand_simulated_life_note'] = nil
+L['sheddles_chest'] = 'Сундук Шеддла'
+L['shoe_shine_kit_note'] = 'Каждую ночь с субботы на воскресенье в полночь (' .. tz .. ') {npc:97003} ставит свой сундук на землю на пару часов, а затем уходит.'
+L['wand_simulated_life_note'] = 'Наверху, на столе.'
 
-L['sir_galveston_note'] = nil
-L['amalia_note'] = nil
-L['tiffany_nelson_note'] = nil
-L['bohdi_sunwayver_note'] = nil
+L['sir_galveston_note'] = 'Ты готов, сэр Муркстон? Сражайся доблестно!'
+L['amalia_note'] = 'Лаешь громко, да не кусаешь.'
+L['tiffany_nelson_note'] = 'Ну, посмотрим, на что ты способен!'
+L['bohdi_sunwayver_note'] = 'Солнце вышло - питомцы на прогулку!'
 
 -------------------------------------------------------------------------------
 ----------------------------------- EREDATH -----------------------------------
 -------------------------------------------------------------------------------
 
-L['kaara_the_pale_note'] = nil
-L['turek_the_lucid_note'] = nil
+L['kaara_the_pale_note'] = 'С {npc:126860} больше не падает {item:153190}'
+L['turek_the_lucid_note'] = 'В {location:Оронаарском провале}'
 
-L['ancient_eredar_cache'] = nil
-L['ancient_eredar_cache_note'] = nil
-L['void_seeped_cache'] = nil
-L['void_seeped_cache_note'] = nil
+L['ancient_eredar_cache'] = 'Древний эредарский тайник'
+L['ancient_eredar_cache_note'] = 'Существует 6 уникальных {object:Древних эредарских тайников}, каждый из которых может появиться в определенных местах.'
+L['void_seeped_cache'] = 'Тронутый Бездной тайник'
+L['void_seeped_cache_note'] = 'Существует 2 уникальных {object:Тронутых Бездной тайника}, каждый из которых может появиться в определенных местах. {note:Они не содержат предметов для трансмогрификации.}'
 
-L['options_icons_ancient_eredar_cache'] = nil
-L['options_icons_ancient_eredar_cache_desc'] = nil
-L['options_icons_void_seeped_cache'] = nil
-L['options_icons_void_seeped_cache_desc'] = nil
+L['options_icons_ancient_eredar_cache'] = 'Древний эредарский тайник'
+L['options_icons_ancient_eredar_cache_desc'] = 'Показывать возможные места появления {object:Древних эредарских тайников} (ежедневные сундуки).'
+L['options_icons_void_seeped_cache'] = 'Тронутый Бездной тайник'
+L['options_icons_void_seeped_cache_desc'] = 'Показывать возможные места появления {object:Тронутых Бездной тайников} (ежедневные сундуки).'
 
 -------------------------------------------------------------------------------
 --------------------------------- HIGHMOUNTAIN --------------------------------
