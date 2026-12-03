@@ -146,33 +146,33 @@ L['options_icons_void_seeped_cache_desc'] = 'Показывать возможн
 --------------------------------- HIGHMOUNTAIN --------------------------------
 -------------------------------------------------------------------------------
 
-L['odrogg_note'] = nil
-L['grixis_tinypop_note'] = nil
-L['bredda_tenderhide_note'] = nil
-L['unethical_adventurers'] = nil
-L['unethical_adventurers_note'] = nil
-L['taurson_note'] = nil
-L['arru_note'] = nil
-L['tt_hoc'] = nil
-L['steamy_jewelry_box'] = nil
-L['flamescale_note'] = nil
-L['amateur_hunters_note'] = nil
-L['treasure_40482'] = nil
-L['mrrklr_note'] = nil
-L['mytna_talonscreech_note'] = nil
-L['devouring_darkness_note'] = nil
-L['totally_safe_treasure_chest'] = nil
-L['rocfeather_kite_note'] = nil
+L['odrogg_note'] = 'Думаешь, сможешь одолеть моих улиток?'
+L['grixis_tinypop_note'] = 'Это будет проще простого!'
+L['bredda_tenderhide_note'] = 'Пусть победит храбрейший!'
+L['unethical_adventurers'] = 'Безнравственные искатели приключений'
+L['unethical_adventurers_note'] = 'Нажмите на {object:Похоже, никем не охраняемые сокровища}, чтобы призвать {npc:Безнравственных искателей приключений}.'
+L['taurson_note'] = 'Поговорите с {npc:97653} и вызовите его на бой.\nКогда вы победите его, появится {object:Приз Таурсона}.'
+L['arru_note'] = 'Поговорите с {npc:97215}, чтобы начать схватку с {npc:97220}.\n\nКогда {npc:97215} приручит медведя, в глубине небольшой пещеры появится {object:Украденные припасы Громового Тотема}.'
+L['tt_hoc'] = 'Внизу, в {location:Зале Вождей}.'
+L['steamy_jewelry_box'] = 'Запотевший сундучок с драгоценностями'
+L['flamescale_note'] = 'Используйте {object:Забытую удочку}, чтобы призвать {npc:97793}.'
+L['amateur_hunters_note'] = 'После победы над тремя {npc:Начинающими охотниками} в глубине небольшой пещеры появится {object:Побитый сундук}.'
+L['treasure_40482'] = 'На носу огромной статуи.'
+L['mrrklr_note'] = 'Освободите {npc:98754}, чтобы появился {npc:98311}.'
+L['mytna_talonscreech_note'] = 'Поговорите с {npc:97579}, чтобы начать бой против {npc:97593}.'
+L['devouring_darkness_note'] = 'Погасите все {npc:97543}, чтобы призвать {npc:100495}.'
+L['totally_safe_treasure_chest'] = 'Совершенно безопасный сундук с сокровищами'
+L['rocfeather_kite_note'] = 'Объедините {item:131809}, {item:131926} и {item:131927} с {item:131810}, чтобы получить {item:131811}.'
 
 -------------------------------------------------------------------------------
 ----------------------------------- KROKUUN -----------------------------------
 -------------------------------------------------------------------------------
 
-L['eredar_war_supplies'] = nil
-L['eredar_war_supplies_note'] = nil
+L['eredar_war_supplies'] = 'Эредарские военные припасы'
+L['eredar_war_supplies_note'] = 'Существует 7 уникальных {object:Эредарских военных припасов}, каждый из которых может появиться в определенных местах.'
 
-L['options_icons_eredar_war_supplies'] = nil
-L['options_icons_eredar_war_supplies_desc'] = nil
+L['options_icons_eredar_war_supplies'] = 'Эредарские военные припасы'
+L['options_icons_eredar_war_supplies_desc'] = 'Показывать возможные места появления {object:Эредарских военных припасов} (ежедневные сундуки).'
 
 -------------------------------------------------------------------------------
 ---------------------------------- STORMHEIM ----------------------------------
