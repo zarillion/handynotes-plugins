@@ -7,23 +7,23 @@ if not L then return end
 -------------------------------- ANTORAN WASTES -------------------------------
 -------------------------------------------------------------------------------
 
-L['commander_texlaz_note'] = nil
-L['doomcaster_suprax_note'] = nil
-L['mother_rosula_note'] = nil
-L['reziera_the_seer_note'] = nil
-L['squadron_commander_vishax_note'] = nil
-L['ven_orn_note'] = nil
+L['commander_texlaz_note'] = 'Больше не требует, чтобы локальное задание {quest:48831} было активным. Воспользуйтесь зеленым порталом.'
+L['doomcaster_suprax_note'] = 'Больше не требует трех игроков. Просто встаньте на руну, чтобы призвать {npc:127703}.'
+L['mother_rosula_note'] = 'Соберите 100 {item:152999} с {npc:126073} и объедините их, чтобы создать {item:153013}. Используйте {item:153013} на ее луже Скверны.'
+L['reziera_the_seer_note'] = 'Находясь под действием эффекта {spell:254174}, соберите 500 {item:153021}, чтобы купить {item:153226} у {npc:128134}. Используйте {item:153226}, чтобы перенести вас (и вашу группу) к {npc:127706}.'
+L['squadron_commander_vishax_note'] = 'Добудьте {item:152890} с {npc:127598}.\n\nСоберите {item:152941}, {item:152940} и {item:152891} с {npc:127597} и {npc:127596}.\n\nИспользуйте {item:152890}, чтобы получить задание {quest:49007}.\n\n{note:Этим заданием можно поделиться.}'
+L['ven_orn_note'] = 'Войдите в пещеру пауков, поверните направо и спуститесь в другую небольшую пещеру. Она находится в глубине этого второго зала.'
 
-L['the_many_faced_devourer_note'] = nil
-L['the_many_faced_devourer_checklist'] = nil
+L['the_many_faced_devourer_note'] = 'Добудьте {item:152786} с {npc:126193} и {npc:126171} на {location:Костяном склоне падальщиков}.\n\nСоберите {item:152991}, {item:152992} и {item:152993}.\n\nПризовите {npc:127581} у {npc:127442}.\n\n{note:Если вы не видите {npc:127442}, возможно, потребуется перезайти в игру.}'
+L['the_many_faced_devourer_checklist'] = Gold('Список предметов (в сумках или банке):')
 
-L['orix_the_all_seer_note'] = nil
+L['orix_the_all_seer_note'] = 'Продает коллекционные предметы в обмен на {item:153021}.'
 
-L['legion_war_supplies'] = nil
-L['legion_war_supplies_note'] = nil
+L['legion_war_supplies'] = 'Военные припасы Легиона'
+L['legion_war_supplies_note'] = 'Существует 9 уникальных {object:Военных припасов Легиона}, каждый из которых может появиться в определенных местах.'
 
-L['options_icons_legion_war_supplies'] = nil
-L['options_icons_legion_war_supplies_desc'] = nil
+L['options_icons_legion_war_supplies'] = 'Военные припасы Легиона'
+L['options_icons_legion_war_supplies_desc'] = 'Показывать возможные места появления {object:Военных припасов Легиона} (ежедневные сундуки).'
 
 -------------------------------------------------------------------------------
 ------------------------------------ ARGUS ------------------------------------
