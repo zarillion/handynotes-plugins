@@ -1,7 +1,8 @@
--- French translation by Lightuky EU-Khaz Modan
 local ADDON_NAME, ns = ...
 local L = ns.NewLocale('ruRU')
 if not L then return end
+
+local Gold = ns.color.Gold
 
 -------------------------------------------------------------------------------
 -------------------------------- ANTORAN WASTES -------------------------------
