@@ -178,21 +178,21 @@ L['options_icons_eredar_war_supplies_desc'] = 'Показывать возмож
 -------------------------------------------------------------------------------
 ---------------------------------- STORMHEIM ----------------------------------
 -------------------------------------------------------------------------------
-L['to_stormheim'] = nil
-L['to_helheim'] = nil
+L['to_stormheim'] = 'Портал в Штормхейм'
+L['to_helheim'] = 'Портал в Хельхейм'
 
-L['trapper_jarrun_note'] = nil
-L['robert_craig_note'] = nil
-L['stormtalon_note'] = nil
-L['going_up_note'] = nil
-L['nameless_king_note'] = nil
-L['captain_brvet_note'] = nil
-L['mother_clacker_note'] = nil
-L['thane_irglov_note'] = nil
+L['trapper_jarrun_note'] = 'Готовься к обороне, смертный.'
+L['robert_craig_note'] = 'Фас!'
+L['stormtalon_note'] = 'Постарайтесь не убить его с одного удара, иначе не сможете оседлать.'
+L['going_up_note'] = 'Заберитесь на вершину {location:Дозора Нашала} в {location:Штормхейме}.' -- wowhead.com/achievement=10627
+L['nameless_king_note'] = 'Используйте {object:Чашу для даров}, чтобы призвать {npc:92763}.'
+L['captain_brvet_note'] = 'Используйте {object:Рог Адской Пасти}, чтобы призвать {npc:92685}.'
+L['mother_clacker_note'] = 'Поговорите с {npc:92343} и убейте {npc:92349}, чтобы призвать {npc:91780}.'
+L['thane_irglov_note'] = 'Победите защитников, чтобы его можно было атаковать.'
 
-L['hook_and_sinker'] = nil
-L['forsaken_deathsquad'] = nil
-L['worgen_stalkers'] = nil
+L['hook_and_sinker'] = '{npc:92590} и {npc:92591}'
+L['forsaken_deathsquad'] = 'Команда смерти Отрекшихся'
+L['worgen_stalkers'] = 'Воргены-охотники'
 
 -------------------------------------------------------------------------------
 ----------------------------------- SURAMAR -----------------------------------
