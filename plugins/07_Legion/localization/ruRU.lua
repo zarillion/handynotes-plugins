@@ -198,17 +198,17 @@ L['worgen_stalkers'] = 'Воргены-охотники'
 ----------------------------------- SURAMAR -----------------------------------
 -------------------------------------------------------------------------------
 
-L['varenne_note'] = nil
-L['master_tamer_flummox_note'] = nil
-L['aulier_note'] = nil
-L['myonix_note'] = nil
-L['arcanist_lylandre_note'] = nil
-L['gorgroth_note'] = nil
-L['inside_temple_of_faladora'] = nil
-L['inside_falanaar_tunnels'] = nil
-L['ancient_mana_chunk'] = nil
-L['dusty_coffer'] = nil
-L['protected_treasure_chest'] = nil
+L['varenne_note'] = 'Мне нужно вернуться к готовке!'
+L['master_tamer_flummox_note'] = 'Взамешателю не нужны питомцы! Взамешатель их СЕЙЧАС съест!'
+L['aulier_note'] = 'Давай начнем твой урок смирения.'
+L['myonix_note'] = '{bug:В настоящее время работает с ошибкой: требуется перезайти в игру, чтобы засчитался прогресс для достижения {achievement:11265}.}'
+L['arcanist_lylandre_note'] = 'Чтобы атаковать ее, необходимо снять барьеры, нажав на кристаллы.'
+L['gorgroth_note'] = 'Используйте {object:Ключ от портала}, чтобы призвать {npc:110832}.'
+L['inside_temple_of_faladora'] = 'Внутри {location:Храма Фал\'адоры}.'
+L['inside_falanaar_tunnels'] = 'Внутри {location:Туннелей Фаланаара}.'
+L['ancient_mana_chunk'] = 'Кусок древней маны'
+L['dusty_coffer'] = 'Запылившийся реликварий'
+L['protected_treasure_chest'] = 'Защищенный сундук с сокровищами'
 
 -------------------------------------------------------------------------------
 ---------------------------------- VAL'SHARA ----------------------------------
