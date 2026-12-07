@@ -3,7 +3,7 @@ local L = ns.NewLocale('ruRU')
 if not L then return end
 
 local Gold = ns.color.Gold
-
+-- Russian translation by ZamestoTV
 -------------------------------------------------------------------------------
 -------------------------------- ANTORAN WASTES -------------------------------
 -------------------------------------------------------------------------------
@@ -42,47 +42,47 @@ L['shroud_of_arcane_echoes_treasures_note'] = 'Активируйте {item:1519
 ------------------------------------ AZSUNA -----------------------------------
 -------------------------------------------------------------------------------
 
-L['arcavellus_note'] = nil
-L['beacher_note'] = nil
-L['brogozog_note'] = nil
-L['chief_bitterbrine_note'] = nil
-L['devious_sunrunner_note'] = nil
-L['doomlord_kazrok_note'] = nil
-L['felwing_note'] = nil
-L['golza_note'] = nil
-L['infernal_lord_note'] = nil
-L['inquisitor_tivos_note'] = nil
-L['shaliman_note'] = nil
+L['arcavellus_note'] = 'Убивайте {npc:90242} и {npc:90243}, пока не появится редкий монстр.'
+L['beacher_note'] = 'Недоступно, когда активно локальное задание {wq:Рейд хеларьяров: Серые мели}.'
+L['brogozog_note'] = 'Поговорите с {npc:91097}.'
+L['chief_bitterbrine_note'] = 'На корабле, на нижней палубе.'
+L['devious_sunrunner_note'] = 'Используйте {object:Силовой портал} в небольшой пещере. Не забудьте открыть сундук.'
+L['doomlord_kazrok_note'] = 'Поговорите с {npc:91580}.'
+L['felwing_note'] = 'Поговорите с {npc:105913}, а затем убивайте {npc:105919}, пока не появится редкий монстр.'
+L['golza_note'] = 'Протрубите в {object:Рог сирены}, затем убивайте {npc:90774} и {npc:90778}, пока не появится редкий монстр.'
+L['infernal_lord_note'] = 'Нажмите на {object:Склад инферналов} и убивайте {npc:90797}, пока не появится редкий монстр.'
+L['inquisitor_tivos_note'] = 'Используйте {object:Портал Легиона}. Он находится на нижнем уровне.'
+L['shaliman_note'] = 'Бродит вокруг водоема.'
 
-L['disputed_treasure'] = nil
-L['in_academy'] = nil
-L['in_oceanus_cove'] = nil
-L['seemingly_unguarded_treasure'] = nil
-L['seemingly_unguarded_treasure_note'] = nil
-L['treasure_37958'] = nil
-L['treasure_37980'] = nil
-L['treasure_40711'] = nil
-L['treasure_42282'] = nil
-L['treasure_42283'] = nil
-L['treasure_42287'] = nil
-L['treasure_42339'] = nil
+L['disputed_treasure'] = 'Оспариваемые сокровища'
+L['in_academy'] = 'Внутри {location:Академии Нар\'таласа}.'
+L['in_oceanus_cove'] = 'Внутри {location:Бухты Океания}.'
+L['seemingly_unguarded_treasure'] = 'Похоже, никем не охраняемые сокровища'
+L['seemingly_unguarded_treasure_note'] = 'Попробуйте открыть {object:Похоже, никем не охраняемые сокровища}, а затем победите несколько волн {npc:94167}.'
+L['treasure_37958'] = 'На нижнем уровне здания.'
+L['treasure_37980'] = 'Используйте {object:Силовой портал} на разрушенном мосту.'
+L['treasure_40711'] = 'Используйте {object:Силовой портал} внутри башни.'
+L['treasure_42282'] = 'На балконе в углу.'
+L['treasure_42283'] = 'На втором этаже.'
+L['treasure_42287'] = 'Под водой.'
+L['treasure_42339'] = 'Не разбудите медведей.'
 
-L['nightwatcher_merayl_note'] = nil
+L['nightwatcher_merayl_note'] = 'Построиться!'
 
-L['book_1'] = nil
-L['book_2'] = nil
-L['book_3'] = nil
-L['book_4'] = nil
-L['book_5'] = nil
-L['book_6'] = nil
-L['book_7'] = nil
+L['book_1'] = 'Книга 1 (Воскресенье)'
+L['book_2'] = 'Книга 2 (Понедельник)'
+L['book_3'] = 'Книга 3 (Вторник)'
+L['book_4'] = 'Книга 4 (Среда)'
+L['book_5'] = 'Книга 5 (Четверг)'
+L['book_6'] = 'Книга 6 (Пятница)'
+L['book_7'] = 'Книга 7 (Суббота)'
 
-L['higher_dimensional_learning_location'] = nil
-L['higher_dimensional_learning_note'] = nil
-L['higher_dimensional_learning_disclaimer'] = nil
+L['higher_dimensional_learning_location'] = 'Находится на вершине башни.'
+L['higher_dimensional_learning_note'] = 'Купите {item:129276} у {npc:107376} в {location:Разрушенном дворце}. Используйте {item:129276} каждый день, чтобы телепортироваться к разным книгам.\n\nКнига 1: Воскресенье\nКнига 2: Понедельник\nКнига 3: Вторник\nКнига 4: Среда\nКнига 5: Четверг\nКнига 6: Пятница\nКнига 7: Суббота'
+L['higher_dimensional_learning_disclaimer'] = '{note:Телепортация к месту расположения книги не гарантирует, что она уже появилась. Возможно, придется подождать или заглянуть позже.}'
 
-L['options_icons_higher_dimensional_learning'] = nil
-L['options_icons_higher_dimensional_learning_desc'] = nil
+L['options_icons_higher_dimensional_learning'] = '{achievement:11175}'
+L['options_icons_higher_dimensional_learning_desc'] = 'Показывать места расположения книг для достижения {achievement:11175}.'
 
 -------------------------------------------------------------------------------
 --------------------------------- BROKEN SHORE --------------------------------
