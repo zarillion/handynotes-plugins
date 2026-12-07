@@ -214,34 +214,34 @@ L['protected_treasure_chest'] = 'Защищенный сундук с сокро
 ---------------------------------- VAL'SHARA ----------------------------------
 -------------------------------------------------------------------------------
 
-L['anthydas_note'] = nil
-L['elandris_note'] = nil
-L['gathenak_note'] = nil
-L['gorebeak_note'] = nil
-L['jinikki_note'] = nil
-L['kiranys_note'] = nil
-L['mad_henryk_note'] = nil
-L['skulvrax_note'] = nil
-L['theryssia_note'] = nil
-L['unguarded_thistleleaf_treasure'] = nil
+L['anthydas_note'] = 'Откройте сундук с сокровищами на втором этаже здания рядом с умывальником.'
+L['elandris_note'] = 'Недоступно, когда активно локальное задание вторжения Легиона {wq:Долина Ужаса}.'
+L['gathenak_note'] = 'Поговорите с {npc:112472}.'
+L['gorebeak_note'] = 'Поговорите с {npc:92111}.'
+L['jinikki_note'] = 'Поговорите с {npc:93677} и убивайте {npc:93684s}, пока не появится редкий противник.'
+L['kiranys_note'] = 'Нажмите на {object:Вибрирующую чародейскую ловушку}.'
+L['mad_henryk_note'] = 'Наступите в {npc:109602}.'
+L['skulvrax_note'] = 'Воскресите {npc:92334} и следуйте за ней.'
+L['theryssia_note'] = 'Прочитайте надпись на могильной плите {npc:94194}.'
+L['unguarded_thistleleaf_treasure'] = 'Неохраняемые сокровища племени Листа Чертополоха'
 
-L['in_darkpens'] = nil
-L['treasure_38366'] = nil
-L['treasure_38386'] = nil
-L['treasure_38387'] = nil
-L['treasure_38391'] = nil
-L['treasure_38943'] = nil
-L['treasure_39069'] = nil
-L['treasure_39074'] = nil
-L['treasure_39080'] = nil
-L['treasure_39083'] = nil
-L['treasure_39088'] = nil
-L['treasure_39093'] = nil
+L['in_darkpens'] = 'Внутри {location:Темных казематов}.'
+L['treasure_38366'] = 'Под корнями дерева.'
+L['treasure_38386'] = 'На балконе второго этажа.'
+L['treasure_38387'] = 'В небольшой пещере под таверной. Вход находится позади здания.'
+L['treasure_38391'] = 'Спрятано за деревом.'
+L['treasure_38943'] = 'Поднимитесь по правой лестнице.'
+L['treasure_39069'] = 'На балконе второго этажа.'
+L['treasure_39074'] = 'Под деревом.'
+L['treasure_39080'] = 'В подвале. Вам нужно начать цепочку заданий с {quest:38643} у {npc:92688}, а затем выполнить {quest:38644} у {npc:92683}.'
+L['treasure_39083'] = 'Спрятано в дереве.'
+L['treasure_39088'] = 'Спрятано в озере между корнями.'
+L['treasure_39093'] = 'На реке под корнями.'
 
-L['grumpy_note'] = nil
+L['grumpy_note'] = 'Наверху в горящем здании.'
 
-L['xorvasc_note'] = nil
-L['durian_strongfruit_note'] = nil
+L['xorvasc_note'] = 'Я - твой худший кошмар.'
+L['durian_strongfruit_note'] = 'Если придется...'
 
 -------------------------------------------------------------------------------
 --------------------------------- ACROSS ZONES --------------------------------
