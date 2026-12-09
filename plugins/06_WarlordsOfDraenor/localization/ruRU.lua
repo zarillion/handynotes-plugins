@@ -1,7 +1,7 @@
 local ADDON_NAME, ns = ...
 local L = ns.NewLocale('ruRU')
 if not L then return end
-
+-- Russian translation by ZamestoTV
 -------------------------------------------------------------------------------
 --------------------------------- ACROSS ZONES --------------------------------
 -------------------------------------------------------------------------------
@@ -425,88 +425,88 @@ L['options_icons_king_of_the_monsters_desc'] = 'Display rare locations for {achi
 ----------------------------------- TALADOR -----------------------------------
 -------------------------------------------------------------------------------
 
-L['wandering_vindicator_note'] = 'After defeating him, you need to loot his sword from the stone.'
-L['legion_vanguard_note'] = '{npc:88494} is summoned from portal. Kill {npc:83023} around portal and any other, that comes out to summon him.'
-L['taladorantula_note'] = 'Squish eggs sacks and kill {npc:75258} around to summon {npc:77634}. Takes around 3 to 5 minutes of squishing.'
-L['shirzir_note'] = 'In underground tomb.'
-L['kharazos_galzomar_sikthiss_note'] = '{npc:78710}, {npc:78713} and {npc:78715} share the same drop, spawn and path.'
+L['wandering_vindicator_note'] = 'После победы над ним заберите его меч из камня.'
+L['legion_vanguard_note'] = '{npc:88494} призывается из портала. Убивайте {npc:83023} вокруг портала и других выходящих из него врагов, чтобы призвать его.'
+L['taladorantula_note'] = 'Давите кладки яиц и убивайте {npc:75258} вокруг, чтобы призвать {npc:77634}. Это займет примерно 3–5 минут.'
+L['shirzir_note'] = 'В подземной гробнице.'
+L['kharazos_galzomar_sikthiss_note'] = 'У {npc:78710}, {npc:78713} и {npc:78715} общая добыча, время возрождения и маршрут.'
 L['orumo_the_observer_note'] = [[
-{npc:87668} requires 5 people standing on runes before him to be able to kill him.
+Чтобы можно было убить {npc:87668}, 5 игроков должны встать на руны перед ним.
 
-Alternatively, Warlocks can use {spell:48020} and Monks {spell:119996} to teleport on runes, which decreases number of required people to 3.
+Кроме того, чернокнижники могут использовать {spell:48020}, а монахи {spell:119996}, чтобы телепортироваться на руны, что сокращает число необходимых игроков до 3.
 
-Another option is to use 5 of your own characters, move them one by one to runes and logout them there.
+Другой способ, использовать 5 собственных персонажей: подвести их по очереди к рунам и выйти ими из игры прямо там.
 
-Last option is to use only one character. Go to rune, lit it up, teleport out and repeat for each rune. Best way is to set up {item:6948} somewhere close.
+Последний вариант, сделать все одним персонажем. Встаньте на руну, зажгите ее, телепортируйтесь наружу и повторите для каждой руны. Лучше всего привязать {item:6948} где-нибудь поблизости.
 
-You can combine any of methods above to summon {npc:87668}.
+Вы можете комбинировать любые из этих способов, чтобы призвать {npc:87668}.
 ]]
 
-L['aarkos_family_treasure_treasure'] = 'Aarko\'s Family Treasure'
-L['aarkos_family_treasure_treasure_note'] = 'Speak to {npc:77664} some enemies will appear. After you killed {npc:77677} the treasure will appear.'
-L['amethyl_crystal_treasure'] = 'Amethyl Crystal'
-L['aruuna_mining_cart_treasure'] = 'Aruuna Mining Cart'
-L['barrel_of_fish_treasure'] = 'Barrel of Fish'
-L['bonechewer_remnants_treasure'] = 'Bonechewer Remnants'
-L['bonechewer_spear_treasure'] = 'Bonechewer Spear'
-L['bright_coin_treasure'] = 'Bright Coin'
-L['charred_sword_treasure'] = 'Charred Sword'
-L['curious_deathweb_egg_treasure'] = 'Curious Deathweb Egg'
-L['deceptias_smoldering_boots_treasure'] = 'Deceptia\'s Smoldering Boots'
-L['draenei_weapons_treasure'] = 'Draenei Weapons'
-L['farmers_bounty_treasure'] = 'Farmer\'s Bounty'
-L['foremans_lunchbox_treasure'] = 'Foreman\'s Lunchbox'
-L['iron_box_treasure'] = 'Iron Box'
-L['isaaris_cache_note'] = 'Rescue 4 draenei trapped in spider webs, then {object:Isaari\'s Cache} will spawn here'
-L['isarris_cache_treasure'] = 'Isaari\'s Cache'
-L['jug_of_aged_ironwine_treasure'] = 'Jug of Aged Ironwine'
-L['keluus_belongings_treasure'] = 'Keluu\'s Belongings'
-L['ketyas_stash_treasure'] = 'Ketya\'s Stash'
-L['light_of_the_sea_treasure'] = 'Light of the Sea'
-L['lightbearer_treasure'] = 'Lightbearer'
-L['luminous_shell_treasure'] = 'Luminous Shell'
-L['noranas_cache_note'] = 'Rescue 4 adventurers trapped in spider webs, then {object:Norana\'s Cache} will spawn here'
-L['noranas_cache_treasure'] = 'Norana\'s Cache'
-L['pure_crystal_dust_note'] = 'Upper level of the mine'
-L['pure_crystal_dust_treasure'] = 'Pure Crystal Dust'
-L['relic_of_aruuna_treasure'] = 'Relic of Aruuna'
-L['relic_of_telmor_treasure'] = 'Relic of Telmor'
-L['rooks_tacklebox_treasure'] = 'Rook\'s Tacklebox'
-L['rusted_lockbox_treasure'] = 'Rusted Lockbox'
-L['rusted_lockbox_treasure_note'] = 'In a cave.\nWay down in the water.'
-L['soulbinders_reliquary_treasure'] = 'Soulbinder\'s Reliquary'
-L['teroclaw_nest_treasure'] = 'Teroclaw Nest'
-L['treasure_of_angorosh_treasure'] = 'Treasure of Ango\'rosh'
-L['webbed_sac_treasure'] = 'Webbed Sac'
-L['yuuris_gift_treasure'] = 'Yuuri\'s Gift'
-L['gift_of_the_ancients_treasure'] = 'Gift of the Ancients'
-L['gift_of_the_ancients_treasure_note'] = 'In a cave.\n\nTurn the statues so that all three are facing the center.'
+L['aarkos_family_treasure_treasure'] = 'Фамильное сокровище Аарко'
+L['aarkos_family_treasure_treasure_note'] = 'Поговорите с {npc:77664}, после чего появятся враги. Когда вы убьете {npc:77677}, появится сокровище.'
+L['amethyl_crystal_treasure'] = 'Аметиловый кристалл'
+L['aruuna_mining_cart_treasure'] = 'Аруунская вагонетка'
+L['barrel_of_fish_treasure'] = 'Бочка с рыбой'
+L['bonechewer_remnants_treasure'] = 'Сундук Костеглодов'
+L['bonechewer_spear_treasure'] = 'Копье Костеглода'
+L['bright_coin_treasure'] = 'Блестящая монетка'
+L['charred_sword_treasure'] = 'Обугленный меч'
+L['curious_deathweb_egg_treasure'] = 'Необычное яйцо смертоткача'
+L['deceptias_smoldering_boots_treasure'] = 'Тлеющие сапоги Жулии'
+L['draenei_weapons_treasure'] = 'Дренейское оружие'
+L['farmers_bounty_treasure'] = 'Сокровище фермера'
+L['foremans_lunchbox_treasure'] = 'Коробка с обедом для штейгера'
+L['iron_box_treasure'] = 'Железная коробка'
+L['isaaris_cache_note'] = 'Спасите 4 дренеев, запутавшихся в паутине, после чего здесь появится {object:Сундук Исаари}'
+L['isarris_cache_treasure'] = 'Сундук Исаари'
+L['jug_of_aged_ironwine_treasure'] = 'Кувшин выдержанного крепкого вина'
+L['keluus_belongings_treasure'] = 'Вещи Келуу'
+L['ketyas_stash_treasure'] = 'Тайник Кетии'
+L['light_of_the_sea_treasure'] = 'Свет моря'
+L['lightbearer_treasure'] = 'Несущая Свет'
+L['luminous_shell_treasure'] = 'Светящаяся раковина'
+L['noranas_cache_note'] = 'Спасите 4 искателей приключений, запутавшихся в паутине, после чего здесь появится {object:Сундук Нораны}'
+L['noranas_cache_treasure'] = 'Сундук Нораны'
+L['pure_crystal_dust_note'] = 'На верхнем уровне шахты'
+L['pure_crystal_dust_treasure'] = 'Беспримесная пыль кристаллов'
+L['relic_of_aruuna_treasure'] = 'Реликвия Арууны'
+L['relic_of_telmor_treasure'] = 'Реликвия Телмора'
+L['rooks_tacklebox_treasure'] = 'Рыболовные снасти Рука'
+L['rusted_lockbox_treasure'] = 'Ржавый сейф'
+L['rusted_lockbox_treasure_note'] = 'В пещере.\nГлубоко под водой.'
+L['soulbinders_reliquary_treasure'] = 'Реликварий стражника душ'
+L['teroclaw_nest_treasure'] = 'Гнездо страхоклюва'
+L['treasure_of_angorosh_treasure'] = 'Анго\'рошское сокровище'
+L['webbed_sac_treasure'] = 'Покрытый паутиной мешок'
+L['yuuris_gift_treasure'] = 'Подарок Юури'
+L['gift_of_the_ancients_treasure'] = 'Дар древних'
+L['gift_of_the_ancients_treasure_note'] = 'В пещере.\n\nПоверните статуи так, чтобы все три смотрели в центр.'
 
-L['knight_pepe_treasure'] = 'Knight Pepe'
-L['knight_pepe_note'] = 'Sitting in the tent sitting on a chest'
+L['knight_pepe_treasure'] = 'Пепе-рыцарь'
+L['knight_pepe_note'] = 'Сидит в палатке на сундуке'
 
-L['wingmen_note'] = 'Kill the endless streams of {npc:78433}, {npc:76883}, and {npc:78432} for 10 reputation each.\n\nLarge demons such as {npc:78715} and {npc:78713} do not provide additional reputation.'
-L['fel_portal'] = 'Fel Portal'
+L['wingmen_note'] = 'Убивайте бесконечные потоки {npc:78433}, {npc:76883} и {npc:78432}, получая по 10 ед. репутации за каждого.\n\nКрупные демоны, такие как {npc:78715} и {npc:78713}, не дают дополнительной репутации.'
+L['fel_portal'] = 'Портал Скверны'
 
-L['aeda_brightdawn_follower_note'] = 'Complete {quest:34776} to recruit her as a follower.'
-L['ahm_follower_note'] = 'Complete {quest:33973} then meet him at your garrison to recruit him as a follower.'
-L['defender_illona_follower_note'] = 'Complete {quest:34777} to recruit her as a follower.'
-L['pleasure_bot_8000_follower_note'] = 'Complete {quest:34761} to recruit it as a follower.'
+L['aeda_brightdawn_follower_note'] = 'Выполните {quest:34776}, чтобы нанять ее в качестве соратника.'
+L['ahm_follower_note'] = 'Выполните {quest:33973}, затем встретьтесь с ним в вашем гарнизоне, чтобы нанять его в качестве соратника.'
+L['defender_illona_follower_note'] = 'Выполните {quest:34777}, чтобы нанять ее в качестве соратника.'
+L['pleasure_bot_8000_follower_note'] = 'Выполните {quest:34761}, чтобы нанять его в качестве соратника.'
 L['image_of_archmage_vargoth_follower_note'] = [[
-Find 4 mysterious objects around {location:Draenor}.
+Найдите 4 таинственных предмета по всему {location:Дренору}.
 
-{quest:34463} is found in {location:Gorgrond}
-{quest:34464} is found in {location:Frostfire Ridge}
-{quest:34465} is found in {location:Talador}
-{quest:34466} is found in {location:Nagrand}
+{quest:34463} находится в {location:Горгронде}
+{quest:34464} находится на {location:Хребте Ледяного Огня}
+{quest:34465} находится в {location:Таладоре}
+{quest:34466} находится в {location:Награнде}
 
-Turn each quest into {npc:86949} at {location:Khadgar's Tower} in {location:Talador} who will then have {quest:34472}. Complete the quest and then speak to {npc:77853} to recruit him as a follower.
+Сдайте каждое задание {npc:86949} в {location:Башне Кадгара} в {location:Таладоре}, после чего у него появится задание {quest:34472}. Выполните его, а затем поговорите с {npc:77853}, чтобы нанять его в качестве соратника.
 ]]
 
 L['options_icons_cut_off_the_head'] = '{achievement:9633}'
-L['options_icons_cut_off_the_head_desc'] = 'Display rare locations for {achievement:9633} achievement.'
+L['options_icons_cut_off_the_head_desc'] = 'Показывать места расположения редких монстров для достижения {achievement:9633}.'
 L['options_icons_wingmen'] = '{achievement:9499}'
-L['options_icons_wingmen_desc'] = 'Display farm locations for {achievement:9499} achievement.'
+L['options_icons_wingmen_desc'] = 'Показывать места для фарма репутации для достижения {achievement:9499}.'
 
 -------------------------------------------------------------------------------
 -------------------------------- TANAAN JUNGLE --------------------------------
