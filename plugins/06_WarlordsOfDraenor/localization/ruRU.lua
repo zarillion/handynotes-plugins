@@ -163,124 +163,124 @@ L['options_icons_prove_your_strength_desc'] = 'Display drop locations for {achie
 ----------------------------------- NAGRAND -----------------------------------
 -------------------------------------------------------------------------------
 
-L['fangler_note'] = 'Use the fishing rod.'
-L['berserk_t_300_series_mark_ii_note'] = 'Use the switch.'
-L['graveltooth_note'] = 'Kill {npc:84255} until {npc:84263} spawns.'
-L['gorepetal_note'] = 'In a cave.\n\nDoes not show up on the minimap. Click on the {object:Pristine Lily} to spawn {npc:83509}.'
-L['sean_whitesea_note'] = 'Open the {object:Abandoned Chest} so that {npc:83542} appears.'
+L['fangler_note'] = 'Используйте удочку.'
+L['berserk_t_300_series_mark_ii_note'] = 'Используйте переключатель.'
+L['graveltooth_note'] = 'Убивайте {npc:84255}, пока не появится {npc:84263}.'
+L['gorepetal_note'] = 'В пещере.\n\nНе отображается на мини-карте. Нажмите на {object:Безупречную лилию}, чтобы появился {npc:83509}.'
+L['sean_whitesea_note'] = 'Откройте {object:Брошенный сундук}, чтобы появился {npc:83542}.'
 
-L['a_pile_of_dirt_treasure'] = 'A Pile of Dirt'
-L['abandoned_cargo_treasure'] = 'Abandoned Cargo'
-L['adventurers_mace_treasure'] = 'Adventurer\'s Mace'
-L['adventurers_pack_treasure'] = 'Adventurer\'s Pack'
-L['adventurers_pouch_treasure'] = 'Adventurer\'s Pouch'
-L['adventurers_sack_treasure'] = 'Adventurer\'s Sack'
-L['adventurers_staff_treasure'] = 'Adventurer\'s Staff'
-L['appropriated_warsong_supplies_treasure'] = 'Appropriated Warsong Supplies'
-L['bag_of_herbs_treasure'] = 'Bag of Herbs'
-L['bone_carved_dagger_treasure'] = 'Bone-Carved Dagger'
-L['bounty_of_the_elements_note'] = 'Click the Totems in the following order:\n 1. {npc:84307}\n 2. {npc:84343}\n 3. {npc:84345}\n 4. {npc:84347}'
-L['bounty_of_the_elements_treasure'] = 'Bounty of the Elements'
-L['brilliant_dreampetal_treasure'] = 'Brilliant Dreampetal'
-L['elemental_offering_treasure'] = 'Elemental Offering'
-L['elemental_shackles_treasure'] = 'Elemental Shackles'
-L['fragment_of_oshugun_treasure'] = 'Fragment of Oshu\'gun'
-L['freshwater_clam_treasure'] = 'Freshwater Clam'
-L['fungus_covered_chest_treasure'] = 'Fungus-Covered Chest'
-L['gamblers_purse_treasure'] = 'Gambler\'s Purse'
-L['genedar_debris_treasure'] = 'Genedar Debris'
-L['goblin_pack_treasure'] = 'Goblin Pack'
-L['golden_kaliri_egg_treasure'] = 'Golden Kaliri Egg'
-L['goldtoes_plunder_note'] = 'Parrot has the key'
-L['goldtoes_plunder_treasure'] = 'Goldtoe\'s Plunder'
-L['grizzlemaws_bonepile_treasure'] = 'Grizzlemaw\'s Bonepile'
-L['hidden_stash_treasure'] = 'Hidden Stash'
-L['highmaul_sledge_treasure'] = 'Highmaul Sledge'
-L['important_exploration_supplies_treasure'] = 'Important Exploration Supplies'
-L['lost_pendant_treasure'] = 'Lost Pendant'
-L['mountain_climbers_pack_treasure'] = 'Mountain Climber\'s Pack'
-L['ogre_beads_treasure'] = 'Ogre Beads'
-L['pale_elixir_treasure'] = 'Pale Elixir'
-L['pokkars_thirteenth_axe_treasure'] = 'Pokkar\'s Thirteenth Axe'
-L['polished_saberon_skull_treasure'] = 'Polished Saberon Skull'
-L['saberon_stash_treasure'] = 'Saberon Stash'
-L['smugglers_cache_note'] = 'Dodge the tripwires'
-L['smugglers_cache_treasure'] = 'Smuggler\'s Cache'
-L['steamwheedle_supplies_treasure'] = 'Steamwheedle Supplies'
-L['telaar_defender_shield_treasure'] = 'Telaar Defender Shield'
-L['treasure_of_kullkrosh_treasure'] = 'Treasure of Kull\'krosh'
-L['void_infused_crystal_treasure'] = 'Void-Infused Crystal'
-L['warsong_cache_treasure'] = 'Warsong Cache'
-L['warsong_helm_treasure'] = 'Warsong Helm'
-L['warsong_lockbox_treasure'] = 'Warsong Lockbox'
-L['warsong_spear_treasure'] = 'Warsong Spear'
-L['warsong_spoils_treasure'] = 'Warsong Spoils'
-L['warsong_supplies_treasure'] = 'Warsong Supplies'
-L['watertight_bag_treasure'] = 'Watertight Bag'
-L['spirit_coffer_treasure'] = 'Spirit Coffer'
-L['spirits_gift_treasure'] = 'Spirit\'s Gift'
-L['spirits_gift_treasure_note'] = 'Light all 6 forgotten braziers to make the treasure appear.'
+L['a_pile_of_dirt_treasure'] = 'Куча грязи'
+L['abandoned_cargo_treasure'] = 'Брошенный груз'
+L['adventurers_mace_treasure'] = 'Палица искателя приключений'
+L['adventurers_pack_treasure'] = 'Сумка искателя приключений'
+L['adventurers_pouch_treasure'] = 'Кисет искателя приключений'
+L['adventurers_sack_treasure'] = 'Сума искателя приключений'
+L['adventurers_staff_treasure'] = 'Посох искателя приключений'
+L['appropriated_warsong_supplies_treasure'] = 'Конфискованные припасы клана Песни Войны'
+L['bag_of_herbs_treasure'] = 'Мешок трав'
+L['bone_carved_dagger_treasure'] = 'Вырезанный из кости кинжал'
+L['bounty_of_the_elements_note'] = 'Нажмите на тотемы в следующем порядке:\n 1. {npc:84307}\n 2. {npc:84343}\n 3. {npc:84345}\n 4. {npc:84347}'
+L['bounty_of_the_elements_treasure'] = 'Награда духов стихий'
+L['brilliant_dreampetal_treasure'] = 'Бриллиантовый мечтоцвет'
+L['elemental_offering_treasure'] = 'Подношение духам стихий'
+L['elemental_shackles_treasure'] = 'Оковы стихий'
+L['fragment_of_oshugun_treasure'] = 'Осколок Ошу\'гуна'
+L['freshwater_clam_treasure'] = 'Пресноводный моллюск'
+L['fungus_covered_chest_treasure'] = 'Заплесневелый сундук'
+L['gamblers_purse_treasure'] = 'Кошель игрока'
+L['genedar_debris_treasure'] = 'Обломки Генедара'
+L['goblin_pack_treasure'] = 'Рюкзак гоблина'
+L['golden_kaliri_egg_treasure'] = 'Яйцо золотой калири'
+L['goldtoes_plunder_note'] = 'Ключ у попугая'
+L['goldtoes_plunder_treasure'] = 'Трофеи Золотопалого'
+L['grizzlemaws_bonepile_treasure'] = 'Кость Седоморда'
+L['hidden_stash_treasure'] = 'Секретная заначка'
+L['highmaul_sledge_treasure'] = 'Кувалда Верховного Молота'
+L['important_exploration_supplies_treasure'] = 'Важные припасы исследователя'
+L['lost_pendant_treasure'] = 'Потерянная подвеска'
+L['mountain_climbers_pack_treasure'] = 'Набор покорителя гор'
+L['ogre_beads_treasure'] = 'Огрские бусы'
+L['pale_elixir_treasure'] = 'Эликсир бледнокожих'
+L['pokkars_thirteenth_axe_treasure'] = 'Тринадцатый топор Поккара'
+L['polished_saberon_skull_treasure'] = 'Отполированный череп саблерона'
+L['saberon_stash_treasure'] = 'Клад саблерона'
+L['smugglers_cache_note'] = 'Уклоняйтесь от растяжек'
+L['smugglers_cache_treasure'] = 'Тайник контрабандиста'
+L['steamwheedle_supplies_treasure'] = 'Припасы Хитрой Шестеренки'
+L['telaar_defender_shield_treasure'] = 'Щит телаарского поборника'
+L['treasure_of_kullkrosh_treasure'] = 'Сокровище Кулл\'кроша'
+L['void_infused_crystal_treasure'] = 'Пораженный Бездной кристалл'
+L['warsong_cache_treasure'] = 'Тайник клана Песни Войны'
+L['warsong_helm_treasure'] = 'Шлем клана Песни Войны'
+L['warsong_lockbox_treasure'] = 'Сейф клана Песни Войны'
+L['warsong_spear_treasure'] = 'Копье клана Песни Войны'
+L['warsong_spoils_treasure'] = 'Трофеи Песни Войны'
+L['warsong_supplies_treasure'] = 'Припасы клана Песни Войны'
+L['watertight_bag_treasure'] = 'Водонепроницаемая сумка'
+L['spirit_coffer_treasure'] = 'Сундук духа'
+L['spirits_gift_treasure'] = 'Дар духа'
+L['spirits_gift_treasure_note'] = 'Зажгите все 6 забытых жаровен, чтобы появилось сокровище.'
 
-L['viking_pepe_note'] = 'Sitting on a crate behind some goblins with a Disco Ball'
-L['viking_pepe_treasure'] = 'Viking Pepe'
+L['viking_pepe_note'] = 'Сидит на ящике позади гоблинов с диско-шаром'
+L['viking_pepe_treasure'] = 'Пепе-викинг'
 
 L['highmaul_farm_path'] = [[
-Farming Path
-1. Start at the front gate and go right into {location:The Underbelly}.
-2. Go left through the gladiator pit area. Be sure to tag the ogre overlooking on the upper left.
-3. Continue up the stairs and past the pond with the {npc:87227}.
-4. Turn left and up into the {location:Path of Victors}.
-5. Go up to the fork in the path. Be sure to tag the ogre to the right.
-6. Turn left into {location:The Market District} and clear the entire thing out moving counterclockwise.
-7. Go left into {location:The Imperator's Favor}, continue following the path and clear it all.
-8. To Left again, down the path, and back into {location:The Path of Victors}.
-9. Mount up and fly up, over, and into {location:The Coliseum}. Don't try to use the front door, it's locked.
+Маршрут фарма
+1. Начните у главных ворот и сверните направо в {location:Клоаку}.
+2. Пройдите налево через гладиаторскую яму. Обязательно зацепите огра на возвышении слева вверху.
+3. Поднимитесь по лестнице и пройдите мимо пруда с {npc:87227}.
+4. Поверните налево и поднимитесь на {location:Дорогу Победителей}.
+5. Дойдите до развилки. Обязательно зацепите огра справа.
+6. Поверните налево в {location:Рыночный квартал} и зачистите его полностью, двигаясь против часовой стрелки.
+7. Сверните налево в {location:Милость Императора}, продолжайте идти по пути и зачистите всех.
+8. Снова налево, спуститесь по дороге и вернитесь на {location:Дорогу Победителей}.
+9. Сядьте на летающего маунта и перелетите внутрь {location:Колизея}. Не пытайтесь войти через парадную дверь, она заперта.
 
-Fly out to the right and back to the front gate. One single run takes just under 4 minutes and by the time you're back at the front gate everything will have already respawned.
+Вылетите направо и вернитесь к главным воротам. Один круг занимает чуть меньше 4 минут, и к моменту вашего возвращения к воротам все противники уже возродятся.
 ]]
 
-L['steamwheedle_note'] = 'Farm {item:118099} and {item:118100} from {npc:87223} and {npc:87222} around {location:Highmaul}. Turn items into {npc:87393} for reputation.'
+L['steamwheedle_note'] = 'Добывайте {item:118099} и {item:118100} с {npc:87223} и {npc:87222} вокруг {location:Верховного Молота}. Сдавайте предметы {npc:87393} для получения репутации.'
 
 L['finding_your_waystones_label'] = '{achievement:9497}'
-L['finding_your_waystones_note'] = 'Farm {item:117491} from {npc:87223} and {npc:87222} around {location:Highmaul}'
-L['ogre_waystones'] = 'ogre waystones looted'
+L['finding_your_waystones_note'] = 'Добывайте {item:117491} с {npc:87223} и {npc:87222} вокруг {location:Верховного Молота}'
+L['ogre_waystones'] = 'путевых каменей огров собрано'
 
-L['signal_horn_note'] = 'Obtain {item:120290} from nearby {npc:86658} then use the {npc:87361} to summon {npc:87239} and {npc:87344}.'
+L['signal_horn_note'] = 'Добудьте {item:120290} с {npc:86658} неподалеку, затем используйте {npc:87361}, чтобы призвать {npc:87239} и {npc:87344}.'
 
-L['garroshs_shackles'] = 'Inside hut'
-L['warsong_relics'] = 'Against a fence outside a hut'
-L['stolen_draenei_tome'] = 'Can spawn in multiple locations on top of towers'
-L['dirt_mound'] = 'Kill {npc:86659} to spawn a {npc:87280} on the floor nearby. Click the totem to receive {spell:174572}. You can now dig up nearby {npc:87530} to find items.'
+L['garroshs_shackles'] = 'Внутри хижины'
+L['warsong_relics'] = 'У забора снаружи хижины'
+L['stolen_draenei_tome'] = 'Может появляться в нескольких местах на вершинах башен'
+L['dirt_mound'] = 'Убейте {npc:86659}, чтобы рядом на земле появился {npc:87280}. Нажмите на тотем, чтобы получить {spell:174572}. Теперь вы можете раскапывать ближайшие {npc:87530}, чтобы находить предметы.'
 
-L['stable_master_note'] = 'Talk to {npc:Stablemaster} to receive a mount-in-training whistle.\n\n{item:119441}\n{item:119442}\n{item:119443}\n{item:119444}\n{item:119445}\n{item:119446}\n\nUse the whistle to summon your mount-in-training and kill the target.\n\n{achievement:9539} achievement requires {item:118469} from a {location:Level 2 Stables}.\n{achievement:9540} achievement requires {item:118470} from a {location:Level 3 Stables}.'
+L['stable_master_note'] = 'Поговорите с {npc:Смотрителем стойл}, чтобы получить свисток для призыва ездового животного.\n\n{item:119441}\n{item:119442}\n{item:119443}\n{item:119444}\n{item:119445}\n{item:119446}\n\nИспользуйте свисток, чтобы призвать животное, и убейте цель.\n\nДля достижения {achievement:9539} требуется {item:118469} из {location:Стойл 2-го уровня}.\nДля достижения {achievement:9540} требуется {item:118470} из {location:Стойл 3-го уровня}.'
 
-L['making_the_cut_note'] = 'While {npc:88210} is available kill 15 {npc:88207} around {location:The Ring of Blood}. Once 15 have been killed {npc:88210} will become targetable.\n\n{yell:Not bad for a bunch of worthless pukes! Come face Krud when you ready to die!}'
+L['making_the_cut_note'] = 'Пока доступен {npc:88210}, убейте 15 {npc:88207} вокруг {location:Кольца Крови}. После убийства 15 противников {npc:88210} станет доступен для атаки.\n\n{yell:Неплохо для кучки ничтожных слабаков! Выходи сразиться с Крудом, если готов умереть!}'
 
-L['goldmane_follower_note'] = 'Kill {npc:80080} nearby to loot {item:111863} and unlock the cage to recruit {npc:80083} as a follower'
+L['goldmane_follower_note'] = 'Убейте {npc:80080} неподалеку, чтобы забрать {item:111863} и открыть клетку для найма {npc:80083} в качестве соратника'
 L['abugar_follower_note'] = [[
-Deliver 3 fishing items found around {location:Nagrand} and then speak to him to recruit him as a follower.
+Принесите 3 рыболовных предмета, найденных в {location:Награнде}, а затем поговорите с ним, чтобы нанять его в качестве соратника.
 
 {item:114245}
 {item:114242}
 {item:114243}
 
-You can gather the items before going to him.
+Вы можете собрать предметы заранее, до встречи с ним.
 ]]
 
 L['options_icons_broke_back_precipice'] = '{achievement:9571}'
-L['options_icons_broke_back_precipice_desc'] = 'Display rare locations for {achievement:9571} achievement.'
+L['options_icons_broke_back_precipice_desc'] = 'Показывать места расположения редких монстров для достижения {achievement:9571}.'
 L['options_icons_steamwheedle'] = '{achievement:9472}'
-L['options_icons_steamwheedle_desc'] = 'Display farm location for {achievement:9472} achievement.'
+L['options_icons_steamwheedle_desc'] = 'Показывать места для фарма репутации для достижения {achievement:9472}.'
 L['options_icons_finding_your_waystones'] = '{achievement:9497}'
-L['options_icons_finding_your_waystones_desc'] = 'Display farm location for {achievement:9497} achievement.'
+L['options_icons_finding_your_waystones_desc'] = 'Показывать места для фарма предметов для достижения {achievement:9497}.'
 L['options_icons_song_of_silence'] = '{achievement:9541}'
-L['options_icons_song_of_silence_desc'] = 'Display rare locations for {achievement:9541} achievement.'
+L['options_icons_song_of_silence_desc'] = 'Показывать места расположения редких монстров для достижения {achievement:9541}.'
 L['options_icons_buried_treasures'] = '{achievement:9548}'
-L['options_icons_buried_treasures_desc'] = 'Display item locations for {achievement:9548} achievement.'
-L['options_icons_the_stable_master'] = '{achievement:9539} and {achievement:9540}'
-L['options_icons_the_stable_master_desc'] = 'Display target locations for {achievement:9539} and {achievement:9540} achievements.'
+L['options_icons_buried_treasures_desc'] = 'Показывать места расположения предметов для достижения {achievement:9548}.'
+L['options_icons_the_stable_master'] = '{achievement:9539} и {achievement:9540}'
+L['options_icons_the_stable_master_desc'] = 'Показывать места расположения целей для достижений {achievement:9539} и {achievement:9540}.'
 L['options_icons_making_the_cut'] = '{achievement:9617}'
-L['options_icons_making_the_cut_desc'] = 'Display {npc:88207} locations for {achievement:9617} achievement.'
+L['options_icons_making_the_cut_desc'] = 'Показывать места расположения {npc:88207} для достижения {achievement:9617}.'
 
 -------------------------------------------------------------------------------
 ------------------------------ SHADOWMOON VALLEY ------------------------------
