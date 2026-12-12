@@ -6,22 +6,22 @@ if not L then return end
 --------------------------------- ACROSS ZONES --------------------------------
 -------------------------------------------------------------------------------
 
-L['edge_of_reality'] = 'Edge of Reality'
-L['edge_of_reality_note'] = '{object:Edge of Reality} portal will take you to a scenario, where you can loot {item:121815}.'
-L['treasures_discovered'] = 'treasures discovered'
-L['strange_spore_treasure'] = 'Strange Spore'
-L['burning_blade_cache_treasure'] = 'Burning Blade Cache'
-L['multiple_spawn_note'] = 'Can spawn in multiple locations.'
+L['edge_of_reality'] = 'Грань Реальности'
+L['edge_of_reality_note'] = 'Портал {object:Грань Реальности} перенесет вас в сценарий, где можно добыть {item:121815}.'
+L['treasures_discovered'] = 'сокровищ найдено'
+L['strange_spore_treasure'] = 'Странная спора'
+L['burning_blade_cache_treasure'] = 'Тайник клана Пылающего Клинка'
+L['multiple_spawn_note'] = 'Может появляться в нескольких местах.'
 
 L['options_icons_pepe'] = '{achievement:10053}'
-L['options_icons_pepe_desc'] = 'Display costume locations for {achievement:10053} achievement.'
+L['options_icons_pepe_desc'] = 'Показывать места расположения костюмов для достижения {achievement:10053}.'
 
-L['squirrels_note'] = 'You must use the emote {emote:/love} on critters not battle pets.'
+L['squirrels_note'] = 'Необходимо использовать эмоцию {emote:/любовь} на зверьках, а не на боевых питомцах.'
 L['options_icons_squirrels'] = '{achievement:14728}'
-L['options_icons_squirrels_desc'] = 'Display the locations of critters for {achievement:14728} achievement.'
+L['options_icons_squirrels_desc'] = 'Показывать места расположения существ для достижения {achievement:14728}.'
 
-L['options_icons_GarrFollower'] = 'Garrison Follower'
-L['options_icons_GarrFollower_desc'] = 'Display the locations of Followers.'
+L['options_icons_GarrFollower'] = 'Соратник гарнизона'
+L['options_icons_GarrFollower_desc'] = 'Показывать места расположения соратников.'
 
 -------------------------------------------------------------------------------
 ------------------------------------ ASHRAN -----------------------------------
