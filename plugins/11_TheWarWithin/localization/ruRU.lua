@@ -583,8 +583,8 @@ L['oddsight_tono_note'] = 'Позвоните в {item:260532}, чтобы вы�
 
 -- Orb 11
 L['orb_11_label'] = 'Жаровня 11'
-L['orb_11_note'] = '1. Obtain the {item:260533}.\n\n2. Join a 40-player raid at the {npc:255888} in {location:Hallowfall} and perform synchronized emotes in Measures. The leader starts and ends each Measure with {emote:/bow}; a correct Measure grants Harmony, while mistakes add Discord.\n\n3. Complete all 25 Measures to earn {achievement:61516}.\n\n{note:Optional for the {item:246973}.}'
-L['radiant_singer_note'] = 'Requires the {item:260533}.\n\nJoin a 40-player raid at the {npc:255888} in {location:Hallowfall} and perform synchronized emotes in Measures.\n\nAwards {achievement:61516}. Optional for the {item:246973}.'
+L['orb_11_note'] = '1. Получите {item:260533}.\n\n2. Вступите в рейд на 40 игроков у {npc:255888} в {location:Тайносводье} и выполняйте синхронные эмоции по тактам. Лидер начинает и заканчивает каждый такт эмоцией {emote:/поклон}; правильный такт дает Гармонию, а ошибки добавляют Диссонанс.\n\n3. Завершите все 25 тактов, чтобы получить {achievement:61516}.\n\n{note:Необязательно для получения {item:246973}.}'
+L['radiant_singer_note'] = 'Требуется {item:260533}.\n\nВступите в рейд на 40 игроков у {npc:255888} в {location:Тайносводье} и выполняйте синхронные эмоции по тактам.\n\nНаграда: {achievement:61516}. Необязательно для получения {item:246973}.'
 
 -- Orb 12
 L['orb_12_label'] = 'Жаровня 12'
