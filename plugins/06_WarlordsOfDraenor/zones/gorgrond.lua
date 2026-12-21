@@ -23,6 +23,7 @@ local Toy = ns.reward.Toy
 local Transmog = ns.reward.Transmog
 local Currency = ns.reward.Currency
 
+local Entrance = ns.poi.Entrance
 local Path = ns.poi.Path
 local POI = ns.poi.POI
 
@@ -359,6 +360,8 @@ map.nodes[50605320] = Rare({
 map.nodes[46804300] = Rare({
     id = 84431,
     quest = 36186,
+    note = L['in_cave'],
+    pois = {Entrance({46404540})},
     rewards = {
         Transmog({item = 118210, slot = L['1h_mace']}) -- Greldrok's Facesmasher
     }
