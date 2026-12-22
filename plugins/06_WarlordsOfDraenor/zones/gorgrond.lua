@@ -701,7 +701,7 @@ map.nodes[43704250] = Treasure({
     }
 }) -- Iron Supply Chest
 
-map.nodes[46906870] = Treasure({
+map.nodes[42584685] = Treasure({
     quest = 35056,
     label = L['horned_skull_treasure'],
     note = L['in_cave'],
