@@ -241,6 +241,7 @@ Vuela fuera hacia la derecha y vuelve a la puerta principal. Una sola pasada lle
 ]]
 
 L['steamwheedle_note'] = 'Acumula {item:118099} y {item:118100} de los {npc:87223} y {npc:87222} alrededor de {location:Ogrópolis}. Entrega los objetos a {npc:87393} a cambio de reputación.'
+L['steamwheedle_turn_in'] = 'Entrega repetible a {npc:87706}'
 
 L['finding_your_waystones_label'] = '{achievement:9497}'
 L['finding_your_waystones_note'] = 'Acumula {item:117491} de los {npc:87223} y {npc:87222} alrededor de {location:Ogrópolis}.'

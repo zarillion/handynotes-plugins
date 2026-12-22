@@ -239,6 +239,7 @@ Volez vers la droite et revenez à la porte principale. Une seule run prend un p
 ]]
 
 L['steamwheedle_note'] = 'Farmez des {item:118099} et {item:118100} sur les {npc:87223} et {npc:87222} autour de {location:Cognefort}. Donnez les objets à {npc:87393} pour gagner de la réputation.'
+L['steamwheedle_turn_in'] = 'Remise répétable à {npc:87706}'
 
 L['finding_your_waystones_label'] = '{achievement:9497}'
 L['finding_your_waystones_note'] = 'Farmez des {item:117491} sur les {npc:87223} et {npc:87222} autour de {location:Cognefort}'

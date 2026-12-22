@@ -241,6 +241,7 @@ Fliege nach rechts zum Eingangstor hinaus. Ein einziger Durchlauf dauert knapp 4
 ]]
 
 L['steamwheedle_note'] = 'Sammel {item:118099} und {item:118100} von {npc:87223} und {npc:87222} rund um {location:Hochfels}. Tausch diese bei {npc:87393} für Ruf ein.'
+L['steamwheedle_turn_in'] = 'Wiederholt bei {npc:87706} abgebbar'
 
 L['finding_your_waystones_label'] = '{achievement:9497}'
 L['finding_your_waystones_note'] = 'Sammel {item:117491} von {npc:87223} und {npc:87222} rund um {location:Hochfels}.'

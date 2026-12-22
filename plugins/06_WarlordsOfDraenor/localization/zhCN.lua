@@ -240,6 +240,7 @@ L['highmaul_farm_path'] = [[
 ]]
 
 L['steamwheedle_note'] = '从 {location:悬槌堡} 周围的 {npc:87223} 和 {npc:87222} 刷 {item:118099} 和 {item:118100}。交付物品给 {npc:87393} 获得声望。'
+L['steamwheedle_turn_in'] = '可在{npc:87706}处重复交付'
 
 L['finding_your_waystones_label'] = '{achievement:9497}'
 L['finding_your_waystones_note'] = '从 {location:悬槌堡} 周围的 {npc:87223} 和 {npc:87222} 刷 {item:117491}。'

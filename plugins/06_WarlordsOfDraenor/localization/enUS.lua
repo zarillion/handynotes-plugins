@@ -240,6 +240,7 @@ Fly out to the right and back to the front gate. One single run takes just under
 ]]
 
 L['steamwheedle_note'] = 'Farm {item:118099} and {item:118100} from {npc:87223} and {npc:87222} around {location:Highmaul}. Turn items into {npc:87393} for reputation.'
+L['steamwheedle_turn_in'] = 'Repeatable turn-in at {npc:87706}'
 
 L['finding_your_waystones_label'] = '{achievement:9497}'
 L['finding_your_waystones_note'] = 'Farm {item:117491} from {npc:87223} and {npc:87222} around {location:Highmaul}'

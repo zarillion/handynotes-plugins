@@ -240,6 +240,7 @@ L['highmaul_farm_path'] = [[
 ]]
 
 L['steamwheedle_note'] = 'Добывайте {item:118099} и {item:118100} с {npc:87223} и {npc:87222} вокруг {location:Верховного Молота}. Сдавайте предметы {npc:87393} для получения репутации.'
+L['steamwheedle_turn_in'] = 'Можно многократно сдавать у {npc:87706}'
 
 L['finding_your_waystones_label'] = '{achievement:9497}'
 L['finding_your_waystones_note'] = 'Добывайте {item:117491} с {npc:87223} и {npc:87222} вокруг {location:Верховного Молота}'
