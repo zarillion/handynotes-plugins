@@ -649,9 +649,10 @@ map.nodes[48724753] = Treasure({
     pois = {POI({46394509, 49924624})}
 }) -- Glowing Cave Mushroom
 
-map.nodes[49397358] = Treasure({
+map.nodes[49393758] = Treasure({
     label = L['astrologers_box_treasure'],
     quest = 33867,
+    location = L['astrologers_box_location'],
     rewards = {
         Achievement({
             id = 9728,

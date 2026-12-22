@@ -836,7 +836,7 @@ map.nodes[28702330] = Treasure({
     }
 }) -- Jewel of Hellfire
 
-map.nodes[23437040] = Treasure({
+map.nodes[32407040] = Treasure({
     quest = 38426,
     label = L['tome_of_secrets_treasure'],
     rewards = {
