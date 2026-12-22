@@ -153,10 +153,6 @@ L['blook_follower_note'] = 'Sprich mit ihm, kämpfe gegen ihn, besiege ihn und s
 
 L['options_icons_attack_plans'] = '{achievement:9656}'
 L['options_icons_attack_plans_desc'] = 'Zeigt die Positionen der Angriffsbefehle der Eisernen Horde für den Erfolg {achievement:9656} an.'
-L['options_icons_ancient_no_more'] = '{achievement:9678}'
-L['options_icons_ancient_no_more_desc'] = 'Zeigt die Position seltener Gegner für den Erfolg {achievement:9678} an.'
-L['options_icons_fight_the_power'] = '{achievement:9655}'
-L['options_icons_fight_the_power_desc'] = 'Zeigt die Position seltener Gegner für den Erfolg {achievement:9655} an.'
 L['options_icons_prove_your_strength'] = '{achievement:9402}'
 L['options_icons_prove_your_strength_desc'] = 'Zeigt die Positionen der zu plündernden Gegenstände von Gegnern für den Erfolg {achievement:9402} an.'
 
@@ -504,8 +500,6 @@ Finde 4 Mysteriöse Objekte in {location:Draenor}.
 Gib alle Quests bei {npc:86949} in {location:Talador} bei {location:Khadgars Turm} ab, der dann die Quest {quest:34472} hat. Schließe diese Quest ab und sprich dann mit {npc:77853}, um ihn als Anhänger zu rekrutieren.
 ]]
 
-L['options_icons_cut_off_the_head'] = '{achievement:9633}'
-L['options_icons_cut_off_the_head_desc'] = 'Zeigt die Position seltener Gegner für den Erfolg {achievement:9633} an.'
 L['options_icons_wingmen'] = '{achievement:9499}'
 L['options_icons_wingmen_desc'] = 'Zeigt Positionen zum Sammeln für den Erfolg {achievement:9499} an.'
 

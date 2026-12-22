@@ -170,7 +170,7 @@ map.nodes[17404280] = Rare({
     rewards = {Achievement({id = 10070, criteria = 28341})}
 }) -- Rasthe
 
-map.nodes[23605200] = Rare({
+map.nodes[23865186] = Rare({
     id = 90884,
     quest = 38262,
     rewards = {

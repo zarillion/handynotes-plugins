@@ -153,10 +153,6 @@ L['blook_follower_note'] = 'Habla con él, lucha contra él, véncelo, y habla d
 
 L['options_icons_attack_plans'] = '{achievement:9656}'
 L['options_icons_attack_plans_desc'] = 'Muestra dónde están las {object:Órdenes de ataque de la Horda de Hierro} para el logro {achievement:9656}.'
-L['options_icons_ancient_no_more'] = '{achievement:9678}'
-L['options_icons_ancient_no_more_desc'] = 'Muestra dónde están los raros para el logro {achievement:9678}.'
-L['options_icons_fight_the_power'] = '{achievement:9655}'
-L['options_icons_fight_the_power_desc'] = 'Muestra dónde están los raros para el logro {achievement:9655}.'
 L['options_icons_prove_your_strength'] = '{achievement:9402}'
 L['options_icons_prove_your_strength_desc'] = 'Muestra dónde están los botines para el logro {achievement:9402}.'
 
@@ -504,8 +500,6 @@ Encuentra 4 objetos misteriosos por {location:Draenor}.
 Devuelve cada misión a {npc:86949} en la {location:Torre de Khadgar} de {location:Talador} quien tendrá entonces la misión {quest:34472}. Complétala y habla con {npc:77853} para reclutarlo como seguidor.
 ]]
 
-L['options_icons_cut_off_the_head'] = '{achievement:9633}'
-L['options_icons_cut_off_the_head_desc'] = 'Muestra dónde están los raros para el logro {achievement:9633}.'
 L['options_icons_wingmen'] = '{achievement:9499}'
 L['options_icons_wingmen_desc'] = 'Muestra dónde están los sitios de recolección para el logro {achievement:9499}.'
 

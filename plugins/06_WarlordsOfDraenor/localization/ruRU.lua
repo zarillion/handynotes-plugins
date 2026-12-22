@@ -152,10 +152,6 @@ L['blook_follower_note'] = 'Поговорите с ним, сразитесь, 
 
 L['options_icons_attack_plans'] = '{achievement:9656}'
 L['options_icons_attack_plans_desc'] = 'Показывать места расположения {object:Боевых приказов Железной Орды} для достижения {achievement:9656}.'
-L['options_icons_ancient_no_more'] = '{achievement:9678}'
-L['options_icons_ancient_no_more_desc'] = 'Показывать места расположения редких монстров для достижения {achievement:9678}.'
-L['options_icons_fight_the_power'] = '{achievement:9655}'
-L['options_icons_fight_the_power_desc'] = 'Показывать места расположения редких монстров для достижения {achievement:9655}.'
 L['options_icons_prove_your_strength'] = '{achievement:9402}'
 L['options_icons_prove_your_strength_desc'] = 'Показывать места добычи предметов для достижения {achievement:9402}.'
 
@@ -503,8 +499,6 @@ L['image_of_archmage_vargoth_follower_note'] = [[
 Сдайте каждое задание {npc:86949} в {location:Башне Кадгара} в {location:Таладоре}, после чего у него появится задание {quest:34472}. Выполните его, а затем поговорите с {npc:77853}, чтобы нанять его в качестве соратника.
 ]]
 
-L['options_icons_cut_off_the_head'] = '{achievement:9633}'
-L['options_icons_cut_off_the_head_desc'] = 'Показывать места расположения редких монстров для достижения {achievement:9633}.'
 L['options_icons_wingmen'] = '{achievement:9499}'
 L['options_icons_wingmen_desc'] = 'Показывать места для фарма репутации для достижения {achievement:9499}.'
 
