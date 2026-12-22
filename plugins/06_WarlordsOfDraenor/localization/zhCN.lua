@@ -152,10 +152,6 @@ L['blook_follower_note'] = '与他交谈后战斗击败他，然后再次与他�
 
 L['options_icons_attack_plans'] = '{achievement:9656}'
 L['options_icons_attack_plans_desc'] = '显示 {achievement:9656} 成就中 {object:钢铁部落攻击指令} 的位置。'
-L['options_icons_ancient_no_more'] = '{achievement:9678}'
-L['options_icons_ancient_no_more_desc'] = '显示 {achievement:9678} 成就中稀有的位置。'
-L['options_icons_fight_the_power'] = '{achievement:9655}'
-L['options_icons_fight_the_power_desc'] = '显示 {achievement:9655} 成就中稀有的位置。'
 L['options_icons_prove_your_strength'] = '{achievement:9402}'
 L['options_icons_prove_your_strength_desc'] = '显示 {achievement:9402} 成就中掉落的位置。'
 
@@ -503,8 +499,6 @@ L['image_of_archmage_vargoth_follower_note'] = [[
 在 {location:塔拉多} 的 {location:卡德加的法师塔} 将每个任务交给 {npc:86949}，然后他们将有 {quest:34472}。完成任务，然后与 {npc:77853} 交谈招募他为追随者。
 ]]
 
-L['options_icons_cut_off_the_head'] = '{achievement:9633}'
-L['options_icons_cut_off_the_head_desc'] = '显示 {achievement:9633} 成就中稀有的位置。'
 L['options_icons_wingmen'] = '{achievement:9499}'
 L['options_icons_wingmen_desc'] = '显示 {achievement:9499} 成就中刷怪的位置。'
 

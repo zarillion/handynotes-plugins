@@ -152,10 +152,6 @@ L['blook_follower_note'] = 'Talk to him, fight him, beat him, then talk to him a
 
 L['options_icons_attack_plans'] = '{achievement:9656}'
 L['options_icons_attack_plans_desc'] = 'Display the locations of {object:Iron Horde Attack Orders} for {achievement:9656} achievement.'
-L['options_icons_ancient_no_more'] = '{achievement:9678}'
-L['options_icons_ancient_no_more_desc'] = 'Display rare locations for {achievement:9678} achievement.'
-L['options_icons_fight_the_power'] = '{achievement:9655}'
-L['options_icons_fight_the_power_desc'] = 'Display rare locations for {achievement:9655} achievement.'
 L['options_icons_prove_your_strength'] = '{achievement:9402}'
 L['options_icons_prove_your_strength_desc'] = 'Display drop locations for {achievement:9402} achievement.'
 
@@ -503,8 +499,6 @@ Find 4 mysterious objects around {location:Draenor}.
 Turn each quest into {npc:86949} at {location:Khadgar's Tower} in {location:Talador} who will then have {quest:34472}. Complete the quest and then speak to {npc:77853} to recruit him as a follower.
 ]]
 
-L['options_icons_cut_off_the_head'] = '{achievement:9633}'
-L['options_icons_cut_off_the_head_desc'] = 'Display rare locations for {achievement:9633} achievement.'
 L['options_icons_wingmen'] = '{achievement:9499}'
 L['options_icons_wingmen_desc'] = 'Display farm locations for {achievement:9499} achievement.'
 

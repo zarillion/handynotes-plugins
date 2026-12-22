@@ -202,7 +202,8 @@ map.nodes[45802660] = RareElite({
     rewards = {
         Achievement({id = 9655, criteria = 26548}),
         Transmog({item = 119229, slot = L['mail']}) -- Horgg's Bandolier
-    }
+    },
+    pois = {POI({46002920, 45602540})}
 }) -- Horgg
 
 map.nodes[45803300] = RareElite({
@@ -211,7 +212,8 @@ map.nodes[45803300] = RareElite({
     rewards = {
         Achievement({id = 9655, criteria = 26550}),
         Transmog({item = 119228, slot = L['cloth']}) -- Ro'gor's Slippers of Silence
-    }
+    },
+    pois = {POI({47003280, 43603440})}
 }) -- Blademaster Ro'gor
 
 map.nodes[46602300] = RareElite({
@@ -243,6 +245,7 @@ map.nodes[61603920] = Rare({
 
 map.nodes[69204460] = Rare({
     id = 86257,
+    sublabel = L['protectors_of_the_grove_sublabel'],
     quest = 37369,
     rewards = {
         Achievement({id = 9678, criteria = 26595}), Toy({item = 119432}), -- Botani Camouflage
@@ -274,7 +277,8 @@ map.nodes[57803660] = Rare({
     rewards = {
         Achievement({id = 9678, criteria = 26599}),
         Transmog({item = 119381, slot = L['plate']}) -- Grash's Fireproof Handguards
-    }
+    },
+    pois = {POI({72803580})}
 }) -- Firestarter Grash
 
 map.nodes[59604300] = Rare({
@@ -832,110 +836,6 @@ map.nodes[45802720] = AttackPlans
 map.nodes[48202700] = AttackPlans
 map.nodes[45202520] = AttackPlans
 map.nodes[49002400] = AttackPlans
-
--------------------------------------------------------------------------------
-------------------------------- ANCIENT NO MORE -------------------------------
--------------------------------------------------------------------------------
-
-local AncientRare = Class('AncientRare', Collectible, {
-    scale = 1.5,
-    icon = 'peg_yw',
-    group = ns.groups.ANCIENT_NO_MORE
-})
-
-map.nodes[59603180] = AncientRare({
-    id = 88582,
-    rewards = {Achievement({id = 9678, criteria = 26593})}
-}) -- Swift Onyx Flayer
-
-map.nodes[61603920] = AncientRare({
-    id = 88586,
-    rewards = {Achievement({id = 9678, criteria = 26594})}
-}) -- Mogamago
-
-map.nodes[69404440] = AncientRare({
-    sublabel = L['protectors_of_the_grove_sublabel'],
-    rewards = {Achievement({id = 9678, criteria = 26595})}
-}) -- Protectors of the Grove
-
-map.nodes[63403060] = AncientRare({
-    id = 86266,
-    rewards = {Achievement({id = 9678, criteria = 26596})}
-}) -- Venolasix
-
-map.nodes[56204080] = AncientRare({
-    id = 86268,
-    rewards = {Achievement({id = 9678, criteria = 26597})},
-    pois = {POI({58604140, 71404040})}
-}) -- Alkali
-
-map.nodes[72204080] = AncientRare({
-    id = 82058,
-    rewards = {Achievement({id = 9678, criteria = 26598})}
-}) -- Depthroot
-
-map.nodes[57803660] = AncientRare({
-    id = 88580,
-    rewards = {Achievement({id = 9678, criteria = 26599})},
-    pois = {POI({72803580})}
-}) -- Firestarter Grash
-
-map.nodes[59604300] = AncientRare({
-    id = 88583,
-    rewards = {Achievement({id = 9678, criteria = 26600})}
-}) -- Grove Warden Yal
-
-map.nodes[55004600] = AncientRare({
-    id = 88672,
-    rewards = {Achievement({id = 9678, criteria = 26606})}
-}) -- Hunter Bal'ra
-
--------------------------------------------------------------------------------
-------------------------------- FIGHT THE POWER -------------------------------
--------------------------------------------------------------------------------
-
-local PowerRare = Class('PowerRare', Collectible, {
-    scale = 1.5,
-    icon = 'peg_rd',
-    group = ns.groups.FIGHT_THE_POWER
-})
-
-map.nodes[49203300] = PowerRare({
-    id = 86562,
-    rewards = {Achievement({id = 9655, criteria = 26542})}
-}) -- Maniacal Madgard
-
-map.nodes[48202100] = PowerRare({
-    id = 86566,
-    rewards = {Achievement({id = 9655, criteria = 26543})}
-}) -- Defector Dazgo
-
-map.nodes[49802380] = PowerRare({
-    id = 86571,
-    rewards = {Achievement({id = 9655, criteria = 26544})}
-}) -- Durp the Hated
-
-map.nodes[47803080] = PowerRare({
-    id = 86574,
-    rewards = {Achievement({id = 9655, criteria = 26545})}
-}) -- Inventor Blammo
-
-map.nodes[45802680] = PowerRare({
-    id = 86577,
-    rewards = {Achievement({id = 9655, criteria = 26548})},
-    pois = {POI({46002920, 45602540})}
-}) -- Horgg
-
-map.nodes[47003280] = PowerRare({
-    id = 86579,
-    rewards = {Achievement({id = 9655, criteria = 26550})},
-    pois = {POI({45803360, 43603440})}
-}) -- Blademaster Ro'gor
-
-map.nodes[46002340] = PowerRare({
-    id = 86582,
-    rewards = {Achievement({id = 9655, criteria = 26551})}
-}) -- Morgo Kain
 
 -------------------------------------------------------------------------------
 ----------------------------- PROVE YOUR STRENGTH -----------------------------

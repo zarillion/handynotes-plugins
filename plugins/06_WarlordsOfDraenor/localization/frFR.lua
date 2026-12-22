@@ -152,10 +152,6 @@ L['blook_follower_note'] = 'Parlez-lui, combattez-le, battez-le, puis parlez-lui
 
 L['options_icons_attack_plans'] = '{achievement:9656}'
 L['options_icons_attack_plans_desc'] = 'Afficher les emplacements des {object:Ordres d’attaque de la Horde de Fer} pour le haut-fait {achievement:9656}.'
-L['options_icons_ancient_no_more'] = '{achievement:9678}'
-L['options_icons_ancient_no_more_desc'] = 'Afficher les emplacements des monstres rares pour le haut-fait {achievement:9678}'
-L['options_icons_fight_the_power'] = '{achievement:9655}'
-L['options_icons_fight_the_power_desc'] = 'Afficher les emplacements des monstres rares pour le haut-fait {achievement:9655}'
 L['options_icons_prove_your_strength'] = '{achievement:9402}'
 L['options_icons_prove_your_strength_desc'] = 'Afficher les emplacements de drop pour le haut-fait {achievement:9402}'
 
@@ -498,8 +494,6 @@ Trouvez 4 objets mystérieux en {location:Draenor}.
 Terminez chaque quête à {npc:86949} à la {location:Tour de Khadgar} en {location:Talador} qui aura alors {quest:34472}. Terminez la quête et parlez ensuite à l'{npc:77853} pour le recruter comme sujet.
 ]]
 
-L['options_icons_cut_off_the_head'] = '{achievement:9633}'
-L['options_icons_cut_off_the_head_desc'] = 'Afficher les emplacements des monstres rares pour le haut-fait {achievement:9633}'
 L['options_icons_wingmen'] = '{achievement:9499}'
 L['options_icons_wingmen_desc'] = 'Afficher les emplacements des farming pour le haut-fait {achievement:9499}'
 
