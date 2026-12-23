@@ -328,16 +328,3 @@ local WORLD_BOSS_ENCOUNTER_IDS = {
 }
 
 ns.hooks.encounter.Add(nil, WORLD_BOSS_ENCOUNTER_IDS)
-
----------------- SHOW / HIDE POI DOT AT RUKHMAR SPAWN LOCATION ----------------
-
-hooksecurefunc(EncounterJournalPinMixin, 'OnMouseEnter', function(self)
-    if self and self.encounterID and self.encounterID == 1262 then
-        local template = format('%sWorldMapPinTemplate', ADDON_NAME)
-        ns.poi.POI({37183845}):Render(self:GetMap(), template)
-    end
-    GameTooltip:Show()
-end)
-
-hooksecurefunc(EncounterJournalPinMixin, 'OnMouseLeave',
-    function(self) ns.WorldMapDataProvider:RefreshAllData() end)

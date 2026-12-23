@@ -54,23 +54,44 @@ map.nodes[33552187] = Rare({
     }
 }) -- Stonespite
 
--- map.nodes[37183845] = Rare({
---     id = 83746,
---     quest = 37464,
---     rewards = {
---         Achievement({id = 9425}), -- So Grossly Incandescent
---         Achievement({id = 9838, criteria = 27650}), -- What A Strange, Interdimensional Trip It's Been
---         Mount({id = 634, item = 116771}), -- Solar Spirehawk
---         Transmog({item = 120113, slot = L['mail']}), -- Talongrip Spurs
---         Transmog({item = 115435, slot = L['mail']}), -- Leggings of Flowing Feathers
---         Transmog({item = 120114, slot = L['plate']}), -- Wing-Forged Greatboots
---         Transmog({item = 115433, slot = L['cloth']}), -- Solarflame Legwraps
---         Transmog({item = 120111, slot = L['cloth']}), -- Featherflame Sandals
---         Transmog({item = 120112, slot = L['leather']}), -- Phoenix-Rider Boots
---         Transmog({item = 115434, slot = L['leather']}), -- Down-Lined Leggings
---         Transmog({item = 115436, slot = L['plate']}) -- Phoenixfire Legplates
---     }
--- }) -- Rukhmar
+-- Approximate figure eight around Skyreach and over Axefall, based on
+-- player sightings for Wowhead NPCs 83746 and 87493.
+local rukhmarSpawn = 37183845
+local rukhmarPath = Path({
+    rukhmarSpawn, 34833825, 34103580, 34413141, 35602770, 38402580, 41202650,
+    43502950, 44303400, 43093896, 40064404, 39204750, 40405130, 43305380,
+    46305300, 47705020, 46804690, 43904500, 40064404, rukhmarSpawn
+})
+
+-- Let mount collection filters control visibility across weekly kills.
+local rukhmar = ns.node.Boss({
+    id = 83746,
+    scale = 1.2,
+    note = L['rukhmar_note'],
+    rewards = {Mount({id = 634, item = 116771})}, -- Solar Spirehawk
+    pois = {rukhmarPath}
+})
+map.nodes[rukhmarSpawn] = rukhmar
+
+-- Preview the same route from the encounter journal pin.
+hooksecurefunc(EncounterJournalPinMixin, 'OnMouseEnter', function(self)
+    if self and self.encounterID == 1262 then
+        local canvas = self:GetMap()
+        if canvas and canvas:GetMapID() == map.id then
+            local template = format('%sWorldMapPinTemplate', ADDON_NAME)
+            POI({rukhmarSpawn}):Render(canvas, template)
+            if not map:IsFocused(rukhmarSpawn) and
+                not map:IsHovered(rukhmarSpawn) and
+                map:IsNodeEnabled(rukhmar, rukhmarSpawn, false) then
+                rukhmarPath:Render(canvas, template)
+            end
+        end
+    end
+    GameTooltip:Show()
+end)
+
+hooksecurefunc(EncounterJournalPinMixin, 'OnMouseLeave',
+    function(self) ns.WorldMapDataProvider:RefreshAllData() end)
 
 map.nodes[36295256] = Rare({
     id = 82247,
