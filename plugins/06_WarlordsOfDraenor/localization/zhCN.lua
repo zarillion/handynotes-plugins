@@ -240,6 +240,7 @@ L['highmaul_farm_path'] = [[
 ]]
 
 L['steamwheedle_note'] = '从 {location:悬槌堡} 周围的 {npc:87223} 和 {npc:87222} 刷 {item:118099} 和 {item:118100}。交付物品给 {npc:87393} 获得声望。'
+L['steamwheedle_turn_in'] = '可在{npc:87706}处重复交付'
 
 L['finding_your_waystones_label'] = '{achievement:9497}'
 L['finding_your_waystones_note'] = '从 {location:悬槌堡} 周围的 {npc:87223} 和 {npc:87222} 刷 {item:117491}。'
@@ -363,6 +364,7 @@ L['outcasts_belongings_treasure'] = '流亡者财物'
 L['outcasts_pouch_treasure'] = '流亡者袋子'
 L['rooby_roos_ruby_collar_note'] = '在 {location:咸水藤壶} 的地窖从 {npc:82432} 购买3个 {item:114835}。跟随并喂食 {npc:84332} 直到他在地板上留下一个“宝藏”。'
 L['rooby_roos_ruby_rollar_treasure'] = '鲁比的洛洛'
+L['rukhmar_note'] = '在空中刷新。图中所示为大致飞行路线。'
 L['rukhmars_image_treasure'] = '鲁克玛的影像'
 L['sailor_zazzuks_180_proof_rum_note'] = '控制室内。'
 L['sailor_zazzuks_180_proof_rum_treasure'] = '水手扎祖克的高纯度朗姆酒'

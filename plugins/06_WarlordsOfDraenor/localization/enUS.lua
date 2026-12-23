@@ -240,6 +240,7 @@ Fly out to the right and back to the front gate. One single run takes just under
 ]]
 
 L['steamwheedle_note'] = 'Farm {item:118099} and {item:118100} from {npc:87223} and {npc:87222} around {location:Highmaul}. Turn items into {npc:87393} for reputation.'
+L['steamwheedle_turn_in'] = 'Repeatable turn-in at {npc:87706}'
 
 L['finding_your_waystones_label'] = '{achievement:9497}'
 L['finding_your_waystones_note'] = 'Farm {item:117491} from {npc:87223} and {npc:87222} around {location:Highmaul}'
@@ -363,6 +364,7 @@ L['outcasts_belongings_treasure'] = 'Outcast\'s Belongings'
 L['outcasts_pouch_treasure'] = 'Outcast\'s Pouch'
 L['rooby_roos_ruby_collar_note'] = 'Buy 3 {item:114835} from {npc:82432} in the basement of {location:The Briny Barnacle}. Follow and feed {npc:84332} until he leaves a "treasure" on the floor.'
 L['rooby_roos_ruby_rollar_treasure'] = 'Rooby\'s Roo'
+L['rukhmar_note'] = 'Spawns in the air. The flight path is approximate.'
 L['rukhmars_image_treasure'] = 'Rukhmar\'s Image'
 L['sailor_zazzuks_180_proof_rum_note'] = 'In the control room'
 L['sailor_zazzuks_180_proof_rum_treasure'] = 'Sailor Zazzuk\'s 180-Proof Rum'

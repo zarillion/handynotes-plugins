@@ -240,6 +240,7 @@ L['highmaul_farm_path'] = [[
 ]]
 
 L['steamwheedle_note'] = 'Добывайте {item:118099} и {item:118100} с {npc:87223} и {npc:87222} вокруг {location:Верховного Молота}. Сдавайте предметы {npc:87393} для получения репутации.'
+L['steamwheedle_turn_in'] = 'Можно многократно сдавать у {npc:87706}'
 
 L['finding_your_waystones_label'] = '{achievement:9497}'
 L['finding_your_waystones_note'] = 'Добывайте {item:117491} с {npc:87223} и {npc:87222} вокруг {location:Верховного Молота}'
@@ -363,6 +364,7 @@ L['outcasts_belongings_treasure'] = 'Пожитки изгоя'
 L['outcasts_pouch_treasure'] = 'Сума изгоя'
 L['rooby_roos_ruby_collar_note'] = 'Купите 3 {item:114835} у {npc:82432} в подвале таверны {location:Соленая ракушка}. Следуйте за {npc:84332} и кормите его, пока он не оставит "сокровище" на полу.'
 L['rooby_roos_ruby_rollar_treasure'] = 'Руби Ру'
+L['rukhmar_note'] = 'Появляется в воздухе. Маршрут полёта указан приблизительно.'
 L['rukhmars_image_treasure'] = 'Изображение Рухмар'
 L['sailor_zazzuks_180_proof_rum_note'] = 'В диспетчерской'
 L['sailor_zazzuks_180_proof_rum_treasure'] = 'Питье моряка Заззука'

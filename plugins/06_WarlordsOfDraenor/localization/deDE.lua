@@ -241,6 +241,7 @@ Fliege nach rechts zum Eingangstor hinaus. Ein einziger Durchlauf dauert knapp 4
 ]]
 
 L['steamwheedle_note'] = 'Sammel {item:118099} und {item:118100} von {npc:87223} und {npc:87222} rund um {location:Hochfels}. Tausch diese bei {npc:87393} für Ruf ein.'
+L['steamwheedle_turn_in'] = 'Wiederholt bei {npc:87706} abgebbar'
 
 L['finding_your_waystones_label'] = '{achievement:9497}'
 L['finding_your_waystones_note'] = 'Sammel {item:117491} von {npc:87223} und {npc:87222} rund um {location:Hochfels}.'
@@ -364,6 +365,7 @@ L['outcasts_belongings_treasure'] = 'Habseligkeiten der Ausgestoßenen'
 L['outcasts_pouch_treasure'] = 'Beutel der Ausgestoßenen'
 L['rooby_roos_ruby_collar_note'] = 'Kaufe 3 {item:114835} von {npc:82432} im Keller des Gasthauses "{location:Die Salzige Seepocke}". Füttere (auch jedes mal wenn er stehen bleibt) und folge {npc:84332}, bis er einen "Schatz" hinterlässt.'
 L['rooby_roos_ruby_rollar_treasure'] = 'Scubis Du-Du'
+L['rukhmar_note'] = 'Erscheint in der Luft. Die Flugroute ist ungefähr.'
 L['rukhmars_image_treasure'] = 'Rukhmars Abbild'
 L['sailor_zazzuks_180_proof_rum_note'] = 'Im Kontrollraum.'
 L['sailor_zazzuks_180_proof_rum_treasure'] = 'Seemann Zazzuks 180-prozentiger Rum'

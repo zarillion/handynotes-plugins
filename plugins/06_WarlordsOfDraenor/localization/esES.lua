@@ -241,6 +241,7 @@ Vuela fuera hacia la derecha y vuelve a la puerta principal. Una sola pasada lle
 ]]
 
 L['steamwheedle_note'] = 'Acumula {item:118099} y {item:118100} de los {npc:87223} y {npc:87222} alrededor de {location:Ogrópolis}. Entrega los objetos a {npc:87393} a cambio de reputación.'
+L['steamwheedle_turn_in'] = 'Entrega repetible a {npc:87706}'
 
 L['finding_your_waystones_label'] = '{achievement:9497}'
 L['finding_your_waystones_note'] = 'Acumula {item:117491} de los {npc:87223} y {npc:87222} alrededor de {location:Ogrópolis}.'
@@ -364,6 +365,7 @@ L['outcasts_belongings_treasure'] = 'Pertenencias de desterrado'
 L['outcasts_pouch_treasure'] = 'Faltriquera de desterrado'
 L['rooby_roos_ruby_collar_note'] = 'Compra 3x {item:114835} a {npc:82432} en el sótano de la taberna {location:El Percebe Salobre}. Sigue y alimenta a {npc:84332} hasta que deje en el suelo el "tesoro".'
 L['rooby_roos_ruby_rollar_treasure'] = 'Roosca de Rooby'
+L['rukhmar_note'] = 'Aparece en el aire. La ruta de vuelo es aproximada.'
 L['rukhmars_image_treasure'] = 'Imagen de Rukhmar'
 L['sailor_zazzuks_180_proof_rum_note'] = 'En la sala de control.'
 L['sailor_zazzuks_180_proof_rum_treasure'] = 'Ron de 90 grados del marinero Zazzuk'

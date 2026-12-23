@@ -207,7 +207,24 @@ map.nodes[81115985] = Rare({
     }
 }) -- Malroc Stonesunder
 
-map.nodes[81376037] = Rare({id = 81330, rewards = {Toy({item = 120276})}}) -- Warleader Tome
+map.nodes[81376037] = Rare({
+    id = 81330,
+    rewards = {Toy({item = 120276})},
+    -- Clockwise from Anguish Point until he despawns north of the village.
+    pois = {
+        Path({
+            81376037, 80206280, 79806400, 79606620, 77406780, 72806740,
+            71806800, 68407180, 67007300, 64607320, 61407120, 59806840,
+            59606460, 60406100, 60005700, 57805460, 56805300, 54005240,
+            51805040, 50004440, 49404180, 45404120, 43204180, 42404140,
+            40803860, 40803680, 43203180, 44403100, 44602600, 45801920,
+            50001900, 55202280, 56602400, 58802420, 62402080, 63802400,
+            64002700, 62602900, 62403240, 63603480, 67804020, 70403900,
+            72003860, 74804080, 77004280, 79604600, 82005000, 82005300,
+            80805600, 81405900
+        })
+    }
+}) -- Warleader Tome
 
 map.nodes[82667639] = Rare({
     id = 79024,
@@ -1039,61 +1056,78 @@ map.nodes[50304130] = Collectible({
     pois = {Path({50304130, 31823445}), highmaulPath}
 }) -- Sallee Silverclamp
 
-local SteamwheedleRare = Class('SteamwheedleRare', RareElite,
-    {group = ns.groups.STEAMWHEEDLE})
+local SteamwheedleRep = Class('SteamwheedleRep', ns.reward.Reputation, {
+    id = 1711,
+    gain = 500,
+    note = L['steamwheedle_turn_in']
+})
+
+-- The same trophy can be turned in again, even after its quest is complete.
+function SteamwheedleRep:IsObtained()
+    return select(3, ns.api.GetFactionInfoByID(self.id)) == 8 -- Exalted
+end
+
+local SteamwheedleRare = Class('SteamwheedleRare', RareElite, {
+    group = {ns.groups.RARE, ns.groups.STEAMWHEEDLE}
+})
+
+function SteamwheedleRare:IsCompleted()
+    if not self:IsCollected(ns.reward.Reputation) then return false end
+    return RareElite.IsCompleted(self)
+end
 
 map.nodes[62601680] = SteamwheedleRare({
     id = 86732,
     quest = 37211,
-    rewards = {Item({item = 118655})}
+    rewards = {Item({item = 118655}), SteamwheedleRep()}
 }) -- Bergruu
 
 map.nodes[64203040] = SteamwheedleRare({
     id = 86743,
     quest = 37221,
-    rewards = {Item({item = 118656})}
+    rewards = {Item({item = 118656}), SteamwheedleRep()}
 }) -- Dekorhan
 
 map.nodes[60802780] = SteamwheedleRare({
     id = 86750,
     quest = 37225,
-    rewards = {Item({item = 118660})}
+    rewards = {Item({item = 118660}), SteamwheedleRep()}
 }) -- Thek'talon
 
 map.nodes[48152204] = SteamwheedleRare({
     id = 86771,
     quest = 37223,
-    rewards = {Item({item = 118658})}
+    rewards = {Item({item = 118658}), SteamwheedleRep()}
 }) -- Gagrog the Brutal
 
 map.nodes[41544466] = SteamwheedleRare({
     id = 86835,
     quest = 37226,
-    rewards = {Item({item = 118661})}
+    rewards = {Item({item = 118661}), SteamwheedleRep()}
 }) -- Xelganak
 
 map.nodes[51001600] = SteamwheedleRare({
     id = 86774,
     quest = 37210,
-    rewards = {Item({item = 118654})}
+    rewards = {Item({item = 118654}), SteamwheedleRep()}
 }) -- Aogexon
 
 map.nodes[60243866] = SteamwheedleRare({
     id = 86729,
     quest = 37222,
-    rewards = {Item({item = 118657})}
+    rewards = {Item({item = 118657}), SteamwheedleRep()}
 }) -- Direhoof
 
 map.nodes[34055148] = SteamwheedleRare({
     id = 87666,
     quest = 37224,
-    rewards = {Item({item = 118659})}
+    rewards = {Item({item = 118659}), SteamwheedleRep()}
 }) -- Mu'gra
 
 map.nodes[37233899] = SteamwheedleRare({
     id = 88951,
     quest = 37520,
-    rewards = {Item({item = 120172})}
+    rewards = {Item({item = 120172}), SteamwheedleRep()}
 }) -- Vileclaw
 
 -------------------------------------------------------------------------------

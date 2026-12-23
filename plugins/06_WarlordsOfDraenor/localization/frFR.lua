@@ -239,6 +239,7 @@ Volez vers la droite et revenez à la porte principale. Une seule run prend un p
 ]]
 
 L['steamwheedle_note'] = 'Farmez des {item:118099} et {item:118100} sur les {npc:87223} et {npc:87222} autour de {location:Cognefort}. Donnez les objets à {npc:87393} pour gagner de la réputation.'
+L['steamwheedle_turn_in'] = 'Remise répétable à {npc:87706}'
 
 L['finding_your_waystones_label'] = '{achievement:9497}'
 L['finding_your_waystones_note'] = 'Farmez des {item:117491} sur les {npc:87223} et {npc:87222} autour de {location:Cognefort}'
@@ -360,6 +361,7 @@ L['outcasts_belongings_treasure'] = 'Effets personnels de paria'
 L['outcasts_pouch_treasure'] = 'Bourse de paria'
 L['rooby_roos_ruby_collar_note'] = 'Achetez 3x {item:114835} à {npc:82432} dans le sous-sol du {location:Bigorneau saumâtre}. Suivez et nourrissez {npc:84332} jusqu\'à ce qu\'il laisse un "trésor" au sol.'
 L['rooby_roos_ruby_rollar_treasure'] = 'Roubie Rou'
+L['rukhmar_note'] = 'Apparaît en vol. La trajectoire indiquée est approximative.'
 L['rukhmars_image_treasure'] = 'Image de Rukhmar'
 L['sailor_zazzuks_180_proof_rum_note'] = 'Dans la salle de contrôle'
 L['sailor_zazzuks_180_proof_rum_treasure'] = 'Rhum à 90 degrés du marin Zazzuk'
