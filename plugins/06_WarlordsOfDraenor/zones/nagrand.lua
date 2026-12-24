@@ -1335,27 +1335,24 @@ map.nodes[57262656] = Voidtalon
 ---------------------------------- FOLLOWERS ----------------------------------
 -------------------------------------------------------------------------------
 
-map.nodes[40287611] = Collectible({
+map.nodes[40287611] = ns.node.GarrisonFollower({
     id = 82453,
     icon = 236270,
     note = L['goldmane_follower_note'],
-    group = ns.groups.GARRFOLLOWER,
     rewards = {Follower({id = 170, icon = 236270})}
 }) -- Goldmane the Skinner
 
-map.nodes[46371604] = Collectible({
+map.nodes[46371604] = ns.node.GarrisonFollower({
     label = '{quest:34466}', -- Mysterious Staff
     icon = 135932,
     note = L['image_of_archmage_vargoth_follower_note'],
-    group = ns.groups.GARRFOLLOWER,
     rewards = {Quest({id = 34466}), Follower({id = 190, icon = 135932})}
 }) -- Image of Archmage Vargoth
 
-map.nodes[67185601] = Collectible({
+map.nodes[67185601] = ns.node.GarrisonFollower({
     id = 86293,
     icon = 135770,
     note = L['abugar_follower_note'],
-    group = ns.groups.GARRFOLLOWER,
     requires = {
         ns.requirement.Item(114245), -- Abu'gar's Favorite Lure
         ns.requirement.Item(114242), -- Abu'gar's Vitality

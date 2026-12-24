@@ -929,7 +929,7 @@ map.nodes[48002740] = Voidtalon
 ---------------------------------- FOLLOWERS ----------------------------------
 -------------------------------------------------------------------------------
 
-map.nodes[65053951] = Collectible({
+map.nodes[65053951] = ns.node.GarrisonFollower({
     id = 74977,
     icon = 132355,
     note = L['weaponsmith_na_shra_follower_note'],
@@ -937,36 +937,32 @@ map.nodes[65053951] = Collectible({
     rewards = {Follower({id = 179, icon = 132355})}
 }) -- Weaponsmith Na'Shra
 
-map.nodes[65906080] = Collectible({
+map.nodes[65906080] = ns.node.GarrisonFollower({
     id = 79607,
     icon = 132320,
-    group = ns.groups.GARRFOLLOWER,
     note = L['dagg_follower_note'],
     rewards = {Follower({id = 32, icon = 132320})},
     pois = {POI({39602800}), Path({65906080, 39602800})}
 }) -- Dagg
 
-map.nodes[68001900] = Collectible({
+map.nodes[68001900] = ns.node.GarrisonFollower({
     label = '{quest:34464}', -- Mysterious Boots
     icon = 135932,
-    group = ns.groups.GARRFOLLOWER,
     note = L['image_of_archmage_vargoth_follower_note'],
     rewards = {Quest({id = 34464}), Follower({id = 190, icon = 135932})}
 }) -- Image of Archmage Vargoth
 
-map.nodes[52634042] = Collectible({
+map.nodes[52634042] = ns.node.GarrisonFollower({
     id = 78208,
     icon = 236179,
-    group = ns.groups.GARRFOLLOWER,
     note = L['shadow_hunter_rala_follower_note'],
     faction = 'Horde',
     rewards = {Follower({id = 180, icon = 236179})}
 }) -- Shadow Hunter Rala
 
-map.nodes[59453179] = Collectible({
+map.nodes[59453179] = ns.node.GarrisonFollower({
     id = 79229,
     icon = 236179,
-    group = ns.groups.GARRFOLLOWER,
     note = L['gronnstalker_rokash_follower_note'],
     faction = 'Horde',
     rewards = {Follower({id = 183, icon = 236179})}

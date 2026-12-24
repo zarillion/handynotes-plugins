@@ -69,6 +69,23 @@ ns.groups.YOU_HAVE_BEEN_RYLAKINATED = Group('you_have_been_rylakinated', 894222,
     {defaults = ns.GROUP_HIDDEN})
 
 -------------------------------------------------------------------------------
+----------------------------- Garrison followers ------------------------------
+-------------------------------------------------------------------------------
+
+ns.node.GarrisonFollower = Class('GarrisonFollower', Collectible,
+    {group = ns.groups.GARRFOLLOWER})
+
+-- Each Vargoth clue is complete on its own turn-in or when Vargoth joins.
+function ns.node.GarrisonFollower:IsCompleted()
+    for reward in self:IterateRewards() do
+        if reward:IsObtained() then return true end
+    end
+    return ns.node.Node.IsCompleted(self)
+end
+
+ns.addon:RegisterEvent('GARRISON_FOLLOWER_ADDED', 'Refresh')
+
+-------------------------------------------------------------------------------
 ----------------------------- Squirrel Achievement ----------------------------
 -------------------------------------------------------------------------------
 

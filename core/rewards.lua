@@ -308,7 +308,7 @@ function Follower:GetType(category)
 end
 
 function Follower:GetText()
-    local text = C_Garrison.GetFollowerInfo(self.id).name
+    local text = C_Garrison.GetFollowerNameByID(self.id) or UNKNOWN
     if self.icon then text = Icon(self.icon) .. text end
     text = text .. ' (' .. self:GetType('locale') .. ')'
     if self.note then
@@ -317,14 +317,7 @@ function Follower:GetText()
     return text
 end
 
-function Follower:IsObtained()
-    local followers = C_Garrison.GetFollowers(self:GetType('enum'))
-    for i = 1, followers and #followers or 0 do
-        local followerID = followers[i].followerID
-        if (self.id == followerID) then return false end
-    end
-    return true
-end
+function Follower:IsObtained() return C_Garrison.IsFollowerCollected(self.id) end
 
 function Follower:GetStatus()
     return self:IsObtained() and Green(L['known']) or Red(L['missing'])
