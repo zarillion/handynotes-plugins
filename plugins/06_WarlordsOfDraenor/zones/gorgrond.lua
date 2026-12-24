@@ -1073,21 +1073,21 @@ map.nodes[43213420] = Voidtalon
 ---------------------------------- FOLLOWERS ----------------------------------
 -------------------------------------------------------------------------------
 
-map.nodes[39703990] = Collectible({
+map.nodes[39703990] = ns.node.GarrisonFollower({
     label = '{quest:34463}', -- Mysterious Ring
     icon = 135932,
     note = L['image_of_archmage_vargoth_follower_note'],
     rewards = {Quest({id = 34463}), Follower({id = 190, icon = 135932})}
 }) -- Image of Archmage Vargoth
 
-map.nodes[44908690] = Collectible({
+map.nodes[44908690] = ns.node.GarrisonFollower({
     id = 82656,
     icon = 132355,
     note = L['tormmok_follower_note'],
     rewards = {Follower({id = 193, icon = 132355})}
 }) -- Tormmok
 
-map.nodes[42559100] = Collectible({
+map.nodes[42559100] = ns.node.GarrisonFollower({
     id = 78031,
     icon = 132347,
     note = L['blook_follower_note'],

@@ -977,62 +977,55 @@ map.nodes[50963241] = Voidtalon
 ---------------------------------- FOLLOWERS ----------------------------------
 -------------------------------------------------------------------------------
 
-map.nodes[58095306] = Collectible({
+map.nodes[58095306] = ns.node.GarrisonFollower({
     id = 85768,
     icon = 136172,
-    group = ns.groups.GARRFOLLOWER,
     note = L['aeda_brightdawn_follower_note'],
     faction = 'Horde',
     rewards = {Follower({id = 207, icon = 136172})}
 }) -- Aeda Brightdawn
 
-map.nodes[57405120] = Collectible({
+map.nodes[57405120] = ns.node.GarrisonFollower({
     id = 85772,
     icon = 236264,
-    group = ns.groups.GARRFOLLOWER,
     note = L['defender_illona_follower_note'],
     faction = 'Alliance',
     rewards = {Follower({id = 207, icon = 236264})}
 }) -- Defender Illona
 
-map.nodes[64214772] = Collectible({
+map.nodes[64214772] = ns.node.GarrisonFollower({
     id = 79870,
     icon = 132347,
-    group = ns.groups.GARRFOLLOWER,
     faction = 'Horde',
     note = string.format(L['pleasure_bot_8000_follower_note'], 34751),
     rewards = {Follower({id = 171, icon = 132347})}
 }) -- Pleasure-Bot 8000 - Horde
 
-map.nodes[62755038] = Collectible({
+map.nodes[62755038] = ns.node.GarrisonFollower({
     id = 79901,
     icon = 132347,
-    group = ns.groups.GARRFOLLOWER,
     faction = 'Alliance',
     note = string.format(L['pleasure_bot_8000_follower_note'], 34761),
     rewards = {Follower({id = 171, icon = 132347})}
 }) -- Pleasure-Bot 8000 - Alliance
 
-map.nodes[56902597] = Collectible({
+map.nodes[56902597] = ns.node.GarrisonFollower({
     id = 85776,
     icon = 132355,
-    group = ns.groups.GARRFOLLOWER,
     note = L['ahm_follower_note'],
     rewards = {Follower({id = 208, icon = 132355})}
 }) -- Ahm
 
-map.nodes[45283706] = Collectible({
+map.nodes[45283706] = ns.node.GarrisonFollower({
     label = '{quest:34465}', -- Mysterious Hat
     icon = 135932,
-    group = ns.groups.GARRFOLLOWER,
     note = L['image_of_archmage_vargoth_follower_note'],
     rewards = {Quest({id = 34465}), Follower({id = 190, icon = 135932})}
 }) -- Image of Archmage Vargoth
 
-map.nodes[85003100] = Collectible({
+map.nodes[85003100] = ns.node.GarrisonFollower({
     id = 86949,
     icon = 135932,
-    group = ns.groups.GARRFOLLOWER,
     quest = 34472, -- Temporal Juxtaposition
     note = L['image_of_archmage_vargoth_follower_note'],
     requires = {

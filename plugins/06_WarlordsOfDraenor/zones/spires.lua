@@ -872,7 +872,7 @@ map.nodes[60901122] = Voidtalon
 ---------------------------------- FOLLOWERS ----------------------------------
 -------------------------------------------------------------------------------
 
-map.nodes[54206295] = Collectible({
+map.nodes[54206295] = ns.node.GarrisonFollower({
     id = 87561,
     icon = 136042,
     note = L['in_cave'] .. ' ' .. L['leorajh_follower_note'],
