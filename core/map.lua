@@ -18,7 +18,7 @@ Base class for all maps.
     id (integer): MapID value for this map
     intro (Node): An intro node to display when phased
     patch (integer): Only add map/nodes if current patch is new enough (default: Classic)
-    phased (boolean): If false, hide all nodes except the intro node.
+    phased (boolean): If false, show only the intro and phase-independent nodes.
     settings (boolean): Create a settings panel for this map (default: false).
     secret (boolean): Mark this map as restricted content whose unit names are
         secret values, so npc references in its node text are preloaded
@@ -140,7 +140,9 @@ end
 
 function Map:CanDisplay(node, coord, minimap)
     -- Check if the zone is still phased
-    if node ~= self.intro and not self.phased then return false end
+    if not self.phased and node ~= self.intro and not node.ignorePhase then
+        return false
+    end
 
     -- Minimap may be disabled for this node
     if not node.minimap and minimap then return false end

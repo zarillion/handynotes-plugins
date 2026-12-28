@@ -32,17 +32,19 @@ local AQR, EMP, AMA = 0, 1, 2 -- assaults
 
 local function GetAssault()
     local textures = C_MapExplorationInfo.GetExploredMapTextures(1527)
-    if textures and textures[1].fileDataIDs[1] == 3165083 then
+    local ids = textures and textures[1] and textures[1].fileDataIDs
+    if not ids then return end
+    if ids[1] == 3165083 then
         if ns:GetOpt('show_debug_map') then
             ns.Debug('Uldum assault: AQR')
         end
         return AQR -- left
-    elseif textures and textures[1].fileDataIDs[1] == 3165092 then
+    elseif ids[1] == 3165092 then
         if ns:GetOpt('show_debug_map') then
             ns.Debug('Uldum assault: EMP')
         end
         return EMP -- middle
-    elseif textures and textures[1].fileDataIDs[1] == 3165098 then
+    elseif ids[1] == 3165098 then
         if ns:GetOpt('show_debug_map') then
             ns.Debug('Uldum assault: AMA')
         end
@@ -1109,6 +1111,7 @@ local function GetAlpacaStatus()
 end
 
 local alpaca = Class('Alpaca', Collectible, {
+    ignorePhase = true,
     id = 162765,
     icon = 2916287,
     quest = 58879,
@@ -1125,6 +1128,7 @@ local alpaca = Class('Alpaca', Collectible, {
 })()
 
 local gersahl = Class('Gersahl', Collectible, {
+    ignorePhase = true,
     icon = 134190,
     label = '{item:174858}',
     note = L['gersahl_note'],
