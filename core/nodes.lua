@@ -24,6 +24,7 @@ Base class for all displayed nodes.
     alpha (float): The default alpha value for this type
     scale (float): The default scale value for this type
     minimap (bool): Should the node be displayed on the minimap
+    ignorePhase (boolean): Allow this node even when the map's phased flag is false
     parent (int|int[]): Parent map IDs to display the node on
     quest (int|int[]): Quest IDs that cause this node to disappear
     questAny (boolean): Hide node if *any* quests are true (default *all*)
