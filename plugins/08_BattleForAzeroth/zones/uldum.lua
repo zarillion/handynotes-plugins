@@ -1105,16 +1105,36 @@ map.nodes[61745440] = PetBattle({id = 162461}) -- Whispers
 ------------------------------- SPRINGFUR ALPACA ------------------------------
 -------------------------------------------------------------------------------
 
+local springfur = Mount({id = 1329, item = 174859}) -- Springfur Alpaca
+
+local function HasSpringfur() return springfur:IsObtained() end
+
 local function GetAlpacaStatus()
-    local count = select(4, GetQuestObjectiveInfo(58881, 0, false))
-    if count ~= nil then return ns.status.Gray(tostring(count) .. '/7') end
+    if C_QuestLog.IsQuestFlaggedCompleted(58887) then
+        return ns.color.Green('7/7 · ' .. L['alpaca_claimed'])
+    end
+    if HasSpringfur() then return ns.color.Green(L['known']) end
+    local ok, _, _, _, count = pcall(GetQuestObjectiveInfo, 58881, 0, false)
+    if not ok or type(count) ~= 'number' or count < 0 or count > 7 then
+        count = '?'
+    end
+    local progress = tostring(count) .. '/7 · '
+    if count == 7 then return ns.color.Gold(progress .. L['alpaca_claim']) end
+
+    -- The daily turn-in updates the tooltip without hiding the spawn locations.
+    local fed = C_QuestLog.IsQuestFlaggedCompleted(58879)
+    if fed == nil then
+        return ns.color.Silver(progress .. L['alpaca_unknown'])
+    end
+    if fed then return ns.color.Green(progress .. L['alpaca_done']) end
+    return ns.color.Gold(progress .. L['alpaca_feed'])
 end
 
 local alpaca = Class('Alpaca', Collectible, {
     ignorePhase = true,
     id = 162765,
     icon = 2916287,
-    quest = 58879,
+    IsCompleted = HasSpringfur,
     label = '{npc:162765}',
     note = L['friendly_alpaca'],
     pois = {
@@ -1123,7 +1143,7 @@ local alpaca = Class('Alpaca', Collectible, {
             47004800, 52001900, 55006900, 62705340, 63011446, 70003900, 76636813
         })
     },
-    rewards = {Mount({id = 1329, item = 174859})}, -- Springfur Alpaca
+    rewards = {springfur},
     getters = {rlabel = GetAlpacaStatus}
 })()
 
@@ -1146,7 +1166,7 @@ local gersahl = Class('Gersahl', Collectible, {
     },
     rewards = {Item({item = 174858})}, -- Gersahl Greens
     getters = {rlabel = GetAlpacaStatus},
-    IsCompleted = function(self) return alpaca:IsCollected() end
+    IsCompleted = HasSpringfur
 })()
 
 map.nodes[47004800] = alpaca
