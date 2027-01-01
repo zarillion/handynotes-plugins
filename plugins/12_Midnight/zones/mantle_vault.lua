@@ -211,7 +211,7 @@ map.nodes[32306580] = Rare({
     quest = 99304,
     rewards = {
         Achievement({id = 63209, criteria = 120288}),
-        Reputation({id = 2810, gain = 50, quest = 99304}),
+        Reputation({id = 2810, gain = 50, quest = 99768}),
         Item({item = 288660, type = L['trinket']}), -- Crystalline Snail's Shell
         Item({item = 288661, type = L['trinket']}), -- Vial of Snail Slime
         Mount({item = 288956, id = 3181}), -- Spawn of Quicksliver
