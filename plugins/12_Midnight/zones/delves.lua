@@ -45,18 +45,18 @@ local SturdyChestCriteria = {
 local SturdyChest = Class('SturdyChest', Treasure, {
     icon = 'chest_yw',
     label = L['sturdy_chest'],
-    scale = 1.25,
-    getters = {
-        rewards = function(self)
-            return {
-                Achievement({
-                    id = self.achievementID,
-                    criteria = self.achievementCriteria or SturdyChestCriteria
-                })
-            }
-        end
-    }
+    scale = 1.25
 }) -- Sturdy Chest
+
+function SturdyChest:Initialize(attrs)
+    Treasure.Initialize(self, attrs)
+    self.rewards = self.rewards or {
+        Achievement({
+            id = self.achievementID,
+            criteria = self.achievementCriteria or SturdyChestCriteria
+        })
+    }
+end
 
 -------------------------------------------------------------------------------
 ---------------------------------- ATAL'AMAN ----------------------------------
