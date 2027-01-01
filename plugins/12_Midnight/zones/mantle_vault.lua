@@ -197,7 +197,8 @@ map.nodes[58107150] = Rare({
     quest = 99302,
     location = L['in_building'],
     rewards = {
-        Achievement({id = 63209, criteria = {114844, 114845}}),
+        -- Both enemies count toward one displayed achievement criterion.
+        Achievement({id = 63209, criteria = {114844, 114845}, oneline = true}),
         Reputation({id = 2810, gain = 50, quest = 99767}),
         Transmog({item = 288641, type = L['leather']}), -- Studded Bracers of Maragaz
         Transmog({item = 288652, type = L['1h_sword']}), -- Ruined Maragaz Shortsword
