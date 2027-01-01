@@ -2,6 +2,8 @@
 ---------------------------------- NAMESPACE ----------------------------------
 -------------------------------------------------------------------------------
 local ADDON_NAME, ns = ...
+if select(4, GetBuildInfo()) < 120200 then return end
+
 local Class = ns.Class
 local L = ns.locale
 local Map = ns.Map
@@ -30,9 +32,9 @@ local POI = ns.poi.POI
 
 -------------------------------------------------------------------------------
 
-local map = Map({id = 2587, patch = 120200, settings = true})
-local corewayUpper = Map({id = 2728, patch = 120200, secret = true})
-local corewayLower = Map({id = 2729, patch = 120200, secret = true})
+local map = Map({id = 2587, settings = true})
+local corewayUpper = Map({id = 2728, secret = true})
+local corewayLower = Map({id = 2729, secret = true})
 
 -------------------------------------------------------------------------------
 ------------------------------------ RARES ------------------------------------
@@ -724,6 +726,86 @@ map.nodes[71107280] = MantleVaultLoreObject({
         Reputation({id = 2810, gain = 250, quest = 100044})
     }
 }) -- Notice to Builders
+
+
+-------------------------------------------------------------------------------
+----------------------------- MANTLE VAULT SAFARI -----------------------------
+-------------------------------------------------------------------------------
+
+local MantleVaultSafari = Class('MantleVaultSafari', Collectible, {
+    icon = 'paw_g',
+    group = ns.groups.MANTLE_VAULT_SAFARI
+})
+
+local safariPets = {
+    { -- Faulty Datacore (Titan Orb)
+        npc = 234908,
+        species = 4725,
+        criteria = 115679,
+        points = {47702140, 66003160}
+    },
+    { -- Voidglass Fragment
+        npc = 268528,
+        species = 5101,
+        criteria = 115680,
+        points = {60704090, 76703950, 76804810, 81905000}
+    },
+    { -- Worldsoul Spirit
+        npc = 268529,
+        species = 5102,
+        criteria = 115681,
+        points = {19107240, 44007230}
+    },
+    { -- Infused Shalecrawler
+        npc = 268531,
+        species = 5103,
+        criteria = 115682,
+        points = {70105390, 70305430}
+    },
+    { -- Worldblood Droplet
+        npc = 268532,
+        species = 5104,
+        criteria = 115683,
+        points = {25101620, 44602210}
+    },
+    { -- Bedrock Corecrawler
+        npc = 268533,
+        species = 5105,
+        criteria = 115684,
+        points = {21607310, 22806960, 24107310}
+    },
+    { -- Voidglass Swooper
+        npc = 268535,
+        species = 5107,
+        criteria = 115686,
+        points = {78706500, 73304470, 84806800}
+    }
+}
+
+local safariCriteria = {}
+for _, pet in ipairs(safariPets) do
+    safariCriteria[#safariCriteria + 1] = pet.criteria
+    map.nodes[pet.points[1]] = MantleVaultSafari({
+        id = pet.npc,
+        pois = {POI(pet.points)},
+        rewards = {
+            Achievement({id = 63414, criteria = pet.criteria, oneline = true}),
+            Pet({id = pet.species})
+        }
+    })
+end
+
+safariCriteria[#safariCriteria + 1] = 115685 -- Radiant Burrower
+map.nodes[54008400] = MantleVaultSafari({
+    label = '{achievement:63414}',
+    icon = 897131,
+    minimap = false,
+    note = L['mantle_vault_safari_overview_note'],
+    rewards = {
+        Achievement({id = 63414, criteria = safariCriteria}),
+        Pet({item = 289561, id = 5209}) -- Cragmore
+    }
+}) -- Safari overview at Coreway Landing
 
 
 -------------------------------------------------------------------------------

@@ -116,6 +116,12 @@ ns.groups.COILED_ISLE_SAFARI = Group('coiled_isle_safari', 2205238, {
     achievement = 62492
 })
 
+ns.groups.MANTLE_VAULT_SAFARI = Group('mantle_vault_safari', 2205238, {
+    defaults = ns.GROUP_HIDDEN,
+    type = ns.group_types.EXPANSION,
+    achievement = 63414
+})
+
 ns.groups.RENOWNED_BEAST = Group('renowned_beast', 5931379, {
     defaults = ns.GROUP_HIDDEN,
     type = ns.group_types.EXPANSION,

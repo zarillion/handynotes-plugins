@@ -288,3 +288,6 @@ L['i_just_wanted_to_look_note'] = 'Fly near the pipes at the edge of the zone an
 L['options_icons_liminal_spaces'] = '{achievement:63388}'
 L['options_icons_liminal_spaces_desc'] = 'Display Liminality world quest locations for the {achievement:63388} achievement.'
 L['liminal_spaces_note'] = 'Complete this world quest when it is active. Any five Liminality world quests count toward the achievement.'
+L['options_icons_mantle_vault_safari'] = '{achievement:63414}'
+L['options_icons_mantle_vault_safari_desc'] = 'Display battle pet locations for the {achievement:63414} achievement.'
+L['mantle_vault_safari_overview_note'] = 'Safari progress and reward. The spawn location for {npc:268534} has not been confirmed.'

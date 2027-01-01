@@ -51,7 +51,7 @@ local SturdyChest = Class('SturdyChest', Treasure, {
             return {
                 Achievement({
                     id = self.achievementID,
-                    criteria = SturdyChestCriteria
+                    criteria = self.achievementCriteria or SturdyChestCriteria
                 })
             }
         end
@@ -324,6 +324,49 @@ gni.nodes[28674169] = SturdyChest({
 })
 
 -------------------------------------------------------------------------------
+------------------------------- COREWAY DESCENT -------------------------------
+-------------------------------------------------------------------------------
+
+local corewayUpper = ns.maps[2728]
+local corewayLower = ns.maps[2729]
+
+local CorewaySturdyChest = Class('CorewaySturdyChest', SturdyChest,
+    {achievementID = 64379})
+
+function CorewaySturdyChest:IsEnabled()
+    if not _G.C_DelvesUI.HasActiveDelve() then return false end
+    local scenario = _G.C_ScenarioInfo.GetScenarioInfo()
+    if not scenario or scenario.scenarioID == 3375 then return false end
+    return SturdyChest.IsEnabled(self)
+end
+
+local corewayChestCriteria = {
+    {id = 119336, qty = true, suffix = L['sturdy_chest_suffix'] .. ' #1'},
+    {id = 119338, qty = true, suffix = L['sturdy_chest_suffix'] .. ' #2'},
+    {id = 119337, qty = true, suffix = L['sturdy_chest_suffix'] .. ' #3'}
+}
+
+if corewayUpper and corewayLower then
+    corewayUpper.nodes[82825505] = CorewaySturdyChest({
+        achievementCriteria = corewayChestCriteria[1],
+        quest = 99733,
+        rlabel = ns.status.Gray('#1')
+    })
+
+    corewayLower.nodes[42402156] = CorewaySturdyChest({
+        achievementCriteria = corewayChestCriteria[2],
+        quest = 99735,
+        rlabel = ns.status.Gray('#2')
+    })
+
+    corewayLower.nodes[45024306] = CorewaySturdyChest({
+        achievementCriteria = corewayChestCriteria[3],
+        quest = 99734,
+        rlabel = ns.status.Gray('#3')
+    })
+end
+
+-------------------------------------------------------------------------------
 -------------------------------- DELVE REWARDS --------------------------------
 -------------------------------------------------------------------------------
 local maps = {
@@ -335,7 +378,8 @@ local maps = {
     ns.maps[2444], -- Slayer's Rise
     ns.maps[2437], -- Zul'Aman
     ns.maps[2536], -- Atal'Aman
-    ns.maps[2512] -- The Coiled Isle
+    ns.maps[2512], -- The Coiled Isle
+    ns.maps[2587] -- The Mantle Vault
 }
 
 for _, m in pairs(maps) do
@@ -423,6 +467,10 @@ local DELVE_REWARDS = {
         Achievement({id = 63170, criteria = SturdyChestCriteria}), -- Gnarldor Isle Discoveries
         Achievement({id = 63437, criteria = {115862, 115863, 115864}}) -- Gnarldor Isle Stories
     },
+    ['coreway_descent'] = {
+        Achievement({id = 64379, criteria = corewayChestCriteria}), -- Coreway Descent Discoveries
+        Achievement({id = 64452, criteria = {119430, 119431, 119432}}) -- Coreway Descent Stories
+    },
     ['torments_rise'] = {
         Achievement({id = 61797, criteria = {111080, 111081}}) -- My Shady Nemesis
     }
@@ -462,7 +510,12 @@ local DELVE_AREA_POIS = {
     [8760] = DELVE_REWARDS['gnarldor_isle'],
     [8764] = DELVE_REWARDS['the_ring_of_glory'],
     [8762] = DELVE_REWARDS['the_ring_of_glory'],
-    [8763] = DELVE_REWARDS['the_ring_of_glory']
+    [8763] = DELVE_REWARDS['the_ring_of_glory'],
+
+    -- 12.2 DELVES -------------------------------------------------------------
+    [8817] = DELVE_REWARDS['coreway_descent'],
+    [9018] = DELVE_REWARDS['coreway_descent'],
+    [9019] = DELVE_REWARDS['coreway_descent']
 
 }
 
