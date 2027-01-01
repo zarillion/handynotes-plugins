@@ -28,6 +28,48 @@ ns.groups.DELVE_REWARDS = Group('delve_rewards', 4203076, {
     HasEnabledNodes = function() return true end
 })
 
+ns.groups.CORE_CARVER = Group('core_carver', 'scroll', {
+    defaults = ns.GROUP_HIDDEN,
+    type = ns.group_types.ACHIEVEMENT,
+    achievement = 64852
+})
+
+ns.groups.DATA_RECOVERY = Group('data_recovery', 4549135, {
+    defaults = ns.GROUP_HIDDEN,
+    type = ns.group_types.ACHIEVEMENT,
+    achievement = 64484
+})
+
+ns.groups.PORTY_HAPPY = Group('porty_happy', 1551374, {
+    defaults = ns.GROUP_HIDDEN,
+    type = ns.group_types.ACHIEVEMENT,
+    achievement = 64567
+})
+
+ns.groups.EXPLORE_MANTLE_VAULT = Group('explore_mantle_vault', 8452459, {
+    defaults = ns.GROUP_HIDDEN,
+    type = ns.group_types.ACHIEVEMENT,
+    achievement = 63387
+})
+
+ns.groups.BOULDERDASH = Group('boulderdash', 1385913, {
+    defaults = ns.GROUP_HIDDEN,
+    type = ns.group_types.ACHIEVEMENT,
+    achievement = 64758
+})
+
+ns.groups.I_JUST_WANTED_TO_LOOK = Group('i_just_wanted_to_look', 8469907, {
+    defaults = ns.GROUP_HIDDEN,
+    type = ns.group_types.ACHIEVEMENT,
+    achievement = 64717
+})
+
+ns.groups.LIMINAL_SPACES = Group('liminal_spaces', 4226157, {
+    defaults = ns.GROUP_HIDDEN,
+    type = ns.group_types.ACHIEVEMENT,
+    achievement = 63388
+})
+
 ns.groups.ABUNDANCE_REWARDS = Group('abundance_rewards', 464342, {
     defaults = ns.GROUP_HIDDEN,
     type = ns.group_types.EXPANSION,

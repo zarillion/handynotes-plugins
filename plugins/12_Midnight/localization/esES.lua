@@ -197,6 +197,10 @@ L['floating_egg_note'] = 'El {npc:263805} está flotando río abajo. Atrápalo e
 L['sturdy_chest'] = 'Cofre robusto'
 L['sturdy_chest_suffix'] = 'Cofre robusto encontrado'
 L['gulf_of_memory_chest_note'] = 'Sube por las raíces del árbol para llegar al tesoro.'
+L['carved_slab_entry'] = nil
+L['carved_slab_entry_9_note'] = nil
+L['options_icons_core_carver'] = nil
+L['options_icons_core_carver_desc'] = nil
 
 -------------------------------------------------------------------------------
 --------------------------------- COILED ISLES --------------------------------
@@ -249,3 +253,39 @@ L['c_underneath_bridge'] = 'Debajo del puente.'
 -------------------------------------------------------------------------------
 
 L['aqir_invasion_running'] = 'Invasión en curso'
+
+-------------------------------------------------------------------------------
+--------------------------------- MANTLE VAULT --------------------------------
+-------------------------------------------------------------------------------
+
+L['deep_lost_captive_note'] = nil
+L['protocrystallis_note'] = nil
+L['gloog_note'] = nil
+L['last_vow_of_the_fallen_note'] = nil
+L['hidden_deepskar_hoard_note'] = nil
+L['unstable_shadow_singularity_note'] = nil
+L['sinters_gift_note'] = nil
+L['voidglass_defense_shard'] = nil
+L['lost_azerite_pebble'] = nil
+L['crystal_encased_bounty_note'] = nil
+L['kyanaxx_note'] = nil
+L['options_icons_data_recovery'] = nil
+L['options_icons_data_recovery_desc'] = nil
+L['ancient_foremans_log_note'] = nil
+L['immured_miner_note'] = nil
+L['options_icons_porty_happy'] = nil
+L['options_icons_porty_happy_desc'] = nil
+L['porty_note'] = nil
+L['teleported_treasure'] = nil
+L['teleported_treasure_note'] = nil
+L['options_icons_explore_mantle_vault'] = nil
+L['options_icons_explore_mantle_vault_desc'] = nil
+L['options_icons_boulderdash'] = nil
+L['options_icons_boulderdash_desc'] = nil
+L['boulderdash_note'] = nil
+L['options_icons_i_just_wanted_to_look'] = nil
+L['options_icons_i_just_wanted_to_look_desc'] = nil
+L['i_just_wanted_to_look_note'] = nil
+L['options_icons_liminal_spaces'] = nil
+L['options_icons_liminal_spaces_desc'] = nil
+L['liminal_spaces_note'] = nil

@@ -196,6 +196,10 @@ L['floating_egg_note'] = '{npc:263805} floating down the river. Catch it along i
 L['sturdy_chest'] = 'Sturdy Chest'
 L['sturdy_chest_suffix'] = 'Sturdy Chest found'
 L['gulf_of_memory_chest_note'] = 'Walk up the roots of the tree to reach the treasure.'
+L['carved_slab_entry'] = 'Carved Slab: Entry %d'
+L['carved_slab_entry_9_note'] = '{item:293713} may also drop from {npc:272167}.'
+L['options_icons_core_carver'] = '{achievement:64852}'
+L['options_icons_core_carver_desc'] = 'Display Carved Slab locations for the {achievement:64852} achievement.'
 
 -------------------------------------------------------------------------------
 --------------------------------- COILED ISLES --------------------------------
@@ -248,3 +252,39 @@ L['c_underneath_bridge'] = 'Underneath the bridge.'
 -------------------------------------------------------------------------------
 
 L['aqir_invasion_running'] = 'Invasion in progress'
+
+-------------------------------------------------------------------------------
+--------------------------------- MANTLE VAULT --------------------------------
+-------------------------------------------------------------------------------
+
+L['deep_lost_captive_note'] = 'Requires 25 skill in Midnight Mining to engage.'
+L['protocrystallis_note'] = 'Defeat the nearby Protoshards and Protoclusters to make {npc:262571} attackable.'
+L['gloog_note'] = 'Jump on {npc:262573} 10 times to wake him.'
+L['last_vow_of_the_fallen_note'] = 'Use the extra action button in the glowing area to honor the fallen before looting the treasure.'
+L['hidden_deepskar_hoard_note'] = 'Avoid the wax traps around the chest. Approach from above or use a movement ability to cross them.'
+L['unstable_shadow_singularity_note'] = 'Loot the {dot:Blue}{object:Voidglass Defense Shard}, then return to the treasure before its shield is depleted.'
+L['sinters_gift_note'] = 'Speak with Sinter, then find and return the {dot:Blue}{object:Lost Azerite Pebble}.'
+L['voidglass_defense_shard'] = 'Voidglass Defense Shard'
+L['lost_azerite_pebble'] = 'Lost Azerite Pebble'
+L['crystal_encased_bounty_note'] = 'Stack the larger stones first and build steps up to the treasure. Click the golden orb to reset the stones.'
+L['kyanaxx_note'] = 'Patrols overhead. The pin marks a floating platform where you can pull {npc:262664} down to fight.'
+L['options_icons_data_recovery'] = '{achievement:64484}'
+L['options_icons_data_recovery_desc'] = 'Display lore object locations for the {achievement:64484} achievement.'
+L['ancient_foremans_log_note'] = 'Available after completing {quest:95777}.'
+L['immured_miner_note'] = 'Finish the Explosive Expectations questline starting with {quest:95837}, then buy an {item:290312} from {dot:Blue}{npc:262859}. Use it to clear the rubble in the cave.'
+L['options_icons_porty_happy'] = '{achievement:64567}'
+L['options_icons_porty_happy_desc'] = 'Display Porty and Teleported Treasure locations for the {achievement:64567} achievement.'
+L['porty_note'] = 'Speak with {npc:%d} to teleport near the matching treasure.'
+L['teleported_treasure'] = 'Teleported Treasure'
+L['teleported_treasure_note'] = 'Speak with {npc:%d} to reach this treasure. Combine five {item:287532} to obtain {item:287533}.'
+L['options_icons_explore_mantle_vault'] = '{achievement:63387}'
+L['options_icons_explore_mantle_vault_desc'] = 'Display the areas to explore for the {achievement:63387} achievement.'
+L['options_icons_boulderdash'] = '{achievement:64758}'
+L['options_icons_boulderdash_desc'] = 'Display Boulder Dash locations for the {achievement:64758} achievement.'
+L['boulderdash_note'] = 'Carry an {spell:1286886} to {npc:261845}. Mounting or fast travel can cause you to drop the stone.'
+L['options_icons_i_just_wanted_to_look'] = '{achievement:64717}'
+L['options_icons_i_just_wanted_to_look_desc'] = 'Display a Caustic Vapor location for the {achievement:64717} achievement.'
+L['i_just_wanted_to_look_note'] = 'Fly near the pipes at the edge of the zone and let Caustic Vapor kill your character.'
+L['options_icons_liminal_spaces'] = '{achievement:63388}'
+L['options_icons_liminal_spaces_desc'] = 'Display Liminality world quest locations for the {achievement:63388} achievement.'
+L['liminal_spaces_note'] = 'Complete this world quest when it is active. Any five Liminality world quests count toward the achievement.'

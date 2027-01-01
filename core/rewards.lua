@@ -272,6 +272,9 @@ local Currency = Class('Currency', Reward, {type = L['currency']})
 function Currency:GetText()
     local info = C_CurrencyInfo.GetCurrencyInfo(self.id)
     local text = C_CurrencyInfo.GetCurrencyLink(self.id, 0)
+    if self.count then
+        text = BreakUpLargeNumbers(self.count) .. ' ' .. text
+    end
     text = text .. ' (' .. self.type .. ')'
     if self.note then -- additional info
         text = text .. ' (' .. self.note .. ')'
