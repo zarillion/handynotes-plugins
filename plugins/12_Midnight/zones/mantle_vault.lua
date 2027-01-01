@@ -116,7 +116,7 @@ map.nodes[37607050] = Rare({
         Transmog({item = 288645, type = L['plate']}), -- Azerite Giant's Stompers
         unpack(sharedRareDrops)
     },
-    pois = {Entrance({40007120})}
+    pois = {Entrance({points = {40007120}, icon = 'door_down'})}
 }) -- The Unsleeping Crag
 
 map.nodes[18507470] = Rare({
@@ -204,7 +204,7 @@ map.nodes[58107150] = Rare({
         Transmog({item = 288652, type = L['1h_sword']}), -- Ruined Maragaz Shortsword
         unpack(sharedRareDrops)
     },
-    pois = {Entrance({59807160})}
+    pois = {Entrance({points = {59807160}, icon = 'door_down'})}
 }) -- Famished of Maragaz
 
 map.nodes[32306580] = Rare({
@@ -319,7 +319,7 @@ map.nodes[63706600] = Treasure({
         Reputation({id = 2810, gain = 50, quest = 95878}),
         Recipe({item = 289313, profession = 202}) -- Schematic: Titan Energy Pylon
     },
-    pois = {Entrance({65206530})}
+    pois = {Entrance({points = {65206530}, icon = 'door_down'})}
 }) -- Ancient Construct Tome
 
 map.nodes[66107340] = Treasure({
@@ -348,7 +348,7 @@ map.nodes[39207220] = Treasure({
         Reputation({id = 2810, gain = 50, quest = 96330}),
         Item({item = 287051}) -- Auspicious Geopearl
     },
-    pois = {Entrance({40007120})}
+    pois = {Entrance({points = {40007120}, icon = 'door_down'})}
 }) -- Auspicious Geopearl
 
 map.nodes[34507700] = Treasure({
@@ -359,7 +359,7 @@ map.nodes[34507700] = Treasure({
         Reputation({id = 2810, gain = 50, quest = 96331}),
         Toy({item = 286763}) -- Reusable Azerite Geode
     },
-    pois = {Entrance({37207290})}
+    pois = {Entrance({points = {37207290}, icon = 'door_down'})}
 }) -- Lone Azerite Vein
 
 map.nodes[88903800] = Treasure({
@@ -399,7 +399,7 @@ map.nodes[02505650] = Treasure({
         Reputation({id = 2810, gain = 50, quest = 95637}),
         Mount({item = 223500, id = 2206}) -- Waxter
     },
-    pois = {Entrance({05205810})}
+    pois = {Entrance({points = {05205810}, icon = 'door_down'})}
 }) -- Hidden Deepskar Hoard
 
 map.nodes[62706380] = Treasure({
@@ -425,7 +425,7 @@ map.nodes[20501340] = Treasure({
         Pet({item = 287053, id = 5189}) -- Adopted Azerite
     },
     pois = {
-        Entrance({18501740}),
+        Entrance({points = {18501740}, icon = 'door_down'}),
         POI({points = {17902000}, color = 'Blue', label = L['lost_azerite_pebble']})
     }
 }) -- Sinter's Gift
@@ -439,7 +439,7 @@ map.nodes[98101580] = Treasure({
         Reputation({id = 2810, gain = 50, quest = 95638}),
         Recipe({item = 288953, profession = 185}) -- Recipe: Rock Candy
     },
-    pois = {Entrance({95301250})}
+    pois = {Entrance({points = {95301250}, icon = 'door_down'})}
 }) -- Crystal-Encased Bounty
 
 -------------------------------------------------------------------------------
